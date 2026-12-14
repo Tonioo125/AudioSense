@@ -1,0 +1,22 @@
+name: ci
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  lint-and-test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install dependencies
+        run: pip install -r requirements.txt ruff
+      - name: Lint the notebook
+        run: ruff check AudioSense.ipynb
+      - name: Run the notebook tests (CI mode, no downloads)
+        env:
+          AUDIOSENSE_CI: "1"
+        run: jupyter nbconvert --to notebook --execute AudioSense.ipynb --output-dir /tmp --output ci_run

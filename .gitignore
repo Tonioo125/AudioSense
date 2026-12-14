@@ -1,0 +1,22 @@
+# Environment and secrets
+.venv/
+.env
+__pycache__/
+.ipynb_checkpoints/
+.ruff_cache/
+.mypy_cache/
+
+# Raw leaflet text and downloaded data are never committed
+data/raw/
+data/processed/
+
+# Model weights, audio and synthesis caches
+models/
+cache/
+*.wav
+*.pt
+*.pth
+*.ckpt
+
+# Experiment outputs are versioned locally; commit only selected summaries
+results/

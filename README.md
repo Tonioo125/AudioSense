@@ -89,12 +89,18 @@ This repository does not redistribute raw leaflet text. The scripts in the `data
 
 ## Getting Started
 
-Installation and usage instructions will be added once the technology stack is finalized.
+The whole project lives in one notebook, `AudioSense.ipynb`. Settings are in `config/settings.yaml`; secrets go in `.env` (copy `.env.example`).
 
 ```bash
-git clone https://github.com/your-organization/hear-it-right.git
-cd hear-it-right
+git clone https://github.com/Tonioo125/AudioSense.git
+cd AudioSense
+python -m venv .venv
+.venv/Scripts/activate        # Windows; use .venv/bin/activate on Linux or macOS
+pip install -r requirements.txt
+jupyter nbconvert --to notebook --execute --inplace AudioSense.ipynb   # downloads PlainPairs v0.1.0 into data/raw/
 ```
+
+Set `AUDIOSENSE_CI=1` to run only the tests without downloading data.
 
 ## Technology Stack
 

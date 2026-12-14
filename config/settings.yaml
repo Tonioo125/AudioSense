@@ -1,0 +1,42 @@
+# AudioSense settings: the single settings file for the whole project.
+# Secrets (API keys, endpoints) never go here. Put them in .env (see .env.example).
+# Values marked OPEN were left blank in the build prompt's Configuration block
+# and need a decision before the phase that uses them.
+
+project:
+  name: audiosense
+  seed: 1234
+  results_dir: results
+  n_medicines: 50        # OPEN: prompt range is 50 to 100; 50 is a placeholder
+  budget_usd: 0.0        # OPEN: no budget given; 0 blocks every paid API call until set
+  backend: fastapi       # prompt default
+
+data:
+  hf_repo: obadakr/plainpairs
+  revision: v0.1.0                                         # release named in the prompt
+  revision_commit: 4ee94754872214eb9f00e0a9a5b5f359cb431241  # commit the v0.1.0 tag points to
+  configuration: current                                   # never pooled with unlisted or nci
+  tables: [labels, patient_texts, section_pairs, codes, text_patient]
+  optional_tables: [text_prescriber]                       # 243 MB, not needed for the patient KB
+  download_optional: false
+  extra_files: [manifest.json, LICENSES.md, README.md]
+  raw_dir: data/raw/plainpairs                             # git-ignored
+
+llm:
+  experiment_provider: null   # OPEN
+  experiment_model: null      # OPEN
+  dev_provider: null          # OPEN
+  dev_model: null             # OPEN
+
+models:
+  # Candidates are verified (source, license, working sample) in the phase named.
+  tts_controllable: null        # Phase 5: FastSpeech 2 + HiFi-GAN or MelGAN, LJSpeech
+  tts_quality_reference: null   # Phase 5: one modern open-weight model
+  tts_classic_baseline: null    # optional: Tacotron 2 or VITS, LJSpeech
+  tts_cloud_ssml: null          # optional
+  asr_wav2vec2_ctc: null        # Phase 6
+  asr_whisper: null             # Phase 6
+
+hardware:
+  device: auto                  # auto picks cuda when available
+  detected: "NVIDIA GeForce RTX 3050 laptop GPU, 6 GB VRAM, Windows, Python 3.12"
