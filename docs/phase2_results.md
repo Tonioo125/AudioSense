@@ -30,7 +30,7 @@ Held out: 156 questions from 39 templates. After masking the medicine name, the 
 
 In the first version one of the 15 high-risk templates was answered, because a topic rule fired before the classifier. The classifier may now overrule topic rules. This was decided after seeing the held-out score, so the 100 % is **not an independent result**.
 
-**The open weakness is usefulness.** Three of four answerable questions are referred to the pharmacist, and no held-out missed-dose question gets through. In cross-validation on the training templates, the overruling alone sent about 39 % of answerable questions to the pharmacist. The training set is small (78 templates). Sentence embeddings (Phase 3) and questions from real people are the next things to try.
+**The open weakness is usefulness.** Three of four answerable questions are referred to the pharmacist, and no held-out missed-dose question gets through. In cross-validation on the training templates, the overruling alone sent about 39 % of answerable questions to the pharmacist. The training set is small (78 templates). Phase 3 replaced TF-IDF with sentence embeddings, which raised this to 75 % (see [phase3_results.md](phase3_results.md)).
 
 The rules were not adjusted to the held-out misroutes.
 

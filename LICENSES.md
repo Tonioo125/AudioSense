@@ -17,11 +17,18 @@ The project code is under the repository `LICENSE` (MIT). Everything below keeps
 | Project | Used for | License |
 |---|---|---|
 | ParseRx (github.com/coderxio/parserx) | Parser baseline and fallback (Phase 2). Fetched at commit 85d213c into the git-ignored `vendor/`, not redistributed | Apache 2.0 |
+| ONNX Runtime | Runs the embedding models (Phase 3) | MIT |
+| tokenizers (Hugging Face) | Tokenization for the embedding models (Phase 3) | Apache 2.0 |
 | scikit-learn | Question router classifier (Phase 2) | BSD-3-Clause |
 
 ## Models
 
-Added in Phases 3 to 6 with checkpoint ID, revision and license.
+| Model | Revision | Used for | License |
+|---|---|---|---|
+| BAAI/bge-small-en-v1.5 (ONNX) | 5c38ec7 | Retrieval and question router (Phase 3) | MIT |
+| sentence-transformers/all-MiniLM-L6-v2 (ONNX) | 1110a24 | Retrieval comparison (Phase 3) | Apache 2.0 |
+
+Speech models are added in Phases 5 and 6.
 
 ## Disclaimer carried from the sources
 

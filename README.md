@@ -93,7 +93,7 @@ This repository does not redistribute raw leaflet text. The scripts in the `data
 |---|---|---|
 | 1 | Setup, data download and schema inspection | built |
 | 2 | Drug selection, prescription parser, text normalizer, question router | built ([results](docs/phase2_results.md)) |
-| 3 | Knowledge base and retrieval | not started |
+| 3 | Knowledge base and retrieval | built ([results](docs/phase3_results.md)) |
 | 4 | Generation and groundedness | not started |
 | 5 | Speech engines, lexicon, prosody | not started |
 | 6 | Verification and speech evaluation | not started |
@@ -122,7 +122,7 @@ Set `AUDIOSENSE_CI=1` to run the tests without downloading the leaflet data.
 The following components are to be finalized:
 
 - **Language model:** to be determined. Development uses a free tier; all experiments use a single fixed model.
-- **Embeddings and vector store:** to be determined.
+- **Embeddings and vector store:** `bge-small-en-v1.5` through ONNX Runtime on the CPU, with exact search in NumPy (about 17 passages per medicine).
 - **Speech synthesis:** two to three models will be compared.
 - **Speech recognition for verification:** Whisper or an equivalent model.
 - **Parser baseline:** extended from [ParseRx](https://github.com/coderxio/parserx) (Apache License 2.0).
