@@ -1,0 +1,62 @@
+﻿# AudioSense settings: the single settings file for the whole project.
+# Secrets (API keys, endpoints) never go here. Put them in .env (see .env.example).
+# Values marked OPEN were left blank in the build prompt's Configuration block
+# and need a decision before the phase that uses them.
+
+project:
+  name: audiosense
+  seed: 1234
+  results_dir: results
+  n_medicines: 50        # recommended: lower bound keeps lexicon and listening study manageable
+  budget_usd: 10.0       # recommended cap for all paid LLM calls; raise only if Phase 4 needs it
+  backend: fastapi       # prompt default
+
+data:
+  hf_repo: obadakr/plainpairs
+  revision: v0.1.0                                         # release named in the prompt
+  revision_commit: 4ee94754872214eb9f00e0a9a5b5f359cb431241  # commit the v0.1.0 tag points to
+  configuration: current                                   # never pooled with unlisted or nci
+  tables: [labels, patient_texts, section_pairs, codes, text_patient]
+  optional_tables: [text_prescriber]                       # 243 MB, not needed for the patient KB
+  download_optional: false
+  extra_files: [manifest.json, LICENSES.md, README.md]
+  raw_dir: data/raw/plainpairs                             # git-ignored
+
+llm:
+  # Recommendation: Google Gemini (structured JSON output, free tier for development).
+  # The exact model version string is verified and pinned in Phase 4, the first phase that calls an LLM.
+  experiment_provider: gemini
+  experiment_model: null      # pinned in Phase 4
+  dev_provider: gemini
+  dev_model: null             # pinned in Phase 4
+
+models:
+  # Candidates are verified (source, license, working sample) in the phase named.
+  tts_controllable: null        # Phase 5: FastSpeech 2 + HiFi-GAN or MelGAN, LJSpeech
+  tts_quality_reference: null   # Phase 5: one modern open-weight model
+  tts_classic_baseline: null    # optional: Tacotron 2 or VITS, LJSpeech
+  tts_cloud_ssml: null          # optional
+  asr_wav2vec2_ctc: null        # Phase 6
+  asr_whisper: null             # Phase 6
+
+hardware:
+  device: auto                  # auto picks cuda when available
+  detected: "NVIDIA GeForce RTX 3050 laptop GPU, 6 GB VRAM, Windows, Python 3.12"
+parser:
+  parserx_repo: coderxio/parserx
+  parserx_commit: 85d213cd9225ddb7d7f3dbfedb95680d1238ad75
+  # SHA-256 over sorted (path, LF-normalized bytes) of parsers/**/*.py and *.csv at that commit
+  parserx_tree_sha256: 45d63391bc6994f9bf6c36c7c34c361c69eb021806409890adbe74537cab9fd0
+  vendor_dir: vendor/parserx    # git-ignored
+drugs:
+  supported_list: data/supported_drugs.csv   # names and set_ids only, no leaflet text
+  fuzzy_threshold: 0.90
+  fuzzy_margin: 0.05
+  fuzzy_min_len: 5
+router:
+  test_fraction: 0.3
+  high_risk_prob_threshold: 0.30
+  min_confidence: 0.50
+testsets:
+  prescriptions: data/testsets/prescriptions_v1.csv
+  router_questions: data/testsets/router_questions_v1.csv

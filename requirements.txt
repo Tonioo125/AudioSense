@@ -1,0 +1,15 @@
+# Phase 1 dependencies (versions installed and tested locally on Python 3.12).
+# Speech, retrieval and API packages are added in the phases that use them.
+huggingface_hub==2.7.0
+pandas==3.1.2
+pyarrow==26.0.1
+numpy==2.5.5
+pydantic==2.14.4
+PyYAML==6.0.4
+matplotlib==3.11.2
+nbformat==5.11.1
+nbconvert==7.18.0
+ipykernel==7.4.0
+# Phase 2
+scikit-learn==1.10.0
+scipy==1.18.1
