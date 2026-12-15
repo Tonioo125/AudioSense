@@ -1,0 +1,51 @@
+generic_name,set_id,n_labels,n_manufacturers,aliases
+gabapentin,dd7adad2-e2f5-4b43-90a4-522bce0be5b3,389,85,gabarone;gralise;neurontin;relgaabi
+pregabalin,08ad87e3-e00c-46d1-98f8-df493cf1712e,224,50,lyrica;lyrica cr;pregabalin extended release
+sertraline,687ebdc4-6946-454e-8d46-3207488ccf32,161,48,finjozy;sertraline hcl;sertraline hydrochloride;zoloft
+fluoxetine,77d5c10a-0cfc-4b89-942c-0fb5c67ae409,156,57,fluoxetine hcl;fluoxetine hydrochloride;prozac
+venlafaxine,5f4e1c79-9540-a70a-e063-6294a90af18a,143,49,effexor xr;venlafaxine hcl;venlafaxine hcl er;venlafaxine hydrochloride;venlafaxine hydrochloride er;venlafaxine hydrochloride extended release
+topiramate,3f99b26b-79b9-4efb-aa2c-2868e1e126c8,136,43,eprontia;qudexy xr;topamax;trokendi xr
+divalproex,0669ac77-10df-48af-bc42-55e768b69e4f,130,42,depakote;depakote er;depakote sprinkles;divalproex sodium;divalproex sodium er
+omeprazole,ed9895ae-3d18-434c-8b56-47bccdc8fe6d,125,41,omeprazole dr;omeprazole magnesium;prilosec
+duloxetine,9221f3e5-17b8-ea74-e053-2a95a90ad1a8,124,45,drizalma sprinkle;duloxetine delayed release;duloxetine dr;duloxetine hcl;duloxetine hcl dr;duloxetine hydrochloride
+levetiracetam,46852061-e59a-4a8c-aba0-ce4c7887f366,123,59,elepsia xr 1000 mg;elepsia xr 1500 mg;keppra;keppra xr;levetiracetam er;levetiracetam extended release;levetiracetam levetiracetam;levetiracetam oral;levetiracetam solution;roweepra;spritam
+azithromycin,24c07398-84ad-48e2-9625-e9073c28fb73,120,39,azithromycin dihydrate;azithromycin monohydrate;zithromax
+rosuvastatin,5f848148-74a7-86c3-e063-6394a90af3a7,119,31,crestor;rosuvastatin calcium
+aripiprazole,85cc7d25-414b-4b6f-a03a-48af908a16a1,113,44,abilify;opipza
+escitalopram,d75e3b97-1ead-4e7b-9ae3-3626aede1efd,112,42,escitalopram oral;escitalopram oral solution;escitalopram oxalate;lexapro
+zolpidem,76ff87e4-3aa2-439d-8436-d9e6affb33c8,110,41,ambien;ambien cr;edluar;zolpidem tartrate
+trazodone,295e92a9-bcb0-4d53-ba62-e30020e9834b,105,33,raldesy tm;trazodone hcl;trazodone hydrochloride;trazodone hydrochloride oral
+sildenafil,7d13bf00-8daf-3087-a0b8-abb1fc572467,103,43,sildenafil citrate;viagra;vybrique
+pantoprazole,5f1f2694-3965-2cc7-e063-6294a90a87ed,100,49,pantoprazole sodium;pantoprazole sodium delayed release;pantoprazole sodium dr;protonix delayed release
+ciprofloxacin,74e2dd24-5c6e-4dde-a2ab-f2d2e61734d8,100,40,ciprofloxacin hcl;ciprofloxacin hydrochloride;ciprofloxacin tablets
+clonazepam,9a74ea97-1c00-4d96-a06f-81c183943dc6,95,30,klonopin
+lamotrigine,70cd448a-2921-4c69-bdf2-5a6ce883bd07,93,41,lamictal;lamictal odt;lamictal xr;lamotrigine er;lamotrigine extended release;lamotrigine kit;subvenite
+mirtazapine,58e9b4c6-531f-49c4-a640-6953e70892fe,90,34,remeron;remeronsoltab
+citalopram,75f6db65-e4ed-470a-9e56-12791f22ee9b,88,36,celexa;citalopram hydrobromide
+carbamazepine,48080efd-1781-4585-83f8-c43957ac63b3,86,39,carbamazepin;carbamazepine er;carbatrol;equetro;tegretol;tegretol xr
+tadalafil,6c680b37-d515-4fc2-83e6-411f1017e18c,84,39,adcirca;alyq;cialis;tadliq
+olanzapine,88edb3fc-fcb6-4483-859d-f830b077aca2,79,30,
+warfarin,61ab23a7-bc67-4777-854a-bf43c788a69a,78,19,jantoven;warfarin sodium
+lorazepam,1f79a5a1-0c40-45cf-8994-51f5ba3a5938,76,31,ativan;loreev xr
+simvastatin,c85d6d02-6cf6-4995-a590-cfca302ea0c9,75,20,zocor
+alprazolam,2f16ff78-1262-4bb8-9a25-822c13c4746f,65,30,alprazolam extended release;alprazolam xr;xanax;xanax xr
+oxcarbazepine,3f36f519-c30c-4929-afa0-9844dc531e3f,63,38,oxtellar xr;trileptal
+valacyclovir,26634bf1-c6d8-4d48-9a4e-845c47df07f8,63,32,valacyclovir hydrochloride;valtrex
+levofloxacin,814450ae-439e-4a5d-8c60-9b21b6f14be5,63,31,
+finasteride,e482a50d-db15-4407-85c9-160c88e8a657,59,27,propecia;proscar
+losartan and hydrochlorothiazide,b4f5dd93-5f44-4c8c-9e3b-89ab1fa5a7fd,57,23,hyzaar;losartan potassium and hydrochlorothiazide
+montelukast,6ffff72c-8784-477b-8722-5434a19881a0,56,35,montelukast sodium;singulair
+eszopiclone,bb972d36-4b2c-45ae-8504-3a16d352dd8b,55,26,lunesta
+diazepam,2f799120-0d08-47cd-8183-a98f0267c845,54,32,diazepam oral;valium
+ropinirole,e9ba4108-7095-4771-840e-bf1e08b5f4da,54,25,ropinirole hydrochloride
+clopidogrel,03bec9ad-cd22-44d3-9b82-2796157de1d1,53,32,clopidogrel bisulfate;plavix
+esomeprazole,fdea1f5f-b717-4d49-8d70-0b373c959bf0,53,32,esomeprazole dr;esomeprazole magnesium;esomeprazole magnesium delayed release capsules;esomeprazole magnesium dr;esomeprazole magnesium for delayed release oral suspension;nexium
+lansoprazole,47a8618c-e768-41bf-9116-634b564405d4,53,28,lansoprazole dr;prevacid;prevacid solutab
+methylphenidate,29f06562-6b6a-4ca6-b62e-d08a45fb3dd4,51,26,concerta;cotempla xr odt;jornay pm extended release;metadate cd;methylin;methylphenidate extended release;methylphenidate hcl;methylphenidate hydrochloride;methylphenidate hydrochloride cd;methylphenidate hydrochloride extended release;methylphenidate hydrochloride la;quillichew er;quillivant xr;ritalin
+fluconazole,8f90f169-6a72-4c33-a2af-0bc943602bc2,51,25,diflucan
+lacosamide,ba4e2e28-7dc3-47b3-9c2c-34e0b1f39fb8,49,39,lacosamide oral;lacosamide oral solution;motpoly xr
+temazepam,147a51d7-2f8d-43e8-b0ed-a79a2cdfc0a9,49,20,restoril
+desvenlafaxine,643bfe62-7885-4db4-9fff-5d8552b53d14,47,24,desvenlafaxine er;desvenlafaxine succinate;pristiq extended release
+oseltamivir,5f6fb925-cecb-506a-e063-6294a90abf74,46,26,oseltamivir phosphate;oseltamivir phosphate for oral suspension;tamiflu
+metoclopramide,3ce3245f-7021-5135-e063-6394a90a7d95,44,25,metoclopramide hydrochloride;reglan
+mycophenolate mofetil,75a76397-bb62-4014-8488-949a711b25f0,42,31,mycophenolate mofetil hydrochloride;myhibbin

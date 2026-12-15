@@ -50,6 +50,7 @@ parser:
   vendor_dir: vendor/parserx    # git-ignored
 drugs:
   supported_list: data/supported_drugs.csv   # names and set_ids only, no leaflet text
+  refused_list: data/known_drug_names.csv     # real names the fuzzy match must never accept
   fuzzy_threshold: 0.90
   fuzzy_margin: 0.05
   fuzzy_min_len: 5

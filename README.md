@@ -87,6 +87,19 @@ This repository does not redistribute raw leaflet text. The scripts in the `data
 | `eval` | Retrieval, safety, intelligibility, and listening study evaluation |
 | `docs` | Report, figures, and study materials |
 
+## Status
+
+| Phase | Part | Status |
+|---|---|---|
+| 1 | Setup, data download and schema inspection | built |
+| 2 | Drug selection, prescription parser, text normalizer, question router | built ([results](docs/phase2_results.md)) |
+| 3 | Knowledge base and retrieval | not started |
+| 4 | Generation and groundedness | not started |
+| 5 | Speech engines, lexicon, prosody | not started |
+| 6 | Verification and speech evaluation | not started |
+| 7 | API, web interface, Docker | not started |
+| 8 | Human evaluation and report | not started |
+
 ## Getting Started
 
 The whole project lives in one notebook, `AudioSense.ipynb`. Settings are in `config/settings.yaml`; secrets go in `.env` (copy `.env.example`).
@@ -100,7 +113,9 @@ pip install -r requirements.txt
 jupyter nbconvert --to notebook --execute --inplace AudioSense.ipynb   # downloads PlainPairs v0.1.0 into data/raw/
 ```
 
-Set `AUDIOSENSE_CI=1` to run only the tests without downloading data.
+The first run also downloads ParseRx at a pinned commit into the git-ignored `vendor/` folder and checks its hash.
+
+Set `AUDIOSENSE_CI=1` to run the tests without downloading the leaflet data.
 
 ## Technology Stack
 
