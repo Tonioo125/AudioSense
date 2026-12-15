@@ -1,4 +1,4 @@
-# AudioSense settings: the single settings file for the whole project.
+﻿# AudioSense settings: the single settings file for the whole project.
 # Secrets (API keys, endpoints) never go here. Put them in .env (see .env.example).
 # Values marked OPEN were left blank in the build prompt's Configuration block
 # and need a decision before the phase that uses them.
@@ -7,8 +7,8 @@ project:
   name: audiosense
   seed: 1234
   results_dir: results
-  n_medicines: 50        # OPEN: prompt range is 50 to 100; 50 is a placeholder
-  budget_usd: 0.0        # OPEN: no budget given; 0 blocks every paid API call until set
+  n_medicines: 50        # recommended: lower bound keeps lexicon and listening study manageable
+  budget_usd: 10.0       # recommended cap for all paid LLM calls; raise only if Phase 4 needs it
   backend: fastapi       # prompt default
 
 data:
@@ -23,10 +23,12 @@ data:
   raw_dir: data/raw/plainpairs                             # git-ignored
 
 llm:
-  experiment_provider: null   # OPEN
-  experiment_model: null      # OPEN
-  dev_provider: null          # OPEN
-  dev_model: null             # OPEN
+  # Recommendation: Google Gemini (structured JSON output, free tier for development).
+  # The exact model version string is verified and pinned in Phase 4, the first phase that calls an LLM.
+  experiment_provider: gemini
+  experiment_model: null      # pinned in Phase 4
+  dev_provider: gemini
+  dev_model: null             # pinned in Phase 4
 
 models:
   # Candidates are verified (source, license, working sample) in the phase named.
@@ -40,3 +42,21 @@ models:
 hardware:
   device: auto                  # auto picks cuda when available
   detected: "NVIDIA GeForce RTX 3050 laptop GPU, 6 GB VRAM, Windows, Python 3.12"
+parser:
+  parserx_repo: coderxio/parserx
+  parserx_commit: 85d213cd9225ddb7d7f3dbfedb95680d1238ad75
+  # SHA-256 over sorted (path, LF-normalized bytes) of parsers/**/*.py and *.csv at that commit
+  parserx_tree_sha256: 45d63391bc6994f9bf6c36c7c34c361c69eb021806409890adbe74537cab9fd0
+  vendor_dir: vendor/parserx    # git-ignored
+drugs:
+  supported_list: data/supported_drugs.csv   # names and set_ids only, no leaflet text
+  fuzzy_threshold: 0.90
+  fuzzy_margin: 0.05
+  fuzzy_min_len: 5
+router:
+  test_fraction: 0.3
+  high_risk_prob_threshold: 0.30
+  min_confidence: 0.50
+testsets:
+  prescriptions: data/testsets/prescriptions_v1.csv
+  router_questions: data/testsets/router_questions_v1.csv
