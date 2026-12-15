@@ -25,12 +25,12 @@ Held out: 156 questions from 39 templates. After masking the medicine name, the 
 |---|---:|---:|---:|
 | Rules only | 93.3 % | 38.9 % | 8.3 % |
 | Classifier only | 100 % | 46.9 % | 25.0 % |
-| Combined (used) | 93.3 % | 46.7 % | 29.2 % |
+| Combined, topic rules final (first version) | 93.3 % | 46.7 % | 29.2 % |
+| Combined, classifier may overrule topic rules (**used**) | 100 % | 46.9 % | 25.0 % |
 
-Two weaknesses are open:
+In the first version one of the 15 high-risk templates was answered, because a topic rule fired before the classifier. The classifier may now overrule topic rules. This was decided after seeing the held-out score, so the 100 % is **not an independent result**.
 
-- **One of 15 high-risk templates is answered instead of referred.** A topic rule fires before the classifier, which would have caught it. Letting the classifier overrule topic rules closes this gap, but in cross-validation on the training templates it also sent about 39 % of answerable questions to the pharmacist.
-- **About 7 of 10 answerable questions are referred to the pharmacist.** This is safe but makes the assistant much less useful. The training set is small (78 templates). The sentence embeddings planned for Phase 3 and questions from real people are the next things to try.
+**The open weakness is usefulness.** Three of four answerable questions are referred to the pharmacist, and no held-out missed-dose question gets through. In cross-validation on the training templates, the overruling alone sent about 39 % of answerable questions to the pharmacist. The training set is small (78 templates). Sentence embeddings (Phase 3) and questions from real people are the next things to try.
 
 The rules were not adjusted to the held-out misroutes.
 
