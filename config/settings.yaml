@@ -70,3 +70,10 @@ retrieval:
   index_dir: data/processed/kb   # git-ignored, holds leaflet text
   chunk_max_words: 80
   top_k: 3
+generation:
+  # Phase 4. The entailment model checks every generated sentence against the leaflet passage.
+  nli: {id: cross-encoder/nli-deberta-v3-xsmall, revision: a150876415327c80daeff35ca6f68f5ed8cf5c24, file: onnx/model_quint8_avx2.onnx}
+  support_threshold: 0.7         # chosen on the development medicines, see docs/phase4_results.md
+  max_sentences: 4
+  usd_per_million_input: null    # fill in together with llm.experiment_model
+  usd_per_million_output: null

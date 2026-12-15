@@ -94,7 +94,7 @@ This repository does not redistribute raw leaflet text. The scripts in the `data
 | 1 | Setup, data download and schema inspection | built |
 | 2 | Drug selection, prescription parser, text normalizer, question router | built ([results](docs/phase2_results.md)) |
 | 3 | Knowledge base and retrieval | built ([results](docs/phase3_results.md)) |
-| 4 | Generation and groundedness | not started |
+| 4 | Generation and groundedness | built, not yet run with a language model ([results](docs/phase4_results.md)) |
 | 5 | Speech engines, lexicon, prosody | not started |
 | 6 | Verification and speech evaluation | not started |
 | 7 | API, web interface, Docker | not started |

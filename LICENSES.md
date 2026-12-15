@@ -27,6 +27,7 @@ The project code is under the repository `LICENSE` (MIT). Everything below keeps
 |---|---|---|---|
 | BAAI/bge-small-en-v1.5 (ONNX) | 5c38ec7 | Retrieval and question router (Phase 3) | MIT |
 | sentence-transformers/all-MiniLM-L6-v2 (ONNX) | 1110a24 | Retrieval comparison (Phase 3) | Apache 2.0 |
+| cross-encoder/nli-deberta-v3-xsmall (ONNX, quantized) | a150876 | Groundedness check (Phase 4) | Apache 2.0 |
 
 Speech models are added in Phases 5 and 6.
 
