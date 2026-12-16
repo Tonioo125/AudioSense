@@ -95,7 +95,7 @@ This repository does not redistribute raw leaflet text. The scripts in the `data
 | 2 | Drug selection, prescription parser, text normalizer, question router | built ([results](docs/phase2_results.md)) |
 | 3 | Knowledge base and retrieval | built ([results](docs/phase3_results.md)) |
 | 4 | Generation and groundedness | built, not yet run with a language model ([results](docs/phase4_results.md)) |
-| 5 | Speech engines, lexicon, prosody | not started |
+| 5 | Speech engines, lexicon, prosody | built ([results](docs/phase5_results.md)) |
 | 6 | Verification and speech evaluation | not started |
 | 7 | API, web interface, Docker | not started |
 | 8 | Human evaluation and report | not started |
@@ -110,12 +110,13 @@ cd AudioSense
 python -m venv .venv
 .venv/Scripts/activate        # Windows; use .venv/bin/activate on Linux or macOS
 pip install -r requirements.txt
+pip install -r requirements-speech.txt   # optional: Phase 5 speech engines (CPU torch/torchaudio, G2P packages)
 jupyter nbconvert --to notebook --execute --inplace AudioSense.ipynb   # downloads PlainPairs v0.1.0 into data/raw/
 ```
 
-The first run also downloads ParseRx at a pinned commit into the git-ignored `vendor/` folder and checks its hash.
+The first run also downloads ParseRx at a pinned commit into the git-ignored `vendor/` folder and checks its hash. The speech engines need weights in the git-ignored `models/` folder at the revisions in `config/settings.yaml`: FastSpeech 2 and HiFi-GAN under `models/speechbrain/`, Kokoro-82M under `models/kokoro/` (or the Hugging Face cache).
 
-Set `AUDIOSENSE_CI=1` to run the tests without downloading the leaflet data.
+Set `AUDIOSENSE_CI=1` to run the tests without downloading the leaflet data, speech packages or model weights.
 
 ## Technology Stack
 
@@ -123,8 +124,8 @@ The following components are to be finalized:
 
 - **Language model:** to be determined. Development uses a free tier; all experiments use a single fixed model.
 - **Embeddings and vector store:** `bge-small-en-v1.5` through ONNX Runtime on the CPU, with exact search in NumPy (about 17 passages per medicine).
-- **Speech synthesis:** two to three models will be compared.
-- **Speech recognition for verification:** Whisper or an equivalent model.
+- **Speech synthesis:** FastSpeech 2 + HiFi-GAN (LJSpeech checkpoints) as the controllable engine and Kokoro-82M (`af_heart`) as the quality reference; measured calibration and rendering results are in [docs/phase5_results.md](docs/phase5_results.md). SSML output is serialized for a future SSML-capable voice.
+- **Speech recognition for verification:** Whisper or an equivalent model (Phase 6, not chosen yet).
 - **Parser baseline:** extended from [ParseRx](https://github.com/coderxio/parserx) (Apache License 2.0).
 
 ## Team

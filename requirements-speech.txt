@@ -1,0 +1,25 @@
+# Phase 5 speech dependencies (versions installed and tested locally on Python 3.12, CPU-only).
+# Install after requirements.txt:
+#   pip install -r requirements.txt -r requirements-speech.txt
+#
+# CPU wheels for torch and torchaudio come from the PyTorch CPU index.
+--extra-index-url https://download.pytorch.org/whl/cpu
+torch==2.15.0+cpu
+torchaudio==2.11.1+cpu
+# FastSpeech 2 + HiFi-GAN runtime (SpeechBrain checkpoint folders under models/speechbrain/)
+speechbrain==1.1.2
+HyperPyYAML==1.2.3
+soundfile==0.14.0
+pyloudnorm==0.2.0
+praat-parselmouth==0.4.7
+# English G2P fallback and lexicon builder (misaki) plus its espeak-ng fallback
+misaki[en]==0.9.4
+espeakng-loader==0.2.4
+phonemizer-fork==3.3.2
+spacy==3.8.21
+en-core-web-sm @ https://github.com/explosion/spacy-models/releases/download/en_core_web_sm-3.8.0/en_core_web_sm-3.8.0-py3-none-any.whl
+transformers==5.27.1
+# Kokoro-82M quality reference (weights under models/kokoro/ or the pinned HF revision)
+kokoro==0.9.4
+# Optional, only for the one-off CMUdict lexicon cross-check reported in docs/phase5_results.md:
+# nltk==3.10.4

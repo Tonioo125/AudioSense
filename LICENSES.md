@@ -30,7 +30,7 @@ The project code is under the repository `LICENSE` (MIT). Everything below keeps
 | Praat / Parselmouth | F0 measurement for control calibration (Phase 5, optional import) | GPL-3.0 |
 | pyloudnorm | Integrated loudness measurement and normalization (Phase 5, optional import) | MIT |
 | HyperPyYAML | Loads the SpeechBrain checkpoint configuration without its G2P front-end (Phase 5) | Apache 2.0 |
-| NLTK | Downloads `cmudict` for the lexicon check (Phase 5) | Apache 2.0 |
+| NLTK | One-off `cmudict` cross-check of the Phase 5 lexicon (optional, not a runtime dependency) | Apache 2.0 |
 
 ## Models
 
@@ -41,7 +41,7 @@ The project code is under the repository `LICENSE` (MIT). Everything below keeps
 | cross-encoder/nli-deberta-v3-xsmall (ONNX, quantized) | a150876 | Groundedness check (Phase 4) | Apache 2.0 |
 | speechbrain/tts-fastspeech2-ljspeech | c50d854 | Controllable TTS engine (Phase 5), weights in git-ignored `models/` | Apache 2.0 |
 | speechbrain/tts-hifigan-ljspeech | 17fbdc3 | Vocoder paired with FastSpeech 2 (Phase 5) | Apache 2.0 |
-| hexgrad/Kokoro-82M (`af_heart`) | f3ff357 | Quality reference voice (Phase 5), weights in the HF cache | Apache 2.0 |
+| hexgrad/Kokoro-82M (`af_heart`) | f3ff357 | Quality reference voice (Phase 5), weights in git-ignored `models/kokoro/` or the HF cache | Apache 2.0 |
 
 Phase 6 speech models are added when that phase uses them.
 
