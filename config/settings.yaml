@@ -50,6 +50,7 @@ parser:
   vendor_dir: vendor/parserx    # git-ignored
 drugs:
   supported_list: data/supported_drugs.csv   # names and set_ids only, no leaflet text
+  refused_list: data/known_drug_names.csv     # real names the fuzzy match must never accept
   fuzzy_threshold: 0.90
   fuzzy_margin: 0.05
   fuzzy_min_len: 5
@@ -60,3 +61,19 @@ router:
 testsets:
   prescriptions: data/testsets/prescriptions_v1.csv
   router_questions: data/testsets/router_questions_v1.csv
+retrieval:
+  # Phase 3. Both candidates run locally through ONNX Runtime on the CPU.
+  candidates:
+    minilm: {id: sentence-transformers/all-MiniLM-L6-v2, revision: 1110a243fdf4706b3f48f1d95db1a4f5529b4d41, pooling: mean}
+    bge: {id: BAAI/bge-small-en-v1.5, revision: 5c38ec7c405ec4b44b94cc5a9bb96e735b38267a, pooling: cls, query_prefix: "Represent this sentence for searching relevant passages: "}
+  system: bge/dense              # chosen on the development medicines, see docs/phase3_results.md
+  index_dir: data/processed/kb   # git-ignored, holds leaflet text
+  chunk_max_words: 80
+  top_k: 3
+generation:
+  # Phase 4. The entailment model checks every generated sentence against the leaflet passage.
+  nli: {id: cross-encoder/nli-deberta-v3-xsmall, revision: a150876415327c80daeff35ca6f68f5ed8cf5c24, file: onnx/model_quint8_avx2.onnx}
+  support_threshold: 0.7         # chosen on the development medicines, see docs/phase4_results.md
+  max_sentences: 4
+  usd_per_million_input: null    # fill in together with llm.experiment_model
+  usd_per_million_output: null

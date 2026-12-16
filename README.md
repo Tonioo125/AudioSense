@@ -87,6 +87,19 @@ This repository does not redistribute raw leaflet text. The scripts in the `data
 | `eval` | Retrieval, safety, intelligibility, and listening study evaluation |
 | `docs` | Report, figures, and study materials |
 
+## Status
+
+| Phase | Part | Status |
+|---|---|---|
+| 1 | Setup, data download and schema inspection | built |
+| 2 | Drug selection, prescription parser, text normalizer, question router | built ([results](docs/phase2_results.md)) |
+| 3 | Knowledge base and retrieval | built ([results](docs/phase3_results.md)) |
+| 4 | Generation and groundedness | built, not yet run with a language model ([results](docs/phase4_results.md)) |
+| 5 | Speech engines, lexicon, prosody | not started |
+| 6 | Verification and speech evaluation | not started |
+| 7 | API, web interface, Docker | not started |
+| 8 | Human evaluation and report | not started |
+
 ## Getting Started
 
 The whole project lives in one notebook, `AudioSense.ipynb`. Settings are in `config/settings.yaml`; secrets go in `.env` (copy `.env.example`).
@@ -100,14 +113,16 @@ pip install -r requirements.txt
 jupyter nbconvert --to notebook --execute --inplace AudioSense.ipynb   # downloads PlainPairs v0.1.0 into data/raw/
 ```
 
-Set `AUDIOSENSE_CI=1` to run only the tests without downloading data.
+The first run also downloads ParseRx at a pinned commit into the git-ignored `vendor/` folder and checks its hash.
+
+Set `AUDIOSENSE_CI=1` to run the tests without downloading the leaflet data.
 
 ## Technology Stack
 
 The following components are to be finalized:
 
 - **Language model:** to be determined. Development uses a free tier; all experiments use a single fixed model.
-- **Embeddings and vector store:** to be determined.
+- **Embeddings and vector store:** `bge-small-en-v1.5` through ONNX Runtime on the CPU, with exact search in NumPy (about 17 passages per medicine).
 - **Speech synthesis:** two to three models will be compared.
 - **Speech recognition for verification:** Whisper or an equivalent model.
 - **Parser baseline:** extended from [ParseRx](https://github.com/coderxio/parserx) (Apache License 2.0).
