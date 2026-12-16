@@ -11,6 +11,7 @@ The project code is under the repository `LICENSE` (MIT). Everything below keeps
 | DailyMed (via PlainPairs) | Text structure of `current` labels | U.S. National Library of Medicine | Courtesy of the National Library of Medicine |
 | `data/testsets/` | Parser and router evaluation | CC BY 4.0 | Written for this project |
 | LJSpeech | Training data of the pretrained TTS checkpoints (Phase 5) | Public domain | Ito, K. and Johnson, L. (2017) |
+| CMU Pronouncing Dictionary (via NLTK `cmudict`) | Cross-check of the Phase 5 lexicon on ordinary words; not redistributed | BSD-2-Clause | Carnegie Mellon University |
 
 ## Code
 
@@ -20,6 +21,16 @@ The project code is under the repository `LICENSE` (MIT). Everything below keeps
 | ONNX Runtime | Runs the embedding models (Phase 3) | MIT |
 | tokenizers (Hugging Face) | Tokenization for the embedding models (Phase 3) | Apache 2.0 |
 | scikit-learn | Question router classifier (Phase 2) | BSD-3-Clause |
+| SpeechBrain | Loads and runs the FastSpeech 2 and HiFi-GAN checkpoints (Phase 5) | Apache 2.0 |
+| misaki | English G2P for the drug lexicon and for out-of-vocabulary words (Phase 5) | Apache 2.0 |
+| espeak-ng (via `espeakng-loader`) | G2P fallback while building the lexicon (Phase 5). Installed as a wheel, not vendored or redistributed | GPL-3.0 |
+| Kokoro | Runs the Kokoro-82M quality reference (Phase 5) | Apache 2.0 |
+| PyTorch / torchaudio | Speech model runtime (Phase 5, `requirements-speech.txt`) | BSD-3-Clause |
+| SoundFile (libsndfile) | Writes the Phase 5 audio samples | BSD-3-Clause |
+| Praat / Parselmouth | F0 measurement for control calibration (Phase 5, optional import) | GPL-3.0 |
+| pyloudnorm | Integrated loudness measurement and normalization (Phase 5, optional import) | MIT |
+| HyperPyYAML | Loads the SpeechBrain checkpoint configuration without its G2P front-end (Phase 5) | Apache 2.0 |
+| NLTK | Downloads `cmudict` for the lexicon check (Phase 5) | Apache 2.0 |
 
 ## Models
 
@@ -28,8 +39,11 @@ The project code is under the repository `LICENSE` (MIT). Everything below keeps
 | BAAI/bge-small-en-v1.5 (ONNX) | 5c38ec7 | Retrieval and question router (Phase 3) | MIT |
 | sentence-transformers/all-MiniLM-L6-v2 (ONNX) | 1110a24 | Retrieval comparison (Phase 3) | Apache 2.0 |
 | cross-encoder/nli-deberta-v3-xsmall (ONNX, quantized) | a150876 | Groundedness check (Phase 4) | Apache 2.0 |
+| speechbrain/tts-fastspeech2-ljspeech | c50d854 | Controllable TTS engine (Phase 5), weights in git-ignored `models/` | Apache 2.0 |
+| speechbrain/tts-hifigan-ljspeech | 17fbdc3 | Vocoder paired with FastSpeech 2 (Phase 5) | Apache 2.0 |
+| hexgrad/Kokoro-82M (`af_heart`) | f3ff357 | Quality reference voice (Phase 5), weights in the HF cache | Apache 2.0 |
 
-Speech models are added in Phases 5 and 6.
+Phase 6 speech models are added when that phase uses them.
 
 ## Disclaimer carried from the sources
 
