@@ -32,12 +32,13 @@ llm:
 
 models:
   # Candidates are verified (source, license, working sample) in the phase named.
-  tts_controllable: null        # Phase 5: FastSpeech 2 + HiFi-GAN or MelGAN, LJSpeech
-  tts_quality_reference: null   # Phase 5: one modern open-weight model
-  tts_classic_baseline: null    # optional: Tacotron 2 or VITS, LJSpeech
-  tts_cloud_ssml: null          # optional
-  asr_wav2vec2_ctc: null        # Phase 6
-  asr_whisper: null             # Phase 6
+  tts_controllable: fastspeech2  # Phase 5: engine keys in speech.engines
+  tts_vocoder: hifigan           # Phase 5: vocoder paired with the controllable engine
+  tts_quality_reference: kokoro  # Phase 5: modern open-weight reference for naturalness
+  tts_classic_baseline: null     # optional: Tacotron 2 or VITS, LJSpeech
+  tts_cloud_ssml: null           # optional
+  asr_wav2vec2_ctc: null         # Phase 6
+  asr_whisper: null              # Phase 6
 
 hardware:
   device: auto                  # auto picks cuda when available
@@ -77,3 +78,55 @@ generation:
   max_sentences: 4
   usd_per_million_input: null    # fill in together with llm.experiment_model
   usd_per_million_output: null
+speech:
+  # Phase 5. Engine weights live in models/ (git-ignored); docs/phase5_results.md records the
+  # source revision, license and a verified sample for every engine listed here.
+  engines:
+    fastspeech2:
+      kind: controllable
+      id: speechbrain/tts-fastspeech2-ljspeech
+      revision: c50d854a2b3f6be0e08b694c67a92ca56228de18
+      license: apache-2.0
+      dir: models/speechbrain/tts-fastspeech2-ljspeech
+      sample_rate: 22050
+    hifigan:
+      kind: vocoder
+      id: speechbrain/tts-hifigan-ljspeech
+      revision: 17fbdc3aae35b81e1554111fa54eab5f2b70cedb
+      license: apache-2.0
+      dir: models/speechbrain/tts-hifigan-ljspeech
+      sample_rate: 22050
+    kokoro:
+      kind: quality_reference
+      id: hexgrad/Kokoro-82M
+      revision: f3ff3571791e39611d31c381e3a41a3af07b4987
+      license: apache-2.0
+      voice: af_heart
+      sample_rate: 24000
+  lexicon_version: v1
+  lexicon_file: data/lexicon_v1.json
+  output_sample_rate: 22050           # every engine is resampled to this rate before metrics
+  target_loudness_lufs: -20.0         # measured loudness target of the delivered audio
+  frame_hop: 256                      # FastSpeech 2 mel hop: 22050 / 256 = 86.13 frames per second
+  probe_text: "Take fifty milligrams twice a day after meals."
+  calibration:
+    duration_scales: [0.6, 0.8, 1.0, 1.2, 1.5]
+    pitch_factors: [0.5, 0.7, 0.9, 1.0, 1.1, 1.2, 1.3, 1.5]   # engine input multiplier sweep
+    pitch_semitones: [-1.0, -0.5, 0.0, 0.5, 1.0, 1.5, 2.0]     # requested values in the calibration table
+    energy_db: [-6.0, -3.0, 0.0, 3.0, 6.0]
+    tolerance: {duration: 0.10, pitch_st: 0.40, energy_db: 1.0}
+  request_bounds:                     # requested controls are clamped to these before rendering
+    duration: [0.6, 1.5]
+    pitch_st: [-1.0, 2.0]
+    energy_db: [-6.0, 6.0]
+  prosody:
+    # Word-level targets by role. duration is a multiplier of the engine's own predicted duration.
+    drug:      {duration: 1.10, pitch_st: 0.5, energy_db: 0.0}
+    dose:      {duration: 1.06, pitch_st: 0.0, energy_db: 0.5}
+    frequency: {duration: 1.05, pitch_st: 0.0, energy_db: 0.0}
+    timing:    {duration: 1.04, pitch_st: 0.0, energy_db: 0.0}
+    warning:   {duration: 1.12, pitch_st: 0.8, energy_db: 2.0}
+    neutral:   {duration: 1.00, pitch_st: 0.0, energy_db: 0.0}
+    clause_pause_ms: 180
+    sentence_pause_ms: 420
+    terminal_duration: 1.15           # final word of a sentence is lengthened for closure
