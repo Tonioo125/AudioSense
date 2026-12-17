@@ -1,0 +1,21 @@
+{
+  "python": "3.12.10",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "packages": {
+    "huggingface_hub": "2.7.0",
+    "pandas": "3.1.2",
+    "pyarrow": "26.0.1",
+    "numpy": "2.5.5",
+    "pydantic": "2.14.4",
+    "scikit-learn": "1.10.0",
+    "onnxruntime": "1.32.0",
+    "tokenizers": "0.23.3"
+  },
+  "extra": {
+    "nli": {
+      "id": "cross-encoder/nli-deberta-v3-xsmall",
+      "revision": "a150876415327c80daeff35ca6f68f5ed8cf5c24",
+      "file": "onnx/model_quint8_avx2.onnx"
+    }
+  }
+}

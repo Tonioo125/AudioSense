@@ -1,0 +1,493 @@
+{
+  "python": "3.12.10",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "packages": {
+    "huggingface_hub": "2.7.0",
+    "pandas": "3.1.2",
+    "pyarrow": "26.0.1",
+    "numpy": "2.5.5",
+    "pydantic": "2.14.4",
+    "scikit-learn": "1.10.0",
+    "onnxruntime": "1.32.0",
+    "tokenizers": "0.23.3"
+  },
+  "extra": {
+    "decision": {
+      "rule": "whisper_and_ctc",
+      "ctc_margin": -5.0,
+      "drug_match_threshold": 0.6,
+      "dev_bases": [
+        "b01",
+        "b02",
+        "b03",
+        "b04"
+      ],
+      "test_bases": [
+        "b05",
+        "b06",
+        "b07",
+        "b08",
+        "b09",
+        "b10",
+        "b11",
+        "b12"
+      ]
+    },
+    "asr_models": {
+      "wav2vec2": {
+        "kind": "ctc",
+        "id": "facebook/wav2vec2-base-960h",
+        "revision": "22aad52d435eb6dbaf354bdad9b0da84ce7d6156",
+        "license": "apache-2.0",
+        "method": "",
+        "sample_rate": 16000
+      },
+      "whisper": {
+        "kind": "seq2seq",
+        "id": "openai/whisper-large-v3-turbo",
+        "revision": "41f01f3fe87f28c78e2fbf8b568835947dd65ed9",
+        "license": "mit",
+        "method": "",
+        "sample_rate": 16000
+      },
+      "utmos": {
+        "kind": "mos",
+        "id": "tarepan/SpeechMOS:v1.2.0",
+        "revision": "ed25eacbfa42b99156c36ebec67a733b5dbb9b79",
+        "license": "mit",
+        "method": "utmos22_strong",
+        "sample_rate": 16000
+      }
+    },
+    "dev_bases": [
+      "b01",
+      "b02",
+      "b03",
+      "b04"
+    ],
+    "test_bases": [
+      "b05",
+      "b06",
+      "b07",
+      "b08",
+      "b09",
+      "b10",
+      "b11",
+      "b12"
+    ],
+    "base_texts": {
+      "b01": "Sertraline 50 mg take 1 capsule by mouth once a day after meals",
+      "b02": "Metoclopramide 60 mg take 2 tablets by mouth four times a day with meals",
+      "b03": "Gabapentin 15 mg take 1 capsule by mouth twice a day before meals",
+      "b04": "Pregabalin 90 mg take half a tablet by mouth once a day after meals",
+      "b05": "Omeprazole 30 mg take 1 capsule by mouth three times a day before meals",
+      "b06": "Fluoxetine 40 mg take 1 capsule by mouth once a day after meals",
+      "b07": "Simvastatin 70 mg take 2 tablets by mouth twice a day after meals",
+      "b08": "Azithromycin 90 mg take 2 tablets by mouth once a day before meals",
+      "b09": "Lorazepam 13 mg take 1 capsule by mouth twice a day with meals",
+      "b10": "Escitalopram 18 mg take 1 capsule by mouth once a day before meals",
+      "b11": "Venlafaxine 60 mg take 1 capsule by mouth twice a day after meals",
+      "b12": "Diazepam 15 mg take 1 capsule by mouth three times a day before meals"
+    },
+    "confusion_sets": {
+      "drugs": {
+        "alprazolam": [
+          "lorazepam",
+          "clonazepam",
+          "aripiprazole",
+          "lansoprazole"
+        ],
+        "aripiprazole": [
+          "lansoprazole",
+          "pantoprazole",
+          "esomeprazole",
+          "omeprazole"
+        ],
+        "azithromycin": [
+          "ciprofloxacin",
+          "sertraline",
+          "aripiprazole",
+          "oseltamivir"
+        ],
+        "carbamazepine": [
+          "oxcarbazepine",
+          "olanzapine",
+          "lorazepam",
+          "mirtazapine"
+        ],
+        "ciprofloxacin": [
+          "levofloxacin",
+          "venlafaxine",
+          "fluoxetine",
+          "azithromycin"
+        ],
+        "citalopram": [
+          "escitalopram",
+          "metoclopramide",
+          "divalproex",
+          "ciprofloxacin"
+        ],
+        "clonazepam": [
+          "lorazepam",
+          "temazepam",
+          "alprazolam",
+          "oxcarbazepine"
+        ],
+        "clopidogrel": [
+          "ropinirole",
+          "aripiprazole",
+          "metoclopramide",
+          "warfarin"
+        ],
+        "desvenlafaxine": [
+          "venlafaxine",
+          "sildenafil",
+          "ciprofloxacin",
+          "levofloxacin"
+        ],
+        "diazepam": [
+          "lorazepam",
+          "temazepam",
+          "olanzapine",
+          "clonazepam"
+        ],
+        "divalproex": [
+          "citalopram",
+          "simvastatin",
+          "aripiprazole",
+          "metoclopramide"
+        ],
+        "duloxetine": [
+          "fluoxetine",
+          "rosuvastatin",
+          "simvastatin",
+          "levofloxacin"
+        ],
+        "escitalopram": [
+          "citalopram",
+          "lorazepam",
+          "diazepam",
+          "metoclopramide"
+        ],
+        "esomeprazole": [
+          "omeprazole",
+          "lansoprazole",
+          "aripiprazole",
+          "pantoprazole"
+        ],
+        "eszopiclone": [
+          "esomeprazole",
+          "ropinirole",
+          "lansoprazole",
+          "pantoprazole"
+        ],
+        "finasteride": [
+          "lacosamide",
+          "pantoprazole",
+          "topiramate",
+          "carbamazepine"
+        ],
+        "fluconazole": [
+          "lansoprazole",
+          "pantoprazole",
+          "esomeprazole",
+          "lacosamide"
+        ],
+        "fluoxetine": [
+          "duloxetine",
+          "levofloxacin",
+          "rosuvastatin",
+          "ciprofloxacin"
+        ],
+        "gabapentin": [
+          "pregabalin",
+          "duloxetine",
+          "lamotrigine",
+          "rosuvastatin"
+        ],
+        "lacosamide": [
+          "finasteride",
+          "topiramate",
+          "lorazepam",
+          "lansoprazole"
+        ],
+        "lamotrigine": [
+          "levofloxacin",
+          "lansoprazole",
+          "oseltamivir",
+          "duloxetine"
+        ],
+        "lansoprazole": [
+          "pantoprazole",
+          "esomeprazole",
+          "aripiprazole",
+          "omeprazole"
+        ],
+        "levetiracetam": [
+          "citalopram",
+          "levofloxacin",
+          "simvastatin",
+          "azithromycin"
+        ],
+        "levofloxacin": [
+          "ciprofloxacin",
+          "metoclopramide",
+          "venlafaxine",
+          "fluoxetine"
+        ],
+        "lorazepam": [
+          "diazepam",
+          "clonazepam",
+          "alprazolam",
+          "lacosamide"
+        ],
+        "losartan and hydrochlorothiazide": [
+          "mycophenolate mofetil",
+          "carbamazepine",
+          "metoclopramide",
+          "ciprofloxacin"
+        ],
+        "methylphenidate": [
+          "metoclopramide",
+          "mycophenolate mofetil",
+          "sildenafil",
+          "levofloxacin"
+        ],
+        "metoclopramide": [
+          "citalopram",
+          "methylphenidate",
+          "levofloxacin",
+          "mirtazapine"
+        ],
+        "mirtazapine": [
+          "sertraline",
+          "lacosamide",
+          "venlafaxine",
+          "metoclopramide"
+        ],
+        "montelukast": [
+          "pantoprazole",
+          "methylphenidate",
+          "topiramate",
+          "rosuvastatin"
+        ],
+        "mycophenolate mofetil": [
+          "methylphenidate",
+          "tadalafil",
+          "sildenafil",
+          "ropinirole"
+        ],
+        "olanzapine": [
+          "diazepam",
+          "carbamazepine",
+          "lorazepam",
+          "mirtazapine"
+        ],
+        "omeprazole": [
+          "esomeprazole",
+          "lansoprazole",
+          "pantoprazole",
+          "aripiprazole"
+        ],
+        "oseltamivir": [
+          "valacyclovir",
+          "azithromycin",
+          "lamotrigine",
+          "ropinirole"
+        ],
+        "oxcarbazepine": [
+          "carbamazepine",
+          "clonazepam",
+          "olanzapine",
+          "mirtazapine"
+        ],
+        "pantoprazole": [
+          "lansoprazole",
+          "aripiprazole",
+          "omeprazole",
+          "esomeprazole"
+        ],
+        "pregabalin": [
+          "ciprofloxacin",
+          "trazodone",
+          "rosuvastatin",
+          "gabapentin"
+        ],
+        "ropinirole": [
+          "aripiprazole",
+          "eszopiclone",
+          "clopidogrel",
+          "oseltamivir"
+        ],
+        "rosuvastatin": [
+          "simvastatin",
+          "carbamazepine",
+          "duloxetine",
+          "pregabalin"
+        ],
+        "sertraline": [
+          "mirtazapine",
+          "olanzapine",
+          "azithromycin",
+          "venlafaxine"
+        ],
+        "sildenafil": [
+          "desvenlafaxine",
+          "methylphenidate",
+          "olanzapine",
+          "simvastatin"
+        ],
+        "simvastatin": [
+          "rosuvastatin",
+          "duloxetine",
+          "venlafaxine",
+          "desvenlafaxine"
+        ],
+        "tadalafil": [
+          "valacyclovir",
+          "pantoprazole",
+          "diazepam",
+          "pregabalin"
+        ],
+        "temazepam": [
+          "clonazepam",
+          "diazepam",
+          "lorazepam",
+          "alprazolam"
+        ],
+        "topiramate": [
+          "lacosamide",
+          "tadalafil",
+          "finasteride",
+          "lansoprazole"
+        ],
+        "trazodone": [
+          "lorazepam",
+          "olanzapine",
+          "diazepam",
+          "pregabalin"
+        ],
+        "valacyclovir": [
+          "tadalafil",
+          "oseltamivir",
+          "finasteride",
+          "methylphenidate"
+        ],
+        "venlafaxine": [
+          "desvenlafaxine",
+          "mirtazapine",
+          "levofloxacin",
+          "ciprofloxacin"
+        ],
+        "warfarin": [
+          "lorazepam",
+          "olanzapine",
+          "carbamazepine",
+          "diazepam"
+        ],
+        "zolpidem": [
+          "alprazolam",
+          "valacyclovir",
+          "clopidogrel",
+          "olanzapine"
+        ]
+      },
+      "numbers": {
+        "fifty": [
+          "fifteen"
+        ],
+        "fifteen": [
+          "fifty"
+        ],
+        "thirteen": [
+          "thirty"
+        ],
+        "thirty": [
+          "thirteen"
+        ],
+        "fourteen": [
+          "forty"
+        ],
+        "forty": [
+          "fourteen"
+        ],
+        "sixteen": [
+          "sixty"
+        ],
+        "sixty": [
+          "sixteen"
+        ],
+        "seventeen": [
+          "seventy"
+        ],
+        "seventy": [
+          "seventeen"
+        ],
+        "eighteen": [
+          "eighty"
+        ],
+        "eighty": [
+          "eighteen"
+        ],
+        "nineteen": [
+          "ninety"
+        ],
+        "ninety": [
+          "nineteen"
+        ]
+      },
+      "frequencies": {
+        "once a day": [
+          "twice a day"
+        ],
+        "twice a day": [
+          "once a day",
+          "three times a day"
+        ],
+        "three times a day": [
+          "twice a day",
+          "four times a day"
+        ],
+        "four times a day": [
+          "three times a day"
+        ],
+        "once a week": [
+          "twice a week"
+        ],
+        "twice a week": [
+          "once a week"
+        ],
+        "every day": [
+          "every other day"
+        ],
+        "every other day": [
+          "every day"
+        ]
+      },
+      "timing": {
+        "before meals": [
+          "after meals"
+        ],
+        "after meals": [
+          "before meals"
+        ],
+        "with meals": [
+          "before meals",
+          "after meals"
+        ],
+        "at bedtime": [
+          "in the morning",
+          "at night"
+        ],
+        "in the morning": [
+          "at bedtime",
+          "at night"
+        ],
+        "at night": [
+          "in the morning",
+          "at bedtime"
+        ]
+      }
+    }
+  }
+}

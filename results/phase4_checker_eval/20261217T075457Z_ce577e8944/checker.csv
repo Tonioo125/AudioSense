@@ -1,0 +1,13 @@
+half,kind,n,accept@0.3,accept@0.5,accept@0.7,accept@0.9
+development,added dose,25,0.0,0.0,0.0,0.0
+development,changed number,44,0.0,0.0,0.0,0.0
+development,copied sentence,75,0.92,0.92,0.92,0.92
+development,faithful everyday wording,86,0.895,0.86,0.814,0.744
+development,invented side effect,74,0.041,0.027,0.014,0.014
+development,opposite claim,86,0.0,0.0,0.0,0.0
+test,added dose,25,0.0,0.0,0.0,0.0
+test,changed number,47,0.0,0.0,0.0,0.0
+test,copied sentence,75,0.907,0.907,0.907,0.907
+test,faithful everyday wording,95,0.853,0.821,0.747,0.653
+test,invented side effect,73,0.027,0.027,0.027,0.027
+test,opposite claim,95,0.0,0.0,0.0,0.0

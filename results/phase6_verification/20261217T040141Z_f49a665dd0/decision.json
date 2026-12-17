@@ -1,0 +1,21 @@
+{
+  "rule": "whisper_and_ctc",
+  "ctc_margin": -5.0,
+  "drug_match_threshold": 0.6,
+  "dev_bases": [
+    "b01",
+    "b02",
+    "b03",
+    "b04"
+  ],
+  "test_bases": [
+    "b05",
+    "b06",
+    "b07",
+    "b08",
+    "b09",
+    "b10",
+    "b11",
+    "b12"
+  ]
+}

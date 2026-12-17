@@ -1,0 +1,4 @@
+condition,f0_std_st,f0_skew,f0_kurtosis,dtw_f0_st,energy_mae_db
+fastspeech2_flat,4.098,-1.166,3.548,0.921,13.284
+fastspeech2_planned,3.92,-0.193,1.932,0.857,5.353
+kokoro_planned,2.974,-0.123,3.279,0.0,0.0

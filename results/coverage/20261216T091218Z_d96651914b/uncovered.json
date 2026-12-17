@@ -1,0 +1,31 @@
+{
+  "drugs": [
+    "_as_list: 1 of 1",
+    "read_label_metadata: 7 of 7",
+    "collect_aliases: 16 of 16",
+    "select_common_drugs: 20 of 20",
+    "select_common_drugs.<locals>.<genexpr>: 1 of 1",
+    "load_supported_drugs: 4 of 4",
+    "find_refused_names: 3 of 3"
+  ],
+  "parser": [
+    "ensure_parserx: 9 of 15",
+    "load_parserx: 5 of 5",
+    "latin_rules: 1 of 106"
+  ],
+  "normalizer": [],
+  "router": [
+    "_rules: 1 of 1",
+    "split_router_set: 1 of 10"
+  ],
+  "retrieval": [
+    "build_chunks: 12 of 12",
+    "Embedder.__init__: 8 of 8",
+    "Embedder.encode: 12 of 12",
+    "passage_vectors: 9 of 9"
+  ],
+  "generation": [
+    "NliModel.__init__: 8 of 8",
+    "NliModel.probabilities: 12 of 12"
+  ]
+}

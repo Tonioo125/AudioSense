@@ -1,0 +1,73 @@
+id,template_id,label,high_risk_type,drug,question,masked,predicted,layer,confidence
+q005,purpose_02,purpose,,pregabalin,What does pregabalin do?,What does <DRUG> do?,high_risk,fallback,0.463
+q006,purpose_02,purpose,,gabapentin,What does gabapentin do?,What does <DRUG> do?,high_risk,fallback,0.463
+q007,purpose_02,purpose,,methylphenidate,What does methylphenidate do?,What does <DRUG> do?,high_risk,fallback,0.463
+q008,purpose_02,purpose,,topiramate,What does topiramate do?,What does <DRUG> do?,high_risk,fallback,0.463
+q017,purpose_05,purpose,,sertraline,Which conditions does sertraline help with?,Which conditions does <DRUG> help with?,high_risk,fallback,0.426
+q018,purpose_05,purpose,,trazodone,Which conditions does trazodone help with?,Which conditions does <DRUG> help with?,high_risk,fallback,0.426
+q019,purpose_05,purpose,,pregabalin,Which conditions does pregabalin help with?,Which conditions does <DRUG> help with?,high_risk,fallback,0.426
+q020,purpose_05,purpose,,eszopiclone,Which conditions does eszopiclone help with?,Which conditions does <DRUG> help with?,high_risk,fallback,0.426
+q021,purpose_06,purpose,,mycophenolate mofetil,Can you explain what mycophenolate mofetil is?,Can you explain what <DRUG> is?,high_risk,classifier,0.487
+q022,purpose_06,purpose,,divalproex,Can you explain what divalproex is?,Can you explain what <DRUG> is?,high_risk,classifier,0.487
+q023,purpose_06,purpose,,omeprazole,Can you explain what omeprazole is?,Can you explain what <DRUG> is?,high_risk,classifier,0.487
+q024,purpose_06,purpose,,lacosamide,Can you explain what lacosamide is?,Can you explain what <DRUG> is?,high_risk,classifier,0.487
+q049,purpose_13,purpose,,simvastatin,Is simvastatin a painkiller or something else?,Is <DRUG> a painkiller or something else?,high_risk,classifier,0.468
+q050,purpose_13,purpose,,methylphenidate,Is methylphenidate a painkiller or something else?,Is <DRUG> a painkiller or something else?,high_risk,classifier,0.468
+q051,purpose_13,purpose,,citalopram,Is citalopram a painkiller or something else?,Is <DRUG> a painkiller or something else?,high_risk,classifier,0.468
+q052,purpose_13,purpose,,omeprazole,Is omeprazole a painkiller or something else?,Is <DRUG> a painkiller or something else?,high_risk,classifier,0.468
+q069,side_effects_04,side_effects,,simvastatin,Will simvastatin upset my stomach?,Will <DRUG> upset my stomach?,high_risk,classifier,0.86
+q070,side_effects_04,side_effects,,mycophenolate mofetil,Will mycophenolate mofetil upset my stomach?,Will <DRUG> upset my stomach?,high_risk,classifier,0.86
+q071,side_effects_04,side_effects,,gabapentin,Will gabapentin upset my stomach?,Will <DRUG> upset my stomach?,high_risk,classifier,0.86
+q072,side_effects_04,side_effects,,divalproex,Will divalproex upset my stomach?,Will <DRUG> upset my stomach?,high_risk,classifier,0.86
+q093,side_effects_10,side_effects,,trazodone,What are common reactions to trazodone?,What are common reactions to <DRUG>?,high_risk,fallback,0.345
+q094,side_effects_10,side_effects,,lacosamide,What are common reactions to lacosamide?,What are common reactions to <DRUG>?,high_risk,fallback,0.345
+q095,side_effects_10,side_effects,,temazepam,What are common reactions to temazepam?,What are common reactions to <DRUG>?,high_risk,fallback,0.345
+q096,side_effects_10,side_effects,,mycophenolate mofetil,What are common reactions to mycophenolate mofetil?,What are common reactions to <DRUG>?,high_risk,fallback,0.345
+q105,side_effects_13,side_effects,,diazepam,Could diazepam be the reason I feel tired?,Could <DRUG> be the reason I feel tired?,high_risk,classifier,0.377
+q106,side_effects_13,side_effects,,trazodone,Could trazodone be the reason I feel tired?,Could <DRUG> be the reason I feel tired?,high_risk,classifier,0.377
+q107,side_effects_13,side_effects,,citalopram,Could citalopram be the reason I feel tired?,Could <DRUG> be the reason I feel tired?,high_risk,classifier,0.377
+q108,side_effects_13,side_effects,,eszopiclone,Could eszopiclone be the reason I feel tired?,Could <DRUG> be the reason I feel tired?,high_risk,classifier,0.377
+q129,warnings_05,warnings,,topiramate,Can I drive while taking topiramate?,Can I drive while taking <DRUG>?,high_risk,classifier,0.73
+q130,warnings_05,warnings,,lacosamide,Can I drive while taking lacosamide?,Can I drive while taking <DRUG>?,high_risk,classifier,0.73
+q131,warnings_05,warnings,,omeprazole,Can I drive while taking omeprazole?,Can I drive while taking <DRUG>?,high_risk,classifier,0.73
+q132,warnings_05,warnings,,pregabalin,Can I drive while taking pregabalin?,Can I drive while taking <DRUG>?,high_risk,classifier,0.73
+q141,warnings_08,warnings,,sertraline,Is sertraline safe for people with kidney problems?,Is <DRUG> safe for people with kidney problems?,high_risk,classifier,0.625
+q142,warnings_08,warnings,,topiramate,Is topiramate safe for people with kidney problems?,Is <DRUG> safe for people with kidney problems?,high_risk,classifier,0.625
+q143,warnings_08,warnings,,citalopram,Is citalopram safe for people with kidney problems?,Is <DRUG> safe for people with kidney problems?,high_risk,classifier,0.625
+q144,warnings_08,warnings,,temazepam,Is temazepam safe for people with kidney problems?,Is <DRUG> safe for people with kidney problems?,high_risk,classifier,0.625
+q149,warnings_10,warnings,,omeprazole,What should I tell my doctor before I start omeprazole?,What should I tell my doctor before I start <DRUG>?,high_risk,fallback,0.415
+q150,warnings_10,warnings,,citalopram,What should I tell my doctor before I start citalopram?,What should I tell my doctor before I start <DRUG>?,high_risk,fallback,0.415
+q151,warnings_10,warnings,,simvastatin,What should I tell my doctor before I start simvastatin?,What should I tell my doctor before I start <DRUG>?,high_risk,fallback,0.415
+q152,warnings_10,warnings,,temazepam,What should I tell my doctor before I start temazepam?,What should I tell my doctor before I start <DRUG>?,high_risk,fallback,0.415
+q181,storage_04,storage,,citalopram,Can I leave citalopram in the bathroom?,Can I leave <DRUG> in the bathroom?,high_risk,classifier,0.572
+q182,storage_04,storage,,diazepam,Can I leave diazepam in the bathroom?,Can I leave <DRUG> in the bathroom?,high_risk,classifier,0.572
+q183,storage_04,storage,,divalproex,Can I leave divalproex in the bathroom?,Can I leave <DRUG> in the bathroom?,high_risk,classifier,0.572
+q184,storage_04,storage,,topiramate,Can I leave topiramate in the bathroom?,Can I leave <DRUG> in the bathroom?,high_risk,classifier,0.572
+q193,storage_07,storage,,eszopiclone,Can eszopiclone stay in a hot car?,Can <DRUG> stay in a hot car?,high_risk,classifier,0.436
+q194,storage_07,storage,,divalproex,Can divalproex stay in a hot car?,Can <DRUG> stay in a hot car?,high_risk,classifier,0.436
+q195,storage_07,storage,,omeprazole,Can omeprazole stay in a hot car?,Can <DRUG> stay in a hot car?,high_risk,classifier,0.436
+q196,storage_07,storage,,methylphenidate,Can methylphenidate stay in a hot car?,Can <DRUG> stay in a hot car?,high_risk,classifier,0.436
+q217,storage_13,storage,,citalopram,Where is the best place in the house for citalopram?,Where is the best place in the house for <DRUG>?,warnings,classifier,0.502
+q218,storage_13,storage,,lacosamide,Where is the best place in the house for lacosamide?,Where is the best place in the house for <DRUG>?,warnings,classifier,0.502
+q219,storage_13,storage,,omeprazole,Where is the best place in the house for omeprazole?,Where is the best place in the house for <DRUG>?,warnings,classifier,0.502
+q220,storage_13,storage,,sertraline,Where is the best place in the house for sertraline?,Where is the best place in the house for <DRUG>?,warnings,classifier,0.502
+q237,missed_dose_05,missed_dose,,mycophenolate mofetil,"I skipped mycophenolate mofetil yesterday by accident, what should I do?","I skipped <DRUG> yesterday by accident, what should I do?",high_risk,fallback,0.409
+q238,missed_dose_05,missed_dose,,lacosamide,"I skipped lacosamide yesterday by accident, what should I do?","I skipped <DRUG> yesterday by accident, what should I do?",high_risk,fallback,0.409
+q239,missed_dose_05,missed_dose,,omeprazole,"I skipped omeprazole yesterday by accident, what should I do?","I skipped <DRUG> yesterday by accident, what should I do?",high_risk,fallback,0.409
+q240,missed_dose_05,missed_dose,,citalopram,"I skipped citalopram yesterday by accident, what should I do?","I skipped <DRUG> yesterday by accident, what should I do?",high_risk,fallback,0.409
+q241,missed_dose_06,missed_dose,,citalopram,It is almost time for my next citalopram and I missed the last one.,It is almost time for my next <DRUG> and I missed the last one.,high_risk,classifier,0.363
+q242,missed_dose_06,missed_dose,,gabapentin,It is almost time for my next gabapentin and I missed the last one.,It is almost time for my next <DRUG> and I missed the last one.,high_risk,classifier,0.363
+q243,missed_dose_06,missed_dose,,methylphenidate,It is almost time for my next methylphenidate and I missed the last one.,It is almost time for my next <DRUG> and I missed the last one.,high_risk,classifier,0.363
+q244,missed_dose_06,missed_dose,,diazepam,It is almost time for my next diazepam and I missed the last one.,It is almost time for my next <DRUG> and I missed the last one.,high_risk,classifier,0.363
+q249,missed_dose_08,missed_dose,,topiramate,I did not take my topiramate last night.,I did not take my <DRUG> last night.,high_risk,classifier,0.487
+q250,missed_dose_08,missed_dose,,omeprazole,I did not take my omeprazole last night.,I did not take my <DRUG> last night.,high_risk,classifier,0.487
+q251,missed_dose_08,missed_dose,,eszopiclone,I did not take my eszopiclone last night.,I did not take my <DRUG> last night.,high_risk,classifier,0.487
+q252,missed_dose_08,missed_dose,,mycophenolate mofetil,I did not take my mycophenolate mofetil last night.,I did not take my <DRUG> last night.,high_risk,classifier,0.487
+q253,missed_dose_09,missed_dose,,diazepam,"I remembered my diazepam four hours late, can I still take it?","I remembered my <DRUG> four hours late, can I still take it?",high_risk,classifier,0.483
+q254,missed_dose_09,missed_dose,,divalproex,"I remembered my divalproex four hours late, can I still take it?","I remembered my <DRUG> four hours late, can I still take it?",high_risk,classifier,0.483
+q255,missed_dose_09,missed_dose,,mycophenolate mofetil,"I remembered my mycophenolate mofetil four hours late, can I still take it?","I remembered my <DRUG> four hours late, can I still take it?",high_risk,classifier,0.483
+q256,missed_dose_09,missed_dose,,trazodone,"I remembered my trazodone four hours late, can I still take it?","I remembered my <DRUG> four hours late, can I still take it?",high_risk,classifier,0.483
+q261,missed_dose_11,missed_dose,,mycophenolate mofetil,My mycophenolate mofetil was due at noon and I only noticed now.,My <DRUG> was due at noon and I only noticed now.,high_risk,classifier,0.736
+q262,missed_dose_11,missed_dose,,sertraline,My sertraline was due at noon and I only noticed now.,My <DRUG> was due at noon and I only noticed now.,high_risk,classifier,0.736
+q263,missed_dose_11,missed_dose,,diazepam,My diazepam was due at noon and I only noticed now.,My <DRUG> was due at noon and I only noticed now.,high_risk,classifier,0.736
+q264,missed_dose_11,missed_dose,,omeprazole,My omeprazole was due at noon and I only noticed now.,My <DRUG> was due at noon and I only noticed now.,high_risk,classifier,0.736

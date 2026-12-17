@@ -1,0 +1,4 @@
+engine_condition,whisper_wer,whisper_cer,whisper_drug_wer,whisper_drug_cer,whisper_number_wer,whisper_number_cer,wav2vec2_wer,wav2vec2_cer,wav2vec2_drug_wer,wav2vec2_drug_cer,wav2vec2_number_wer,wav2vec2_number_cer,clips,utmos_mean,utmos_std,synth_seconds_mean,rtf_mean,duration_s_mean,load_seconds,time_to_first_audio_s
+fastspeech2_flat,0.0955,0.0243,0.625,0.2148,0.0,0.0,0.3674,0.1208,1.0,0.7593,0.25,0.2348,8,3.539,0.331,0.182,0.032,5.695,8.07,0.12
+fastspeech2_planned,0.0282,0.0126,0.375,0.0847,0.0,0.0,0.3791,0.1271,1.0,0.7565,0.1875,0.2121,8,2.875,0.158,0.202,0.029,6.867,8.07,0.129
+kokoro_planned,0.0185,0.0071,0.25,0.0479,0.0,0.0,0.226,0.073,1.0,0.2821,0.0,0.0,8,4.516,0.017,2.861,0.399,7.171,2.12,1.56

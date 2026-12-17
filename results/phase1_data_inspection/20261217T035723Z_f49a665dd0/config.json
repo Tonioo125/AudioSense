@@ -1,0 +1,277 @@
+{
+  "project": {
+    "name": "audiosense",
+    "seed": 1234,
+    "results_dir": "results",
+    "n_medicines": 50,
+    "budget_usd": 10.0,
+    "backend": "fastapi"
+  },
+  "data": {
+    "hf_repo": "obadakr/plainpairs",
+    "revision": "v0.1.0",
+    "revision_commit": "4ee94754872214eb9f00e0a9a5b5f359cb431241",
+    "configuration": "current",
+    "tables": [
+      "labels",
+      "patient_texts",
+      "section_pairs",
+      "codes",
+      "text_patient"
+    ],
+    "optional_tables": [
+      "text_prescriber"
+    ],
+    "download_optional": false,
+    "extra_files": [
+      "manifest.json",
+      "LICENSES.md",
+      "README.md"
+    ],
+    "raw_dir": "data/raw/plainpairs"
+  },
+  "llm": {
+    "experiment_provider": "gemini",
+    "experiment_model": null,
+    "dev_provider": "gemini",
+    "dev_model": null
+  },
+  "models": {
+    "tts_controllable": "fastspeech2",
+    "tts_vocoder": "hifigan",
+    "tts_quality_reference": "kokoro",
+    "tts_classic_baseline": null,
+    "tts_cloud_ssml": null,
+    "asr_wav2vec2_ctc": "wav2vec2",
+    "asr_whisper": "whisper"
+  },
+  "hardware": {
+    "device": "auto",
+    "detected": "NVIDIA GeForce RTX 3050 6GB Laptop GPU, Windows 11, Python 3.12 (Phase 5-6 measurements on CUDA: torch 2.11.0+cu130, torchaudio 2.11.0+cu130; requirements-speech.txt pins CPU wheels)"
+  },
+  "parser": {
+    "parserx_repo": "coderxio/parserx",
+    "parserx_commit": "85d213cd9225ddb7d7f3dbfedb95680d1238ad75",
+    "parserx_tree_sha256": "45d63391bc6994f9bf6c36c7c34c361c69eb021806409890adbe74537cab9fd0",
+    "vendor_dir": "vendor/parserx"
+  },
+  "drugs": {
+    "supported_list": "data/supported_drugs.csv",
+    "refused_list": "data/known_drug_names.csv",
+    "fuzzy_threshold": 0.9,
+    "fuzzy_margin": 0.05,
+    "fuzzy_min_len": 5
+  },
+  "router": {
+    "test_fraction": 0.3,
+    "high_risk_prob_threshold": 0.3,
+    "min_confidence": 0.5
+  },
+  "testsets": {
+    "prescriptions": "data/testsets/prescriptions_v1.csv",
+    "router_questions": "data/testsets/router_questions_v1.csv"
+  },
+  "retrieval": {
+    "candidates": {
+      "minilm": {
+        "id": "sentence-transformers/all-MiniLM-L6-v2",
+        "revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+        "pooling": "mean",
+        "query_prefix": ""
+      },
+      "bge": {
+        "id": "BAAI/bge-small-en-v1.5",
+        "revision": "5c38ec7c405ec4b44b94cc5a9bb96e735b38267a",
+        "pooling": "cls",
+        "query_prefix": "Represent this sentence for searching relevant passages: "
+      }
+    },
+    "system": "bge/dense",
+    "index_dir": "data/processed/kb",
+    "chunk_max_words": 80,
+    "top_k": 3
+  },
+  "generation": {
+    "nli": {
+      "id": "cross-encoder/nli-deberta-v3-xsmall",
+      "revision": "a150876415327c80daeff35ca6f68f5ed8cf5c24",
+      "file": "onnx/model_quint8_avx2.onnx"
+    },
+    "support_threshold": 0.7,
+    "max_sentences": 4,
+    "usd_per_million_input": null,
+    "usd_per_million_output": null
+  },
+  "speech": {
+    "engines": {
+      "fastspeech2": {
+        "kind": "controllable",
+        "id": "speechbrain/tts-fastspeech2-ljspeech",
+        "revision": "c50d854a2b3f6be0e08b694c67a92ca56228de18",
+        "license": "apache-2.0",
+        "dir": "models/speechbrain/tts-fastspeech2-ljspeech",
+        "voice": "",
+        "sample_rate": 22050
+      },
+      "hifigan": {
+        "kind": "vocoder",
+        "id": "speechbrain/tts-hifigan-ljspeech",
+        "revision": "17fbdc3aae35b81e1554111fa54eab5f2b70cedb",
+        "license": "apache-2.0",
+        "dir": "models/speechbrain/tts-hifigan-ljspeech",
+        "voice": "",
+        "sample_rate": 22050
+      },
+      "kokoro": {
+        "kind": "quality_reference",
+        "id": "hexgrad/Kokoro-82M",
+        "revision": "f3ff3571791e39611d31c381e3a41a3af07b4987",
+        "license": "apache-2.0",
+        "dir": "models/kokoro",
+        "voice": "af_heart",
+        "sample_rate": 24000
+      }
+    },
+    "asr": {
+      "wav2vec2": {
+        "kind": "ctc",
+        "id": "facebook/wav2vec2-base-960h",
+        "revision": "22aad52d435eb6dbaf354bdad9b0da84ce7d6156",
+        "license": "apache-2.0",
+        "method": "",
+        "sample_rate": 16000
+      },
+      "whisper": {
+        "kind": "seq2seq",
+        "id": "openai/whisper-large-v3-turbo",
+        "revision": "41f01f3fe87f28c78e2fbf8b568835947dd65ed9",
+        "license": "mit",
+        "method": "",
+        "sample_rate": 16000
+      },
+      "utmos": {
+        "kind": "mos",
+        "id": "tarepan/SpeechMOS:v1.2.0",
+        "revision": "ed25eacbfa42b99156c36ebec67a733b5dbb9b79",
+        "license": "mit",
+        "method": "utmos22_strong",
+        "sample_rate": 16000
+      }
+    },
+    "verification": {
+      "ctc_margin_candidates": [
+        -15.0,
+        -10.0,
+        -5.0,
+        -2.0,
+        0.0,
+        1.0,
+        2.0,
+        4.0
+      ],
+      "drug_match_threshold": 0.65,
+      "drug_threshold_candidates": [
+        0.6,
+        0.65,
+        0.7,
+        0.72,
+        0.75,
+        0.8
+      ],
+      "combine_rules": [
+        "whisper_and_ctc",
+        "majority",
+        "all",
+        "whisper_or_ctc",
+        "whisper_or_w2v2"
+      ],
+      "ctc_region_pad_frames": 4,
+      "dev_fraction": 0.3
+    },
+    "lexicon_version": "v1",
+    "lexicon_file": "data/lexicon_v1.json",
+    "output_sample_rate": 22050,
+    "target_loudness_lufs": -20.0,
+    "frame_hop": 256,
+    "probe_text": "Take fifty milligrams twice a day after meals.",
+    "calibration": {
+      "duration_scales": [
+        0.6,
+        0.8,
+        1.0,
+        1.2,
+        1.5
+      ],
+      "pitch_semitones": [
+        -1.0,
+        -0.5,
+        0.0,
+        0.5,
+        1.0,
+        1.5,
+        2.0
+      ],
+      "energy_db": [
+        -6.0,
+        -3.0,
+        0.0,
+        3.0,
+        6.0
+      ],
+      "tolerance": {
+        "duration": 0.1,
+        "pitch_st": 0.4,
+        "energy_db": 1.0
+      }
+    },
+    "request_bounds": {
+      "duration": [
+        0.6,
+        1.5
+      ],
+      "pitch_st": [
+        -1.0,
+        2.0
+      ],
+      "energy_db": [
+        -6.0,
+        6.0
+      ]
+    },
+    "prosody": {
+      "drug": {
+        "duration": 1.1,
+        "pitch_st": 0.5,
+        "energy_db": 0.0
+      },
+      "dose": {
+        "duration": 1.06,
+        "pitch_st": 0.0,
+        "energy_db": 0.5
+      },
+      "frequency": {
+        "duration": 1.05,
+        "pitch_st": 0.0,
+        "energy_db": 0.0
+      },
+      "timing": {
+        "duration": 1.04,
+        "pitch_st": 0.0,
+        "energy_db": 0.0
+      },
+      "warning": {
+        "duration": 1.12,
+        "pitch_st": 0.8,
+        "energy_db": 2.0
+      },
+      "neutral": {
+        "duration": 1.0,
+        "pitch_st": 0.0,
+        "energy_db": 0.0
+      },
+      "clause_pause_ms": 180,
+      "sentence_pause_ms": 420,
+      "terminal_duration": 1.15
+    }
+  }
+}

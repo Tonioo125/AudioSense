@@ -1,0 +1,63 @@
+{
+  "python": "3.12.10",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "packages": {
+    "huggingface_hub": "2.7.0",
+    "pandas": "3.1.2",
+    "pyarrow": "26.0.1",
+    "numpy": "2.5.5",
+    "pydantic": "2.14.4"
+  },
+  "extra": {
+    "download": {
+      "data/current/labels.parquet": {
+        "bytes": 20232902,
+        "sha256": "e2051c07d84d88c2d79f6446e59fa1e6e93061540150857d43a5337ac20bc25d",
+        "hub_sha256": "e2051c07d84d88c2d79f6446e59fa1e6e93061540150857d43a5337ac20bc25d",
+        "verified": true
+      },
+      "data/current/patient_texts.parquet": {
+        "bytes": 2481702,
+        "sha256": "3037dc7c4d9a90bb4d418cbcf37387d9ed90359432711e1da9383fecacbdc66c",
+        "hub_sha256": "3037dc7c4d9a90bb4d418cbcf37387d9ed90359432711e1da9383fecacbdc66c",
+        "verified": true
+      },
+      "data/current/section_pairs.parquet": {
+        "bytes": 5112444,
+        "sha256": "20b3ca450a9854dd117458ee4993fedc330df433a4d7e84f1dec5150ddada863",
+        "hub_sha256": "20b3ca450a9854dd117458ee4993fedc330df433a4d7e84f1dec5150ddada863",
+        "verified": true
+      },
+      "data/current/codes.parquet": {
+        "bytes": 2916198,
+        "sha256": "89111ed1673bed07661779357206a663a35d16435b2c972c24536ac51d4e139c",
+        "hub_sha256": "89111ed1673bed07661779357206a663a35d16435b2c972c24536ac51d4e139c",
+        "verified": true
+      },
+      "data/current/text_patient.parquet": {
+        "bytes": 41400336,
+        "sha256": "648117688ab2040de1e1135944ebf2d61e925ec6431032b7b7313c38e5d9ad9e",
+        "hub_sha256": "648117688ab2040de1e1135944ebf2d61e925ec6431032b7b7313c38e5d9ad9e",
+        "verified": true
+      },
+      "manifest.json": {
+        "bytes": 6338,
+        "sha256": "6579edbb8ab535f7071bd0bc095aa911ca18aba8d61035d44870d94800d73e28",
+        "hub_sha256": null,
+        "verified": true
+      },
+      "LICENSES.md": {
+        "bytes": 2853,
+        "sha256": "bf8447c4d5ffb39472f5493f5abc07386a70b67e775fc3a21ad965c6f903eac7",
+        "hub_sha256": null,
+        "verified": true
+      },
+      "README.md": {
+        "bytes": 13102,
+        "sha256": "fda7cdc470a3a175b15d54de912b1181eb5ec715bf1b0a679db116fec9c17dc7",
+        "hub_sha256": null,
+        "verified": true
+      }
+    }
+  }
+}

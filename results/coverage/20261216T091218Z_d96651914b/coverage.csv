@@ -1,0 +1,7 @@
+component,lines,executed,percent
+drugs,82,31,37.8
+parser,231,216,93.5
+normalizer,129,129,100.0
+router,57,55,96.5
+retrieval,132,91,68.9
+generation,109,89,81.7
