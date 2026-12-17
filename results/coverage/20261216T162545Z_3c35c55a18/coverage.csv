@@ -1,0 +1,13 @@
+component,lines,executed,percent
+drugs,82,31,37.8
+parser,231,216,93.5
+normalizer,129,129,100.0
+router,57,55,96.5
+retrieval,132,107,81.1
+generation,109,89,81.7
+speech_lexicon,108,71,65.7
+speech_prosody,44,42,95.5
+speech_audio,128,114,89.1
+speech_engines,235,163,69.4
+speech_calibration,85,18,21.2
+speech_demo,13,0,0.0

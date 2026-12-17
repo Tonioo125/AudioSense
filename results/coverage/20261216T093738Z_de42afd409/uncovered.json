@@ -1,0 +1,112 @@
+{
+  "drugs": [
+    "_as_list: 1 of 1",
+    "read_label_metadata: 7 of 7",
+    "collect_aliases: 16 of 16",
+    "select_common_drugs: 20 of 20",
+    "select_common_drugs.<locals>.<genexpr>: 1 of 1",
+    "load_supported_drugs: 4 of 4",
+    "find_refused_names: 3 of 3"
+  ],
+  "parser": [
+    "ensure_parserx: 9 of 15",
+    "load_parserx: 5 of 5",
+    "latin_rules: 1 of 106"
+  ],
+  "normalizer": [],
+  "router": [
+    "_rules: 1 of 1",
+    "split_router_set: 1 of 10"
+  ],
+  "retrieval": [
+    "build_chunks: 12 of 12",
+    "Embedder.__init__: 8 of 8",
+    "Embedder.encode: 12 of 12",
+    "passage_vectors: 9 of 9"
+  ],
+  "generation": [
+    "NliModel.__init__: 8 of 8",
+    "NliModel.probabilities: 12 of 12"
+  ],
+  "speech_lexicon": [
+    "ipa_to_arpabet: 25 of 25",
+    "split_stress: 3 of 3",
+    "syllabify: 13 of 13",
+    "to_ipa: 12 of 12",
+    "to_respelling: 16 of 16",
+    "pronouncer: 3 of 3",
+    "pronounce: 3 of 3",
+    "lexicon_entry: 8 of 8",
+    "drug_name_words: 5 of 5",
+    "build_lexicon: 12 of 12",
+    "load_lexicon: 2 of 2",
+    "engine_phoneme_vocab: 3 of 3"
+  ],
+  "speech_prosody": [
+    "ProsodyPlan.requested_duration_scale: 1 of 1",
+    "word_role: 5 of 5",
+    "sentence_role: 5 of 5",
+    "clamp_control: 2 of 2",
+    "plan_words: 22 of 22",
+    "plan_sentence: 7 of 7",
+    "plan_script: 1 of 1",
+    "plan_table: 1 of 1"
+  ],
+  "speech_audio": [
+    "to_mono: 6 of 6",
+    "resample_audio: 6 of 6",
+    "rms: 2 of 2",
+    "db_of: 1 of 1",
+    "measure_loudness: 4 of 4",
+    "normalize_loudness: 9 of 9",
+    "apply_span_gain: 11 of 11",
+    "insert_pauses: 14 of 14",
+    "f0_contour: 5 of 5",
+    "f0_stats: 13 of 13",
+    "speech_metrics: 7 of 7",
+    "RenderedSpeech.duration: 1 of 1",
+    "RenderedSpeech.metrics: 1 of 1",
+    "RenderedSpeech.word_durations: 1 of 1",
+    "RenderedSpeech.save: 5 of 5",
+    "join_rendered: 6 of 6"
+  ],
+  "speech_engines": [
+    "speech_stack_ready: 3 of 3",
+    "load_bundle: 6 of 6",
+    "FastSpeech2Engine.__init__: 2 of 2",
+    "FastSpeech2Engine.load: 16 of 16",
+    "FastSpeech2Engine.sample_rate: 1 of 1",
+    "FastSpeech2Engine.word_phonemes: 10 of 10",
+    "FastSpeech2Engine.tokenize: 27 of 27",
+    "FastSpeech2Engine.predict: 7 of 7",
+    "FastSpeech2Engine.vocode: 4 of 4",
+    "FastSpeech2Engine.synthesize: 35 of 35",
+    "FastSpeech2Engine.synthesize.<locals>.expand: 2 of 2",
+    "KokoroEngine.__init__: 2 of 2",
+    "KokoroEngine.load: 12 of 12",
+    "KokoroEngine.phonemes: 1 of 1",
+    "KokoroEngine.clauses: 10 of 10",
+    "KokoroEngine.synthesize: 20 of 20",
+    "render_ssml: 10 of 10",
+    "plan_cache_key: 3 of 3",
+    "get_engine: 11 of 11"
+  ],
+  "speech_calibration": [
+    "PitchCurve.usable: 1 of 1",
+    "PitchCurve.to_factors: 1 of 1",
+    "uniform_plan: 3 of 3",
+    "longest_monotone: 6 of 6",
+    "fit_pitch_curve: 12 of 12",
+    "usable_bounds: 8 of 8",
+    "axis_calibration: 5 of 5",
+    "calibrate_duration: 8 of 8",
+    "calibrate_pitch: 8 of 8",
+    "calibrate_energy: 15 of 15",
+    "calibrate_engine: 16 of 16",
+    "calibration_table: 3 of 3",
+    "calibration_summary: 4 of 4"
+  ],
+  "speech_demo": [
+    "role_contrast: 9 of 9"
+  ]
+}

@@ -1,0 +1,169 @@
+{
+  "drugs": [
+    "_as_list: 1 of 1",
+    "read_label_metadata: 7 of 7",
+    "collect_aliases: 16 of 16",
+    "select_common_drugs: 20 of 20",
+    "select_common_drugs.<locals>.<genexpr>: 1 of 1",
+    "load_supported_drugs: 4 of 4",
+    "find_refused_names: 3 of 3"
+  ],
+  "parser": [
+    "ensure_parserx: 9 of 15",
+    "load_parserx: 5 of 5",
+    "latin_rules: 1 of 106"
+  ],
+  "normalizer": [],
+  "router": [
+    "_rules: 1 of 1",
+    "split_router_set: 1 of 10"
+  ],
+  "retrieval": [
+    "build_chunks: 12 of 12",
+    "Embedder.__init__: 8 of 8",
+    "Embedder.encode: 12 of 12",
+    "passage_vectors: 9 of 9"
+  ],
+  "generation": [
+    "NliModel.__init__: 8 of 8",
+    "NliModel.probabilities: 12 of 12"
+  ],
+  "speech_lexicon": [
+    "ipa_to_arpabet: 2 of 30",
+    "syllabify: 1 of 13",
+    "to_respelling: 1 of 14",
+    "lexicon_entry: 8 of 8",
+    "drug_name_words: 5 of 5",
+    "build_lexicon: 12 of 12",
+    "load_lexicon: 2 of 2"
+  ],
+  "speech_prosody": [
+    "ProsodyPlan.requested_duration_scale: 1 of 1",
+    "plan_table: 1 of 1"
+  ],
+  "speech_audio": [
+    "to_mono: 2 of 6",
+    "resample_audio: 1 of 6",
+    "measure_loudness: 1 of 4",
+    "normalize_loudness: 2 of 9",
+    "shift_span_pitch: 8 of 26",
+    "shift_span_pitch.<locals>.default_shifter: 18 of 18",
+    "f0_contour: 5 of 5",
+    "f0_stats: 13 of 13",
+    "speech_metrics: 7 of 7",
+    "RenderedSpeech.duration: 1 of 1",
+    "RenderedSpeech.metrics: 1 of 1",
+    "RenderedSpeech.word_durations: 1 of 1",
+    "RenderedSpeech.save: 5 of 5",
+    "join_rendered: 6 of 6"
+  ],
+  "speech_engines": [
+    "speech_stack_ready: 1 of 1",
+    "speech_engine_folder: 6 of 6",
+    "load_bundle: 6 of 6",
+    "FastSpeech2Engine.__init__: 5 of 5",
+    "FastSpeech2Engine.load: 18 of 18",
+    "FastSpeech2Engine.sample_rate: 1 of 1",
+    "FastSpeech2Engine.word_phonemes: 11 of 11",
+    "FastSpeech2Engine.tokenize: 27 of 27",
+    "FastSpeech2Engine.predict: 7 of 7",
+    "FastSpeech2Engine.vocode: 4 of 4",
+    "FastSpeech2Engine.synthesize: 46 of 46",
+    "KokoroEngine.load: 15 of 15",
+    "KokoroEngine.load.<locals>.fetch: 5 of 5",
+    "KokoroEngine.phonemes: 1 of 1",
+    "KokoroEngine.clauses: 1 of 10",
+    "KokoroEngine.synthesize: 25 of 25",
+    "synthesize_cached: 1 of 22",
+    "get_engine: 11 of 11"
+  ],
+  "speech_calibration": [
+    "uniform_plan: 3 of 3",
+    "fit_pitch_curve: 12 of 12",
+    "calibrate_duration: 8 of 8",
+    "calibrate_pitch: 8 of 8",
+    "calibrate_energy: 15 of 15",
+    "calibrate_engine: 17 of 17",
+    "calibration_table: 3 of 3",
+    "calibration_summary: 4 of 4"
+  ],
+  "speech_demo": [
+    "role_contrast: 9 of 9"
+  ],
+  "speech_verify": [
+    "canonical_words: 1 of 13",
+    "phrase_in_tokens: 2 of 7",
+    "drug_match_scores: 1 of 15",
+    "drug_confusion_sets: 22 of 24",
+    "confusable_alternatives: 5 of 24",
+    "ctc_log_likelihood: 1 of 28",
+    "ctc_check_from_evidence: 2 of 16",
+    "combine_checks: 1 of 39",
+    "_replace_strength: 1 of 5",
+    "_replace_phrase: 1 of 4",
+    "inject_error: 3 of 23"
+  ],
+  "speech_asr": [
+    "get_asr: 22 of 22",
+    "wav2vec2_log_probs: 9 of 9",
+    "asr_transcript: 13 of 13",
+    "mos_score: 8 of 8",
+    "align_expected_words: 45 of 45",
+    "ctc_slot_evidence: 33 of 33",
+    "ctc_check: 2 of 2",
+    "verify_audio: 13 of 13"
+  ],
+  "speech_eval": [
+    "aligned_word_errors: 5 of 22",
+    "grouped_error_rates: 1 of 23",
+    "render_prescription_script: 7 of 7",
+    "verification_checks_from_evidence: 4 of 4",
+    "verification_summary_table: 17 of 17",
+    "run_verification_experiment: 106 of 106",
+    "semitone_f0: 3 of 3",
+    "pitch_moments: 1 of 6",
+    "energy_contour_db: 8 of 8",
+    "dtw_mean_abs: 3 of 21",
+    "word_prosody_rows: 25 of 25",
+    "role_summary: 4 of 4",
+    "prosody_metrics_table: 14 of 14",
+    "plot_prosody_examples: 31 of 31",
+    "render_drug_carrier: 8 of 8",
+    "model_parameters: 5 of 5",
+    "model_disk_bytes: 7 of 7",
+    "run_prosody_experiment: 19 of 19",
+    "_render_pronunciation: 10 of 10",
+    "run_pronunciation_experiment: 32 of 32",
+    "run_quality_experiment: 80 of 80"
+  ],
+  "app": [
+    "_validate_text: 1 of 6",
+    "_dose_spoken: 1 of 5",
+    "app_speech_content: 2 of 30",
+    "app_template_content: 10 of 19",
+    "_ask_core: 39 of 60",
+    "_verification_response: 10 of 10",
+    "encode_wav_base64: 1 of 6",
+    "decode_wav_base64: 2 of 14",
+    "_synthesize_verified: 13 of 15",
+    "_synthesize_verified.<locals>.render_primary: 4 of 4",
+    "_synthesize_verified.<locals>.render_conservative: 4 of 4",
+    "_synthesize_verified.<locals>.render_template: 4 of 4",
+    "_synthesize_verified.<locals>.verify_candidate: 6 of 6",
+    "ask_endpoint: 1 of 9",
+    "synthesize_endpoint: 11 of 18",
+    "verify_endpoint: 18 of 29",
+    "source_endpoint: 1 of 4"
+  ],
+  "human_eval": [
+    "select_warning_sentence: 5 of 26",
+    "_stimulus_ref: 2 of 2",
+    "build_human_manifest: 110 of 110",
+    "write_human_package: 1 of 13",
+    "run_human_package_generation: 14 of 14",
+    "_matches_recall_groups: 1 of 7",
+    "_load_manifest: 1 of 3",
+    "analyze_human_responses: 11 of 188",
+    "latest_human_manifest: 2 of 2"
+  ]
+}

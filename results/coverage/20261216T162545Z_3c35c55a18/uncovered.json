@@ -1,0 +1,83 @@
+{
+  "drugs": [
+    "_as_list: 1 of 1",
+    "read_label_metadata: 7 of 7",
+    "collect_aliases: 16 of 16",
+    "select_common_drugs: 20 of 20",
+    "select_common_drugs.<locals>.<genexpr>: 1 of 1",
+    "load_supported_drugs: 4 of 4",
+    "find_refused_names: 3 of 3"
+  ],
+  "parser": [
+    "ensure_parserx: 9 of 15",
+    "load_parserx: 5 of 5",
+    "latin_rules: 1 of 106"
+  ],
+  "normalizer": [],
+  "router": [
+    "_rules: 1 of 1",
+    "split_router_set: 1 of 10"
+  ],
+  "retrieval": [
+    "build_chunks: 12 of 12",
+    "Embedder.__init__: 8 of 8",
+    "Embedder.encode: 1 of 12",
+    "passage_vectors: 4 of 9"
+  ],
+  "generation": [
+    "NliModel.__init__: 8 of 8",
+    "NliModel.probabilities: 12 of 12"
+  ],
+  "speech_lexicon": [
+    "ipa_to_arpabet: 2 of 30",
+    "syllabify: 1 of 13",
+    "to_respelling: 1 of 14",
+    "pronouncer: 3 of 3",
+    "pronounce: 3 of 3",
+    "lexicon_entry: 8 of 8",
+    "drug_name_words: 5 of 5",
+    "build_lexicon: 12 of 12",
+    "load_lexicon: 2 of 2"
+  ],
+  "speech_prosody": [
+    "ProsodyPlan.requested_duration_scale: 1 of 1",
+    "plan_table: 1 of 1"
+  ],
+  "speech_audio": [
+    "measure_loudness: 1 of 4",
+    "normalize_loudness: 2 of 9",
+    "shift_span_pitch: 2 of 25",
+    "f0_contour: 1 of 5",
+    "RenderedSpeech.word_durations: 1 of 1",
+    "RenderedSpeech.save: 1 of 5",
+    "join_rendered: 6 of 6"
+  ],
+  "speech_engines": [
+    "speech_stack_ready: 3 of 3",
+    "load_bundle: 6 of 6",
+    "FastSpeech2Engine.__init__: 4 of 4",
+    "FastSpeech2Engine.load: 18 of 18",
+    "FastSpeech2Engine.word_phonemes: 6 of 10",
+    "FastSpeech2Engine.synthesize: 1 of 46",
+    "KokoroEngine.load: 15 of 15",
+    "KokoroEngine.load.<locals>.fetch: 5 of 5",
+    "KokoroEngine.phonemes: 1 of 1",
+    "KokoroEngine.clauses: 1 of 10",
+    "KokoroEngine.synthesize: 3 of 25",
+    "synthesize_cached: 1 of 22",
+    "get_engine: 8 of 11"
+  ],
+  "speech_calibration": [
+    "fit_pitch_curve: 12 of 12",
+    "calibrate_duration: 8 of 8",
+    "calibrate_pitch: 8 of 8",
+    "calibrate_energy: 15 of 15",
+    "calibrate_engine: 17 of 17",
+    "calibration_table: 3 of 3",
+    "calibration_summary: 4 of 4"
+  ],
+  "speech_demo": [
+    "role_contrast: 9 of 9",
+    "render_metrics: 4 of 4"
+  ]
+}

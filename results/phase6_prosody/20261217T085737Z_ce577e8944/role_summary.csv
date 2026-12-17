@@ -1,0 +1,13 @@
+condition,group,words,duration_s,f0_mean_hz,energy_db
+fastspeech2_flat,dose,4,0.395,216.405,-20.8
+fastspeech2_flat,other,16,0.312,199.896,-19.759
+fastspeech2_flat,timing,2,0.41,195.2,-21.415
+fastspeech2_flat,warning,3,0.2,261.18,-17.547
+fastspeech2_planned,dose,4,0.4,212.165,-19.438
+fastspeech2_planned,other,16,0.33,201.735,-19.761
+fastspeech2_planned,timing,2,0.33,185.795,-22.04
+fastspeech2_planned,warning,3,0.207,266.627,-17.31
+kokoro_planned,dose,4,0.335,217.745,-19.078
+kokoro_planned,other,16,0.265,198.482,-19.556
+kokoro_planned,timing,2,0.27,194.91,-22.665
+kokoro_planned,warning,3,0.167,246.793,-16.393

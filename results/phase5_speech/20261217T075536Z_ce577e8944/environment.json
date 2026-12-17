@@ -1,0 +1,276 @@
+{
+  "python": "3.12.10",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "packages": {
+    "huggingface_hub": "2.7.0",
+    "pandas": "3.1.2",
+    "pyarrow": "26.0.1",
+    "numpy": "2.5.5",
+    "pydantic": "2.14.4",
+    "scikit-learn": "1.10.0",
+    "onnxruntime": "1.32.0",
+    "tokenizers": "0.23.3"
+  },
+  "extra": {
+    "engines": [
+      "fastspeech2",
+      "hifigan",
+      "kokoro"
+    ],
+    "devices": {
+      "fastspeech2": "cuda",
+      "kokoro": "cuda"
+    },
+    "speech_packages": {
+      "torch": "2.11.0+cu130",
+      "torchaudio": "2.11.0+cu130",
+      "speechbrain": "1.1.2",
+      "kokoro": "0.9.4",
+      "misaki": "0.9.4",
+      "soundfile": "0.14.0",
+      "pyloudnorm": "0.1.1",
+      "praat-parselmouth": "0.4.7",
+      "hyperpyyaml": "1.2.3",
+      "transformers": "5.27.1",
+      "espeakng-loader": "0.2.4",
+      "spacy": "3.8.21"
+    },
+    "calibrations": {
+      "fastspeech2": {
+        "engine": "fastspeech2",
+        "probe": "Take fifty milligrams twice a day after meals.",
+        "measured_at": "2026-12-17T07:55:15+00:00",
+        "axes": {
+          "duration": {
+            "axis": "duration",
+            "unit": "ratio",
+            "tolerance": 0.1,
+            "requested_bounds": [
+              0.6,
+              1.5
+            ],
+            "usable_bounds": [
+              0.6,
+              1.5
+            ],
+            "max_abs_error": 0.021,
+            "monotone": true,
+            "rows": [
+              {
+                "requested": 0.6,
+                "measured": 0.6154,
+                "error": 0.0154,
+                "ok": true
+              },
+              {
+                "requested": 0.8,
+                "measured": 0.8148,
+                "error": 0.0148,
+                "ok": true
+              },
+              {
+                "requested": 1.0,
+                "measured": 1.0,
+                "error": 0.0,
+                "ok": true
+              },
+              {
+                "requested": 1.2,
+                "measured": 1.1855,
+                "error": -0.0145,
+                "ok": true
+              },
+              {
+                "requested": 1.5,
+                "measured": 1.4792,
+                "error": -0.0208,
+                "ok": true
+              }
+            ]
+          },
+          "pitch": {
+            "axis": "pitch",
+            "unit": "semitones",
+            "tolerance": 0.4,
+            "requested_bounds": [
+              -1.0,
+              2.0
+            ],
+            "usable_bounds": [
+              -1.0,
+              2.0
+            ],
+            "max_abs_error": 0.1,
+            "monotone": true,
+            "rows": [
+              {
+                "requested": -1.0,
+                "measured": -0.93,
+                "error": 0.07,
+                "ok": true
+              },
+              {
+                "requested": -0.5,
+                "measured": -0.551,
+                "error": -0.051,
+                "ok": true
+              },
+              {
+                "requested": 0.0,
+                "measured": 0.0,
+                "error": 0.0,
+                "ok": true
+              },
+              {
+                "requested": 0.5,
+                "measured": 0.4,
+                "error": -0.1,
+                "ok": true
+              },
+              {
+                "requested": 1.0,
+                "measured": 0.916,
+                "error": -0.084,
+                "ok": true
+              },
+              {
+                "requested": 1.5,
+                "measured": 1.45,
+                "error": -0.05,
+                "ok": true
+              },
+              {
+                "requested": 2.0,
+                "measured": 1.909,
+                "error": -0.091,
+                "ok": true
+              }
+            ]
+          },
+          "energy": {
+            "axis": "energy",
+            "unit": "dB",
+            "tolerance": 1.0,
+            "requested_bounds": [
+              -6.0,
+              6.0
+            ],
+            "usable_bounds": [
+              -6.0,
+              6.0
+            ],
+            "max_abs_error": 0.024,
+            "monotone": true,
+            "rows": [
+              {
+                "requested": -6.0,
+                "measured": -5.976,
+                "error": 0.024,
+                "ok": true
+              },
+              {
+                "requested": -3.0,
+                "measured": -2.991,
+                "error": 0.009,
+                "ok": true
+              },
+              {
+                "requested": 0.0,
+                "measured": 0.0,
+                "error": 0.0,
+                "ok": true
+              },
+              {
+                "requested": 3.0,
+                "measured": 2.994,
+                "error": -0.006,
+                "ok": true
+              },
+              {
+                "requested": 6.0,
+                "measured": 5.99,
+                "error": -0.01,
+                "ok": true
+              }
+            ]
+          }
+        },
+        "curve": {
+          "semitones": [
+            -0.93,
+            -0.475,
+            0.0,
+            0.64,
+            1.089,
+            1.813,
+            2.116
+          ],
+          "factors": [
+            -1.0,
+            -0.5,
+            0.0,
+            0.5,
+            1.0,
+            1.5,
+            2.0
+          ]
+        }
+      },
+      "kokoro": {
+        "engine": "kokoro",
+        "probe": "Take fifty milligrams twice a day after meals.",
+        "measured_at": "2026-12-17T07:55:29+00:00",
+        "axes": {
+          "duration": {
+            "axis": "duration",
+            "unit": "ratio",
+            "tolerance": 0.1,
+            "requested_bounds": [
+              0.6,
+              1.5
+            ],
+            "usable_bounds": [
+              0.6,
+              1.5
+            ],
+            "max_abs_error": 0.08,
+            "monotone": true,
+            "rows": [
+              {
+                "requested": 0.6,
+                "measured": 0.609,
+                "error": 0.009,
+                "ok": true
+              },
+              {
+                "requested": 0.8,
+                "measured": 0.8647,
+                "error": 0.0647,
+                "ok": true
+              },
+              {
+                "requested": 1.0,
+                "measured": 1.0,
+                "error": 0.0,
+                "ok": true
+              },
+              {
+                "requested": 1.2,
+                "measured": 1.1203,
+                "error": -0.0797,
+                "ok": true
+              },
+              {
+                "requested": 1.5,
+                "measured": 1.5188,
+                "error": 0.0188,
+                "ok": true
+              }
+            ]
+          }
+        },
+        "curve": null
+      }
+    }
+  }
+}

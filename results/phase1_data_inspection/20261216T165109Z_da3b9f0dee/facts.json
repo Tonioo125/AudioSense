@@ -1,0 +1,92 @@
+{
+  "labels_rows": 19778,
+  "labels_name_columns": [
+    "brand_names",
+    "generic_names",
+    "product_name",
+    "product_name_source",
+    "product_name_rule"
+  ],
+  "labels_date_columns": [
+    "export_date",
+    "effective_date",
+    "effective_time_raw"
+  ],
+  "labels_release_columns": [
+    "has_copyright_mark"
+  ],
+  "labels_nonempty_pct[brand_names]": 75.46,
+  "labels_nonempty_pct[generic_names]": 75.46,
+  "labels_has_copyright_mark": {
+    "false": 17852,
+    "true": 1926
+  },
+  "section_pairs_columns": [
+    "source",
+    "export_date",
+    "set_id",
+    "version",
+    "kind",
+    "patient_text_id",
+    "segment_index",
+    "heading_key",
+    "heading_template",
+    "seg_start",
+    "heading_end",
+    "seg_end",
+    "measures",
+    "mapped_sections",
+    "mapped_present",
+    "best_section",
+    "best_similarity",
+    "mapped_best_similarity",
+    "best_is_mapped",
+    "section17_similarity",
+    "rule_status",
+    "configuration"
+  ],
+  "text_patient_columns": [
+    "source",
+    "export_date",
+    "set_id",
+    "version",
+    "section",
+    "part",
+    "part_index",
+    "text",
+    "sha256",
+    "has_copyright_mark",
+    "text_has_copyright_mark"
+  ],
+  "section_pairs_counts[kind]": {
+    "medication_guide": 96413,
+    "patient_package_insert": 47472
+  },
+  "section_pairs_counts[heading_key]": {
+    "what_is": 21291,
+    "before": 18060,
+    "side_effects": 15629,
+    "how_to_take": 14833,
+    "ingredients": 14548,
+    "most_important": 13633,
+    "storage": 13380,
+    "general": 12156,
+    "who_should_not": 11462,
+    "avoid": 8893
+  },
+  "section_pairs_counts[rule_status]": {
+    "rule_released": 104776,
+    "similarity_only": 39109
+  },
+  "text_patient_counts[section]": {
+    "medication_guide": 21011,
+    "patient_package_insert": 10100,
+    "instructions_for_use": 1794,
+    "patient_medication_information": 98
+  },
+  "text_patient_counts[part]": {
+    "text": 18879,
+    "table": 14124
+  },
+  "text_patient_set_ids_with_text": 17852
+}

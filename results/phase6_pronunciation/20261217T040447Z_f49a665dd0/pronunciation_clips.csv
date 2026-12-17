@@ -1,0 +1,251 @@
+engine,condition,drug,duration_s,synth_seconds,whisper_transcript,wav2vec2_transcript,whisper_wer,whisper_cer,whisper_drug_wer,whisper_drug_cer,whisper_number_wer,whisper_number_cer,wav2vec2_wer,wav2vec2_cer,wav2vec2_drug_wer,wav2vec2_drug_cer,wav2vec2_number_wer,wav2vec2_number_cer
+fastspeech2,no_intervention,gabapentin,1.474,0.136, Pick Gabby Penton.,THICK ABBE PANTON,1.5,0.5,1.0,0.5,0.0,0.0,1.5,0.5714,1.0,0.6,0.0,0.0
+fastspeech2,lexicon,gabapentin,1.474,0.066, Pick Gabby Penton.,THICK ABBE PANTON,1.5,0.5,1.0,0.5,0.0,0.0,1.5,0.5714,1.0,0.6,0.0,0.0
+fastspeech2,respelling,gabapentin,1.556,0.118, Take gobe pantin.,TAKE GABE PANTON,1.0,0.2143,1.0,0.5,0.0,0.0,1.0,0.2143,1.0,0.6,0.0,0.0
+fastspeech2,no_intervention,pregabalin,1.44,0.133, Take pregabalin.,TAKE PRIGAVELIN,0.0,0.0,0.0,0.0,0.0,0.0,0.5,0.2143,1.0,0.3,0.0,0.0
+fastspeech2,lexicon,pregabalin,1.44,0.087, Take pregabalin.,TAKE PRIGAVELIN,0.0,0.0,0.0,0.0,0.0,0.0,0.5,0.2143,1.0,0.3,0.0,0.0
+fastspeech2,respelling,pregabalin,1.509,0.107, Take Prygoblin!,TAKE PRA GOVELIN,0.5,0.2143,1.0,0.3,0.0,0.0,1.0,0.2857,1.0,0.6,0.0,0.0
+fastspeech2,no_intervention,sertraline,1.428,0.11, Take sertral line.,TAKE SEARCA LINE,1.0,0.0714,1.0,0.6,0.0,0.0,1.0,0.2143,1.0,0.6,0.0,0.0
+fastspeech2,lexicon,sertraline,1.428,0.068, Take sertral line.,TAKE SEARCA LINE,1.0,0.0714,1.0,0.6,0.0,0.0,1.0,0.2143,1.0,0.6,0.0,0.0
+fastspeech2,respelling,sertraline,1.3,0.115," Thanks, sir, trollin'.",TAKE SIR TROLAN,1.5,0.5,1.0,0.6,0.0,0.0,1.0,0.2857,1.0,0.6,0.0,0.0
+fastspeech2,no_intervention,fluoxetine,1.753,0.097, Take fluoxetine.,TAKE FLUOXITINE,0.0,0.0,0.0,0.0,0.0,0.0,0.5,0.0714,1.0,0.1,0.0,0.0
+fastspeech2,lexicon,fluoxetine,1.753,0.077, Take fluoxetine.,TAKE FLUOXITINE,0.0,0.0,0.0,0.0,0.0,0.0,0.5,0.0714,1.0,0.1,0.0,0.0
+fastspeech2,respelling,fluoxetine,1.753,0.087, Take fluoxetine.,TAKE FLUOXITINE,0.0,0.0,0.0,0.0,0.0,0.0,0.5,0.0714,1.0,0.1,0.0,0.0
+fastspeech2,no_intervention,venlafaxine,1.73,0.135, Fake ventile effect sign.,FAKE VEN LEFEX SIGN,2.0,0.8,1.0,0.9091,0.0,0.0,2.0,0.4,1.0,0.9091,0.0,0.0
+fastspeech2,lexicon,venlafaxine,1.73,0.078, Fake ventile effect sign.,FAKE VEN LEFEX SIGN,2.0,0.8,1.0,0.9091,0.0,0.0,2.0,0.4,1.0,0.9091,0.0,0.0
+fastspeech2,respelling,venlafaxine,1.44,0.104, Take Venlafaxen.,TAKE BENDLE OF FAXON,0.5,0.1333,1.0,0.1818,0.0,0.0,1.5,0.4667,1.0,0.6364,0.0,0.0
+fastspeech2,no_intervention,topiramate,1.509,0.084," Take top or remit,",TAKE TOP A REMATE,1.5,0.3571,1.0,0.7,0.0,0.0,1.5,0.1429,1.0,0.5,0.0,0.0
+fastspeech2,lexicon,topiramate,1.509,0.077," Take top or remit,",TAKE TOP A REMATE,1.5,0.3571,1.0,0.7,0.0,0.0,1.5,0.1429,1.0,0.5,0.0,0.0
+fastspeech2,respelling,topiramate,1.683,0.256, Take tapu aramit.,TAKE TOP O ROMATE,1.0,0.3571,1.0,0.6,0.0,0.0,1.5,0.1429,1.0,0.5,0.0,0.0
+fastspeech2,no_intervention,divalproex,1.451,0.095, Fichtival Prokes.,FAKEDIVILE PROX,1.0,0.5,1.0,0.7,0.0,0.0,1.0,0.2857,1.0,0.6,0.0,0.0
+fastspeech2,lexicon,divalproex,1.451,0.078, Fichtival Prokes.,FAKEDIVILE PROX,1.0,0.5,1.0,0.7,0.0,0.0,1.0,0.2857,1.0,0.6,0.0,0.0
+fastspeech2,respelling,divalproex,1.625,0.102, Take devool prokes.,TAKE DEVIL PROX,1.0,0.3571,1.0,0.7,0.0,0.0,1.0,0.2143,1.0,0.6,0.0,0.0
+fastspeech2,no_intervention,omeprazole,1.463,0.104," Take home, Prizol.",TAKE COMPRASOL,1.0,0.2143,1.0,0.5,0.0,0.0,0.5,0.2857,1.0,0.4,0.0,0.0
+fastspeech2,lexicon,omeprazole,1.463,0.07," Take home, Prizol.",TAKE COMPRASOL,1.0,0.2143,1.0,0.5,0.0,0.0,0.5,0.2857,1.0,0.4,0.0,0.0
+fastspeech2,respelling,omeprazole,1.463,0.072," Take home, Prizol.",TAKE COMPRASOL,1.0,0.2143,1.0,0.5,0.0,0.0,0.5,0.2857,1.0,0.4,0.0,0.0
+fastspeech2,no_intervention,duloxetine,1.858,0.104, Take dual accepting,TAKE DUELL UCSETTING,1.0,0.4286,1.0,0.7,0.0,0.0,1.0,0.5,1.0,0.6,0.0,0.0
+fastspeech2,lexicon,duloxetine,1.858,0.078, Take dual accepting,TAKE DUELL UCSETTING,1.0,0.4286,1.0,0.7,0.0,0.0,1.0,0.5,1.0,0.6,0.0,0.0
+fastspeech2,respelling,duloxetine,1.834,0.108, Take Dulux C-Teen.,TAKE DI LUK C TEEM,1.5,0.3571,1.0,0.8,0.0,0.0,2.0,0.5,1.0,0.9,0.0,0.0
+fastspeech2,no_intervention,levetiracetam,1.533,0.104, Fake lavator reset em.,TAKE LAVITER ASET M,2.0,0.4706,1.0,0.8462,0.0,0.0,1.5,0.2941,1.0,0.9231,0.0,0.0
+fastspeech2,lexicon,levetiracetam,1.533,0.069, Fake lavator reset em.,TAKE LAVITER ASET M,2.0,0.4706,1.0,0.8462,0.0,0.0,1.5,0.2941,1.0,0.9231,0.0,0.0
+fastspeech2,respelling,levetiracetam,2.322,0.146, Take La Roman Sixtra C. Tem.,TAKE LO ROME AN SIXTER SEE TEM,2.5,0.6471,1.0,0.7692,0.0,0.0,3.0,0.7647,1.0,0.7692,0.0,0.0
+fastspeech2,no_intervention,azithromycin,1.66,0.087, fake as if Ramay sinned.,TAKE AS A THRUM I SIN,2.5,0.625,1.0,0.9167,0.0,0.0,2.5,0.3125,1.0,0.8333,0.0,0.0
+fastspeech2,lexicon,azithromycin,1.66,0.075, fake as if Ramay sinned.,TAKE AS A THRUM I SIN,2.5,0.625,1.0,0.9167,0.0,0.0,2.5,0.3125,1.0,0.8333,0.0,0.0
+fastspeech2,respelling,azithromycin,1.509,0.077, Tseka zithramaisin.,TAKE AS A THROM MY SIN,1.0,0.4375,1.0,0.4167,0.0,0.0,2.5,0.25,1.0,0.8333,0.0,0.0
+fastspeech2,no_intervention,rosuvastatin,1.614,0.097, Take cross who have asked it in.,TAKE CROSZOUVASTITIN,3.0,0.75,1.0,0.8333,0.0,0.0,0.5,0.25,1.0,0.3333,0.0,0.0
+fastspeech2,lexicon,rosuvastatin,1.614,0.071, Take cross who have asked it in.,TAKE CROSZOUVASTITIN,3.0,0.75,1.0,0.8333,0.0,0.0,0.5,0.25,1.0,0.3333,0.0,0.0
+fastspeech2,respelling,rosuvastatin,1.614,0.086, Take cross who have asked it in.,TAKE CROSZOUVASTITIN,3.0,0.75,1.0,0.8333,0.0,0.0,0.5,0.25,1.0,0.3333,0.0,0.0
+fastspeech2,no_intervention,aripiprazole,1.672,0.102," Take care, Epiprazole.",TEE CARIPIPRISOLE,1.0,0.1875,1.0,0.25,0.0,0.0,1.0,0.3125,1.0,0.25,0.0,0.0
+fastspeech2,lexicon,aripiprazole,1.672,0.077," Take care, Epiprazole.",TEE CARIPIPRISOLE,1.0,0.1875,1.0,0.25,0.0,0.0,1.0,0.3125,1.0,0.25,0.0,0.0
+fastspeech2,respelling,aripiprazole,1.637,0.098," Take a ribiprazole,",TAKE A RIPE EPPERASOLE,1.0,0.0625,1.0,0.1667,0.0,0.0,1.5,0.3125,1.0,0.5,0.0,0.0
+fastspeech2,no_intervention,escitalopram,1.556,0.071, Te kesetala prem.,TAQUESITALAPRAME,1.5,0.375,1.0,0.75,0.0,0.0,1.0,0.3125,1.0,0.5833,0.0,0.0
+fastspeech2,lexicon,escitalopram,1.556,0.072, Te kesetala prem.,TAQUESITALAPRAME,1.5,0.375,1.0,0.75,0.0,0.0,1.0,0.3125,1.0,0.5833,0.0,0.0
+fastspeech2,respelling,escitalopram,1.834,0.115, Take a seat all upram.,TAKE HI SEAT AL UPRAME,2.0,0.3125,1.0,0.6667,0.0,0.0,2.0,0.375,1.0,0.75,0.0,0.0
+fastspeech2,no_intervention,zolpidem,1.277,0.099, takes all Piedem.,TAKE SALP I DEM,1.5,0.3333,1.0,0.5,0.0,0.0,1.5,0.1667,1.0,0.625,0.0,0.0
+fastspeech2,lexicon,zolpidem,1.277,0.068, takes all Piedem.,TAKE SALP I DEM,1.5,0.3333,1.0,0.5,0.0,0.0,1.5,0.1667,1.0,0.625,0.0,0.0
+fastspeech2,respelling,zolpidem,1.416,0.085, takes all by doom.,TAKESALP I DOOM,2.0,0.5833,1.0,0.75,0.0,0.0,1.5,0.3333,1.0,0.75,0.0,0.0
+fastspeech2,no_intervention,trazodone,1.521,0.095, take trazodone,TAKE TRESEDONE,0.0,0.0,0.0,0.0,0.0,0.0,0.5,0.2308,1.0,0.3333,0.0,0.0
+fastspeech2,lexicon,trazodone,1.521,0.069, take trazodone,TAKE TRESEDONE,0.0,0.0,0.0,0.0,0.0,0.0,0.5,0.2308,1.0,0.3333,0.0,0.0
+fastspeech2,respelling,trazodone,1.463,0.075, Take trazodone.,TAKE TRAUSEDONE,0.0,0.0,0.0,0.0,0.0,0.0,0.5,0.2308,1.0,0.3333,0.0,0.0
+fastspeech2,no_intervention,sildenafil,1.231,0.14, Take silt and a fault.,TAKE SILT AND UFFLE,2.0,0.4286,1.0,0.9,0.0,0.0,1.5,0.4286,1.0,0.9,0.0,0.0
+fastspeech2,lexicon,sildenafil,1.231,0.068, Take silt and a fault.,TAKE SILT AND UFFLE,2.0,0.4286,1.0,0.9,0.0,0.0,1.5,0.4286,1.0,0.9,0.0,0.0
+fastspeech2,respelling,sildenafil,1.521,0.078, Take Silden Afool,TAKE SILT IN A FOOL,1.0,0.1429,1.0,0.8,0.0,0.0,2.0,0.2857,1.0,0.9,0.0,0.0
+fastspeech2,no_intervention,pantoprazole,1.73,0.079, Take pantoprazole.,TAKE PANTAPRESOL,0.0,0.0,0.0,0.0,0.0,0.0,0.5,0.25,1.0,0.3333,0.0,0.0
+fastspeech2,lexicon,pantoprazole,1.73,0.081, Take pantoprazole.,TAKE PANTAPRESOL,0.0,0.0,0.0,0.0,0.0,0.0,0.5,0.25,1.0,0.3333,0.0,0.0
+fastspeech2,respelling,pantoprazole,1.718,0.118, Take pantuprazzle.,TAKE PANTO PRAZOL,0.5,0.125,1.0,0.1667,0.0,0.0,1.0,0.0625,1.0,0.5,0.0,0.0
+fastspeech2,no_intervention,ciprofloxacin,1.474,0.091, Take ciprofloxacin.,TAKE SUPERFLOXISIN,0.0,0.0,0.0,0.0,0.0,0.0,0.5,0.3529,1.0,0.4615,0.0,0.0
+fastspeech2,lexicon,ciprofloxacin,1.474,0.072, Take ciprofloxacin.,TAKE SUPERFLOXISIN,0.0,0.0,0.0,0.0,0.0,0.0,0.5,0.3529,1.0,0.4615,0.0,0.0
+fastspeech2,respelling,ciprofloxacin,1.544,0.106, take Saprofloxacin,TAKES A PROOF LOXIS AND,0.5,0.1176,1.0,0.1538,0.0,0.0,2.5,0.4118,1.0,0.9231,0.0,0.0
+fastspeech2,no_intervention,clonazepam,1.707,0.096," Take Claudies, Pam.",TAKE CLONE'S PAM,1.0,0.3571,1.0,0.7,0.0,0.0,1.5,0.2143,1.0,0.7,0.0,0.0
+fastspeech2,lexicon,clonazepam,1.707,0.075," Take Claudies, Pam.",TAKE CLONE'S PAM,1.0,0.3571,1.0,0.7,0.0,0.0,1.5,0.2143,1.0,0.7,0.0,0.0
+fastspeech2,respelling,clonazepam,1.707,0.086," Take Claudies, Pam.",TAKE CLONE'S PAM,1.0,0.3571,1.0,0.7,0.0,0.0,1.5,0.2143,1.0,0.7,0.0,0.0
+fastspeech2,no_intervention,lamotrigine,1.428,0.069, They clam a trigen,THEY CLAM ATRIGEON,2.0,0.4667,1.0,0.5455,0.0,0.0,1.5,0.5333,1.0,0.5455,0.0,0.0
+fastspeech2,lexicon,lamotrigine,1.428,0.069, They clam a trigen,THEY CLAM ATRIGEON,2.0,0.4667,1.0,0.5455,0.0,0.0,1.5,0.5333,1.0,0.5455,0.0,0.0
+fastspeech2,respelling,lamotrigine,1.834,0.083, Take Lomutrigin.,TAKE LAW BOOTRIJIN,0.5,0.2,1.0,0.2727,0.0,0.0,1.0,0.3333,1.0,0.4545,0.0,0.0
+fastspeech2,no_intervention,mirtazapine,1.649,0.088, Take Myrta Zapine.,TAKE MERTA ZAPPINE,1.0,0.0667,1.0,0.4545,0.0,0.0,1.0,0.1333,1.0,0.5455,0.0,0.0
+fastspeech2,lexicon,mirtazapine,1.649,0.072, Take Myrta Zapine.,TAKE MERTA ZAPPINE,1.0,0.0667,1.0,0.4545,0.0,0.0,1.0,0.1333,1.0,0.5455,0.0,0.0
+fastspeech2,respelling,mirtazapine,1.602,0.1," ""'Take Myrta's often.'",TAKE MURTUS OFFIN,1.5,0.4667,1.0,0.8182,0.0,0.0,1.0,0.4667,1.0,0.8182,0.0,0.0
+fastspeech2,no_intervention,citalopram,1.428,0.075," Takes it a lot, Prem.",TAKES IT A LAW PRIM,2.5,0.2143,1.0,0.7,0.0,0.0,2.5,0.2857,1.0,0.7,0.0,0.0
+fastspeech2,lexicon,citalopram,1.428,0.065," Takes it a lot, Prem.",TAKES IT A LAW PRIM,2.5,0.2143,1.0,0.7,0.0,0.0,2.5,0.2857,1.0,0.7,0.0,0.0
+fastspeech2,respelling,citalopram,1.521,0.075," ""'Take C to law, Prim.'",TAKE SEAT A LAWPRIM,2.0,0.3571,1.0,0.7,0.0,0.0,1.5,0.4286,1.0,0.6,0.0,0.0
+fastspeech2,no_intervention,carbamazepine,2.02,0.106, Take carbamazepine.,TAKE CARBUM ASA PEAN,0.0,0.0,0.0,0.0,0.0,0.0,1.5,0.3529,1.0,0.8462,0.0,0.0
+fastspeech2,lexicon,carbamazepine,2.02,0.083, Take carbamazepine.,TAKE CARBUM ASA PEAN,0.0,0.0,0.0,0.0,0.0,0.0,1.5,0.3529,1.0,0.8462,0.0,0.0
+fastspeech2,respelling,carbamazepine,1.962,0.108, Take carbamazepine.,TAKE CARBAMMASA PINE,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.1765,1.0,0.6923,0.0,0.0
+fastspeech2,no_intervention,tadalafil,1.428,0.07, Take Dad a Laffel.,TAKE DAT A LAUFILL,1.5,0.2308,1.0,0.6667,0.0,0.0,1.5,0.3077,1.0,0.6667,0.0,0.0
+fastspeech2,lexicon,tadalafil,1.428,0.068, Take Dad a Laffel.,TAKE DAT A LAUFILL,1.5,0.2308,1.0,0.6667,0.0,0.0,1.5,0.3077,1.0,0.6667,0.0,0.0
+fastspeech2,respelling,tadalafil,1.335,0.09, take dot a law fill,TAKE TOT A LAWFELL,2.0,0.3846,1.0,0.7778,0.0,0.0,1.5,0.3846,1.0,0.7778,0.0,0.0
+fastspeech2,no_intervention,olanzapine,1.811,0.093, Tecal and Zepine.,TAKE ALLANDS A PINE,1.5,0.4286,1.0,0.5,0.0,0.0,1.5,0.2857,1.0,0.6,0.0,0.0
+fastspeech2,lexicon,olanzapine,1.811,0.075, Tecal and Zepine.,TAKE ALLANDS A PINE,1.5,0.4286,1.0,0.5,0.0,0.0,1.5,0.2857,1.0,0.6,0.0,0.0
+fastspeech2,respelling,olanzapine,1.533,0.076, Take all Anzapin.,TAKE ALLANDS A PIN,1.0,0.2143,1.0,0.3,0.0,0.0,1.5,0.3571,1.0,0.7,0.0,0.0
+fastspeech2,no_intervention,warfarin,1.486,0.096, Take war for run.,TAKE WAR FOR RUN,1.5,0.25,1.0,0.75,0.0,0.0,1.5,0.25,1.0,0.75,0.0,0.0
+fastspeech2,lexicon,warfarin,1.486,0.086, Take war for run.,TAKE WAR FOR RUN,1.5,0.25,1.0,0.75,0.0,0.0,1.5,0.25,1.0,0.75,0.0,0.0
+fastspeech2,respelling,warfarin,1.869,0.113, take well or for room,TAKE WELL OR FURU,2.0,0.75,1.0,0.875,0.0,0.0,1.5,0.5833,1.0,0.75,0.0,0.0
+fastspeech2,no_intervention,lorazepam,1.184,0.101, Take lore as a PEM.,FAKLOR AS A PEM,2.0,0.3077,1.0,0.7778,0.0,0.0,2.0,0.3846,1.0,0.7778,0.0,0.0
+fastspeech2,lexicon,lorazepam,1.184,0.064, Take lore as a PEM.,FAKLOR AS A PEM,2.0,0.3077,1.0,0.7778,0.0,0.0,2.0,0.3846,1.0,0.7778,0.0,0.0
+fastspeech2,respelling,lorazepam,1.277,0.061, Take chlorazepam.,TAKE LOR OZAPEM,0.5,0.1538,1.0,0.2222,0.0,0.0,1.0,0.2308,1.0,0.5556,0.0,0.0
+fastspeech2,no_intervention,simvastatin,1.416,0.073, take Symbistat in,TAKE SIMVESTAT IN,1.0,0.2,1.0,0.8182,0.0,0.0,1.0,0.0667,1.0,0.8182,0.0,0.0
+fastspeech2,lexicon,simvastatin,1.416,0.071, take Symbistat in,TAKE SIMVESTAT IN,1.0,0.2,1.0,0.8182,0.0,0.0,1.0,0.0667,1.0,0.8182,0.0,0.0
+fastspeech2,respelling,simvastatin,1.486,0.073, Take Simvers Tart in,TAKE SIM VARS TAT IN,1.5,0.2,1.0,0.8182,0.0,0.0,2.0,0.0667,1.0,0.8182,0.0,0.0
+fastspeech2,no_intervention,alprazolam,1.474,0.081," Take care, praise the Lamb.",TAKE OW PRASE LAMB,2.0,0.7143,1.0,0.8,0.0,0.0,1.5,0.3571,1.0,0.8,0.0,0.0
+fastspeech2,lexicon,alprazolam,1.474,0.067," Take care, praise the Lamb.",TAKE OW PRASE LAMB,2.0,0.7143,1.0,0.8,0.0,0.0,1.5,0.3571,1.0,0.8,0.0,0.0
+fastspeech2,respelling,alprazolam,1.474,0.075," Take care, praise the Lamb.",TAKE OW PRASE LAMB,2.0,0.7143,1.0,0.8,0.0,0.0,1.5,0.3571,1.0,0.8,0.0,0.0
+fastspeech2,no_intervention,oxcarbazepine,1.974,0.101, Thaicock Scorbace Pine.,TACOCK SCORE BASS PINE,1.5,0.4706,1.0,0.6923,0.0,0.0,2.0,0.5294,1.0,0.6923,0.0,0.0
+fastspeech2,lexicon,oxcarbazepine,1.974,0.083, Thaicock Scorbace Pine.,TACOCK SCORE BASS PINE,1.5,0.4706,1.0,0.6923,0.0,0.0,2.0,0.5294,1.0,0.6923,0.0,0.0
+fastspeech2,respelling,oxcarbazepine,1.95,0.113, Taekwok Scarbaise pin.,TACOCK SCORE BAYS PIN,1.5,0.4118,1.0,0.7692,0.0,0.0,2.0,0.5882,1.0,0.7692,0.0,0.0
+fastspeech2,no_intervention,valacyclovir,1.823,0.09, Take Valacyclovir.,TAKE VALICYCLAVERE,0.0,0.0,0.0,0.0,0.0,0.0,0.5,0.25,1.0,0.3333,0.0,0.0
+fastspeech2,lexicon,valacyclovir,1.823,0.077, Take Valacyclovir.,TAKE VALICYCLAVERE,0.0,0.0,0.0,0.0,0.0,0.0,0.5,0.25,1.0,0.3333,0.0,0.0
+fastspeech2,respelling,valacyclovir,1.277,0.077, Take balaciclover.,TAKE BALLA SICK LIVER,0.5,0.1875,1.0,0.25,0.0,0.0,1.5,0.4375,1.0,0.75,0.0,0.0
+fastspeech2,no_intervention,levofloxacin,1.486,0.073, Take levifloxacin.,TAKE LOVE OF FLOXISAN,0.5,0.0625,1.0,0.0833,0.0,0.0,1.5,0.375,1.0,0.5833,0.0,0.0
+fastspeech2,lexicon,levofloxacin,1.486,0.069, Take levifloxacin.,TAKE LOVE OF FLOXISAN,0.5,0.0625,1.0,0.0833,0.0,0.0,1.5,0.375,1.0,0.5833,0.0,0.0
+fastspeech2,respelling,levofloxacin,1.73,0.076, Take lovufloxacin.,TAKE LOVUFLOXIS AN,0.5,0.125,1.0,0.1667,0.0,0.0,1.0,0.3125,1.0,0.8333,0.0,0.0
+fastspeech2,no_intervention,finasteride,1.811,0.08, Take finest to ride.,TAKE FINEST A RIDE,1.5,0.2,1.0,0.6364,0.0,0.0,1.5,0.1333,1.0,0.6364,0.0,0.0
+fastspeech2,lexicon,finasteride,1.811,0.081, Take finest to ride.,TAKE FINEST A RIDE,1.5,0.2,1.0,0.6364,0.0,0.0,1.5,0.1333,1.0,0.6364,0.0,0.0
+fastspeech2,respelling,finasteride,1.695,0.101, Take finest to a rid...,TAKE FINEST TO A RID,2.0,0.3333,1.0,0.7273,0.0,0.0,2.0,0.3333,1.0,0.7273,0.0,0.0
+fastspeech2,no_intervention,losartan and hydrochlorothiazide,3.413,0.15, Take Losartan and hydrochlorothazide.,TAKE LAW SARTAN AND HIDE ROCHLOROTH AZIDE,0.25,0.0294,0.3333,0.0333,0.0,0.0,1.25,0.1471,0.6667,0.5333,0.0,0.0
+fastspeech2,lexicon,losartan and hydrochlorothiazide,3.413,0.115, Take Losartan and hydrochlorothazide.,TAKE LAW SARTAN AND HIDE ROCHLOROTH AZIDE,0.25,0.0294,0.3333,0.0333,0.0,0.0,1.25,0.1471,0.6667,0.5333,0.0,0.0
+fastspeech2,respelling,losartan and hydrochlorothiazide,3.448,0.167, Take Lossart 2 and hit Ruchlorothiazid,TAKE LOSS ART TUNE AND HID RU CHLARO PHIES AND,1.0,0.2353,0.6667,0.4,0.0,0.0,2.0,0.3824,0.6667,0.8,0.0,0.0
+fastspeech2,no_intervention,montelukast,1.823,0.079, Take Ma until Luke est.,TAKE M ON TILL LUCEST,2.0,0.4,1.0,0.7273,0.0,0.0,2.0,0.3333,1.0,0.6364,0.0,0.0
+fastspeech2,lexicon,montelukast,1.823,0.082, Take Ma until Luke est.,TAKE M ON TILL LUCEST,2.0,0.4,1.0,0.7273,0.0,0.0,2.0,0.3333,1.0,0.6364,0.0,0.0
+fastspeech2,respelling,montelukast,1.765,0.101," Take Monty, Lootcast.",TAKE MONTY LUCAST,1.0,0.3333,1.0,0.5455,0.0,0.0,1.0,0.1333,1.0,0.5455,0.0,0.0
+fastspeech2,no_intervention,eszopiclone,1.718,0.078, Take S-Zpic loan.,TAKE US A PIC LON,1.5,0.2667,1.0,0.8182,0.0,0.0,2.0,0.2667,1.0,0.7273,0.0,0.0
+fastspeech2,lexicon,eszopiclone,1.718,0.072, Take S-Zpic loan.,TAKE US A PIC LON,1.5,0.2667,1.0,0.8182,0.0,0.0,2.0,0.2667,1.0,0.7273,0.0,0.0
+fastspeech2,respelling,eszopiclone,1.73,0.081, Take ease of pick loan.,TAKES A PECK LOAN,2.0,0.4,1.0,0.8182,0.0,0.0,2.0,0.4667,1.0,0.8182,0.0,0.0
+fastspeech2,no_intervention,diazepam,1.289,0.092, Take diazepam.,THAKEDY AS A PAM,0.0,0.0,0.0,0.0,0.0,0.0,2.0,0.3333,1.0,0.625,0.0,0.0
+fastspeech2,lexicon,diazepam,1.289,0.066, Take diazepam.,THAKEDY AS A PAM,0.0,0.0,0.0,0.0,0.0,0.0,2.0,0.3333,1.0,0.625,0.0,0.0
+fastspeech2,respelling,diazepam,1.324,0.084, Take diazepam.,TAKE DIAS A PAM,0.0,0.0,0.0,0.0,0.0,0.0,1.5,0.1667,1.0,0.625,0.0,0.0
+fastspeech2,no_intervention,ropinirole,1.265,0.098, take repenti roll,TAKE RAPINNY ROL,1.0,0.2857,1.0,0.7,0.0,0.0,1.0,0.2857,1.0,0.7,0.0,0.0
+fastspeech2,lexicon,ropinirole,1.265,0.063, take repenti roll,TAKE RAPINNY ROL,1.0,0.2857,1.0,0.7,0.0,0.0,1.0,0.2857,1.0,0.7,0.0,0.0
+fastspeech2,respelling,ropinirole,1.591,0.088, Take Repai Nairol,TAKE REPI NIROL,1.0,0.2857,1.0,0.6,0.0,0.0,1.0,0.1429,1.0,0.5,0.0,0.0
+fastspeech2,no_intervention,clopidogrel,1.324,0.1, Take Clopidogrel.,TAKE CLOPPEDAGREL,0.0,0.0,0.0,0.0,0.0,0.0,0.5,0.2,1.0,0.2727,0.0,0.0
+fastspeech2,lexicon,clopidogrel,1.324,0.065, Take Clopidogrel.,TAKE CLOPPEDAGREL,0.0,0.0,0.0,0.0,0.0,0.0,0.5,0.2,1.0,0.2727,0.0,0.0
+fastspeech2,respelling,clopidogrel,1.962,0.141, Take clop eye dog rule.,TAKE CLOP EYE DOG RULE,2.0,0.3333,1.0,0.9091,0.0,0.0,2.0,0.3333,1.0,0.9091,0.0,0.0
+fastspeech2,no_intervention,esomeprazole,1.765,0.106, Take care so and prezol.,TAKE AS ON PRESOL,2.0,0.5,1.0,0.5833,0.0,0.0,1.5,0.375,1.0,0.6667,0.0,0.0
+fastspeech2,lexicon,esomeprazole,1.765,0.092, Take care so and prezol.,TAKE AS ON PRESOL,2.0,0.5,1.0,0.5833,0.0,0.0,1.5,0.375,1.0,0.6667,0.0,0.0
+fastspeech2,respelling,esomeprazole,1.823,0.093, Takee som prazole.,TAKE EE SON PRASOL,1.5,0.0625,1.0,0.4167,0.0,0.0,1.5,0.3125,1.0,0.5833,0.0,0.0
+fastspeech2,no_intervention,lansoprazole,1.741,0.098, Take land suppress all.,TAKE LANCE APRESOLE,1.5,0.5,1.0,0.8333,0.0,0.0,1.0,0.3125,1.0,0.5,0.0,0.0
+fastspeech2,lexicon,lansoprazole,1.741,0.073, Take land suppress all.,TAKE LANCE APRESOLE,1.5,0.5,1.0,0.8333,0.0,0.0,1.0,0.3125,1.0,0.5,0.0,0.0
+fastspeech2,respelling,lansoprazole,1.741,0.089, Fake land suprasol.,FEK LAND SUPRAZOL,1.5,0.3125,1.0,0.5,0.0,0.0,1.5,0.375,1.0,0.4167,0.0,0.0
+fastspeech2,no_intervention,methylphenidate,1.486,0.072, take methylphenidate,TAKE METL FENEDYT,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.3684,1.0,0.7333,0.0,0.0
+fastspeech2,lexicon,methylphenidate,1.486,0.067, take methylphenidate,TAKE METL FENEDYT,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.3684,1.0,0.7333,0.0,0.0
+fastspeech2,respelling,methylphenidate,1.614,0.079, Take Methylphenidate,TAKE ME THORT FIENID EAT,0.0,0.0,0.0,0.0,0.0,0.0,2.0,0.3684,1.0,0.8,0.0,0.0
+fastspeech2,no_intervention,fluconazole,1.73,0.09," Take flukin, asshole.",TAKE FLUCIN AS OLE,1.0,0.3333,1.0,0.7273,0.0,0.0,1.5,0.1333,1.0,0.7273,0.0,0.0
+fastspeech2,lexicon,fluconazole,1.73,0.083," Take flukin, asshole.",TAKE FLUCIN AS OLE,1.0,0.3333,1.0,0.7273,0.0,0.0,1.5,0.1333,1.0,0.7273,0.0,0.0
+fastspeech2,respelling,fluconazole,1.451,0.075, Take Fluconazole.,TAKE FLUCCINAZOLE,0.0,0.0,0.0,0.0,0.0,0.0,0.5,0.1333,1.0,0.1818,0.0,0.0
+fastspeech2,no_intervention,lacosamide,1.66,0.077, Take lacisamide.,TAKE LACK A SAMIDE,0.5,0.0714,1.0,0.1,0.0,0.0,1.5,0.1429,1.0,0.4,0.0,0.0
+fastspeech2,lexicon,lacosamide,1.66,0.075, Take lacisamide.,TAKE LACK A SAMIDE,0.5,0.0714,1.0,0.1,0.0,0.0,1.5,0.1429,1.0,0.4,0.0,0.0
+fastspeech2,respelling,lacosamide,1.428,0.074," Take laka samid,",TAKE LOCCA SAMID,1.0,0.2143,1.0,0.5,0.0,0.0,1.0,0.2857,1.0,0.5,0.0,0.0
+fastspeech2,no_intervention,temazepam,1.625,0.073," Take 10 days, Pam.",TAKE TEMAYS PAM,1.5,0.3077,1.0,0.6667,0.0,0.0,1.0,0.1538,1.0,0.6667,0.0,0.0
+fastspeech2,lexicon,temazepam,1.625,0.073," Take 10 days, Pam.",TAKE TEMAYS PAM,1.5,0.3077,1.0,0.6667,0.0,0.0,1.0,0.1538,1.0,0.6667,0.0,0.0
+fastspeech2,respelling,temazepam,1.695,0.083, Take T-Maze Pam.,TAKETY MACE PAM,1.5,0.0769,1.0,0.6667,0.0,0.0,1.5,0.1538,1.0,0.6667,0.0,0.0
+fastspeech2,no_intervention,desvenlafaxine,1.904,0.094, Thakedis vinlefexine.,THAK DIS VINLEFEXSIGN,1.0,0.2778,1.0,0.4286,0.0,0.0,1.5,0.5,1.0,0.6429,0.0,0.0
+fastspeech2,lexicon,desvenlafaxine,1.904,0.082, Thakedis vinlefexine.,THAK DIS VINLEFEXSIGN,1.0,0.2778,1.0,0.4286,0.0,0.0,1.5,0.5,1.0,0.6429,0.0,0.0
+fastspeech2,respelling,desvenlafaxine,1.788,0.098, Take this venlafaxin.,FAKEDIS VELOFAXON,1.0,0.2222,1.0,0.2857,0.0,0.0,1.0,0.3333,1.0,0.5,0.0,0.0
+fastspeech2,no_intervention,oseltamivir,1.66,0.079, Take Osultamivir.,TACO SULTA MEVIR,0.5,0.0667,1.0,0.0909,0.0,0.0,1.5,0.2667,1.0,0.6364,0.0,0.0
+fastspeech2,lexicon,oseltamivir,1.66,0.083, Take Osultamivir.,TACO SULTA MEVIR,0.5,0.0667,1.0,0.0909,0.0,0.0,1.5,0.2667,1.0,0.6364,0.0,0.0
+fastspeech2,respelling,oseltamivir,1.277,0.065, Take Osel to Mever.,TAKE O SULTAMEVER,1.5,0.2,1.0,0.7273,0.0,0.0,1.0,0.2,1.0,0.3636,0.0,0.0
+fastspeech2,no_intervention,metoclopramide,1.823,0.076, Take metaclopramide.,TAKE METICLOP FOR MINE,0.5,0.0556,1.0,0.0714,0.0,0.0,1.5,0.2778,1.0,0.7857,0.0,0.0
+fastspeech2,lexicon,metoclopramide,1.823,0.082, Take metaclopramide.,TAKE METICLOP FOR MINE,0.5,0.0556,1.0,0.0714,0.0,0.0,1.5,0.2778,1.0,0.7857,0.0,0.0
+fastspeech2,respelling,metoclopramide,1.695,0.091, Take me to claw from mid...,TAKE ME TWO CLOK FROM MID,2.5,0.3333,1.0,0.7857,0.0,0.0,2.5,0.3333,1.0,0.7857,0.0,0.0
+fastspeech2,no_intervention,mycophenolate mofetil,2.159,0.123, Take Mycophenolate Moftil,TAKE MI COFENILATE MOFTILL,0.3333,0.0417,0.5,0.05,0.0,0.0,1.0,0.25,1.0,0.35,0.0,0.0
+fastspeech2,lexicon,mycophenolate mofetil,2.159,0.085, Take Mycophenolate Moftil,TAKE MI COFENILATE MOFTILL,0.3333,0.0417,0.5,0.05,0.0,0.0,1.0,0.25,1.0,0.35,0.0,0.0
+fastspeech2,respelling,mycophenolate mofetil,2.159,0.092, Take mycophenolate moftil,TAKE MIKE A FIENA LATE MOFTILL,0.3333,0.0417,0.5,0.05,0.0,0.0,1.6667,0.375,1.0,0.55,0.0,0.0
+kokoro,no_intervention,gabapentin,1.95,0.923, Take gabapentin.,TAKE GABBE PENTON,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.2143,1.0,0.5,0.0,0.0
+kokoro,respelling,gabapentin,2.05,0.944, Take Gabay Pentin.,TAKE GABE PENTIN,1.0,0.0714,1.0,0.4,0.0,0.0,1.0,0.0714,1.0,0.4,0.0,0.0
+kokoro,no_intervention,pregabalin,1.8,0.886, Take pregabalin.,TAKE PRIGABOLIN,0.0,0.0,0.0,0.0,0.0,0.0,0.5,0.1429,1.0,0.2,0.0,0.0
+kokoro,respelling,pregabalin,1.975,0.91, Take Praigaba Lin.,TAKE PRIGABULLIN,1.0,0.1429,1.0,0.7,0.0,0.0,0.5,0.2143,1.0,0.3,0.0,0.0
+kokoro,no_intervention,sertraline,1.65,0.788, Take SearcherLine.,TAKE SEARCHELINE,0.5,0.3571,1.0,0.5,0.0,0.0,0.5,0.2857,1.0,0.4,0.0,0.0
+kokoro,respelling,sertraline,1.775,0.895, Take cert rel in.,TAKE SIRT RULIN,1.5,0.2143,1.0,0.8,0.0,0.0,1.0,0.2143,1.0,0.6,0.0,0.0
+kokoro,no_intervention,fluoxetine,1.875,0.884, Take fluoxetine.,TAKE FLUOXITINE,0.0,0.0,0.0,0.0,0.0,0.0,0.5,0.0714,1.0,0.1,0.0,0.0
+kokoro,respelling,fluoxetine,2.075,0.925, Take flu-HK-sateen.,TAKE FLUATRESATINE,1.5,0.5,1.0,0.8,0.0,0.0,0.5,0.3571,1.0,0.5,0.0,0.0
+kokoro,no_intervention,venlafaxine,1.825,0.882, Take venlafaxine.,TAKE VELEFAXINE,0.0,0.0,0.0,0.0,0.0,0.0,0.5,0.1333,1.0,0.1818,0.0,0.0
+kokoro,respelling,venlafaxine,2.225,1.024, Take VN Lefaxin.,TAKE VE AND LA FAXIN,1.0,0.2,1.0,0.4545,0.0,0.0,2.0,0.2,1.0,0.5455,0.0,0.0
+kokoro,no_intervention,topiramate,1.775,0.825, Take TopperMate.,TAKE TOPPERIMIT,0.5,0.2143,1.0,0.3,0.0,0.0,0.5,0.3571,1.0,0.5,0.0,0.0
+kokoro,respelling,topiramate,1.975,0.925, Take TH baramate.,TAKE T GE PARAMATE,1.0,0.2143,1.0,0.4,0.0,0.0,1.5,0.2143,1.0,0.3,0.0,0.0
+kokoro,no_intervention,divalproex,1.775,0.846, Take Divilprokes.,TAKE DIVILPROXS,0.5,0.2143,1.0,0.3,0.0,0.0,0.5,0.2143,1.0,0.3,0.0,0.0
+kokoro,respelling,divalproex,2.075,0.938, Take DI Vulprokes.,TAKE D IVOLBROKES,1.0,0.2143,1.0,0.5,0.0,0.0,1.0,0.2857,1.0,0.5,0.0,0.0
+kokoro,no_intervention,omeprazole,1.65,0.789, Take Omprazole.,TAKE UMPERZOL,0.5,0.0714,1.0,0.1,0.0,0.0,0.5,0.3571,1.0,0.5,0.0,0.0
+kokoro,respelling,omeprazole,2.175,0.96, Take OHMP Resol.,TAKE OACHAN P RESOL,1.0,0.3571,1.0,0.7,0.0,0.0,1.5,0.5714,1.0,0.7,0.0,0.0
+kokoro,no_intervention,duloxetine,1.875,0.891, Take Dulux Satine.,TAKE DULLICATIN,1.0,0.2143,1.0,0.6,0.0,0.0,0.5,0.3571,1.0,0.5,0.0,0.0
+kokoro,respelling,duloxetine,2.2,0.975, Take DOO Luxitine.,TAKE DIOA LUXITINE,1.0,0.2857,1.0,0.4,0.0,0.0,1.0,0.3571,1.0,0.4,0.0,0.0
+kokoro,no_intervention,levetiracetam,1.925,0.892, Take Levater Sedim.,TAKE LEVATUR SET IM,1.0,0.3529,1.0,0.7692,0.0,0.0,1.5,0.2941,1.0,0.8462,0.0,0.0
+kokoro,respelling,levetiracetam,2.675,1.213, Take L.E. Romancik's Tur Acetam.,TAKE ELI ROMANSIXTUR A SEE TAM,2.5,0.6471,1.0,0.5385,0.0,0.0,2.5,0.7647,1.0,0.7692,0.0,0.0
+kokoro,no_intervention,azithromycin,1.975,0.936, Take azithromycin.,TAKE AS ATHRMISON,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.375,1.0,0.5,0.0,0.0
+kokoro,respelling,azithromycin,2.175,0.971, Take a Zith Ra My Sin.,TAKE AZITH RA AND WISIN,2.5,0.125,1.0,0.8333,0.0,0.0,2.0,0.4375,1.0,0.75,0.0,0.0
+kokoro,no_intervention,rosuvastatin,1.975,0.875, Take Rasuvastatin.,TAKE ROSEVASTITON,0.5,0.0625,1.0,0.0833,0.0,0.0,0.5,0.1875,1.0,0.25,0.0,0.0
+kokoro,respelling,rosuvastatin,2.025,0.916, Take Rasuvasta tin.,TAKE RASUVASTA TIN,1.0,0.0625,1.0,0.75,0.0,0.0,1.0,0.0625,1.0,0.75,0.0,0.0
+kokoro,no_intervention,aripiprazole,1.825,0.814, Take aripiprazole.,TAKE ARAPIPPERZOL,0.0,0.0,0.0,0.0,0.0,0.0,0.5,0.3125,1.0,0.4167,0.0,0.0
+kokoro,respelling,aripiprazole,2.1,1.004, Take a rye pip ruzzle.,TAKE A RIE PIP RUZZLE,2.0,0.25,1.0,0.6667,0.0,0.0,2.0,0.1875,1.0,0.6667,0.0,0.0
+kokoro,no_intervention,escitalopram,1.925,0.912, Take escitalopram.,TAKE ESITELEPRAM,0.0,0.0,0.0,0.0,0.0,0.0,0.5,0.1875,1.0,0.25,0.0,0.0
+kokoro,respelling,escitalopram,2.0,0.942, Take eCitaloop RAM.,TAKE E CETELLUBRAM,1.0,0.125,1.0,0.75,0.0,0.0,1.0,0.375,1.0,0.5833,0.0,0.0
+kokoro,no_intervention,zolpidem,1.775,0.818, Take Zolp item.,TAKE ZALPITEM,1.0,0.0833,1.0,0.625,0.0,0.0,0.5,0.1667,1.0,0.25,0.0,0.0
+kokoro,respelling,zolpidem,2.075,0.907, Take CHL Pi Doom.,TAKE THE ITCHELL PI DOOM,1.5,0.3333,1.0,0.75,0.0,0.0,2.0,0.9167,1.0,0.75,0.0,0.0
+kokoro,no_intervention,trazodone,1.725,0.828, Take Trazodone.,TAKE TRAZADON,0.0,0.0,0.0,0.0,0.0,0.0,0.5,0.1538,1.0,0.2222,0.0,0.0
+kokoro,respelling,trazodone,1.75,0.858, Take tirazidone.,TAKE TEERIESA DONE,0.5,0.1538,1.0,0.2222,0.0,0.0,1.0,0.4615,1.0,0.5556,0.0,0.0
+kokoro,no_intervention,sildenafil,1.75,0.799, Take sildenafil.,TAKE SILDENIFAL,0.0,0.0,0.0,0.0,0.0,0.0,0.5,0.1429,1.0,0.2,0.0,0.0
+kokoro,respelling,sildenafil,2.05,0.968, Take sell de na fool.,TAKE SYLDE ENA FOOL,2.0,0.2857,1.0,0.9,0.0,0.0,1.5,0.2857,1.0,0.9,0.0,0.0
+kokoro,no_intervention,pantoprazole,1.775,0.854, Take Panaprazzol.,TAKE PANOPRAZZLE,0.5,0.25,1.0,0.3333,0.0,0.0,0.5,0.125,1.0,0.1667,0.0,0.0
+kokoro,respelling,pantoprazole,2.0,0.874, Take Pantubrasol.,TAKE PAN TO BRAZOL,0.5,0.25,1.0,0.3333,0.0,0.0,1.5,0.125,1.0,0.5833,0.0,0.0
+kokoro,no_intervention,ciprofloxacin,1.925,0.891, Take ciprofloxacin.,TAKE SIPPERFLOXES IN,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.3529,1.0,0.8462,0.0,0.0
+kokoro,respelling,ciprofloxacin,2.2,1.002, Take sip roof laksus in.,TAKE SIP ROOF LOCKS US IN,2.0,0.4118,1.0,0.8462,0.0,0.0,2.5,0.4118,1.0,0.8462,0.0,0.0
+kokoro,no_intervention,clonazepam,1.8,0.866, Take Clonispam.,TAKE CHLAWNIESPAM,0.5,0.2143,1.0,0.3,0.0,0.0,0.5,0.4286,1.0,0.6,0.0,0.0
+kokoro,respelling,clonazepam,2.075,0.924, Take Kalehna's PAM.,TAKE CALIAGE NASEPAM,1.5,0.4286,1.0,0.7,0.0,0.0,1.0,0.4286,1.0,0.4,0.0,0.0
+kokoro,no_intervention,lamotrigine,1.825,0.791, Take Lametrogen.,TAKE LAMITRYGEN,0.5,0.2667,1.0,0.3636,0.0,0.0,0.5,0.2667,1.0,0.3636,0.0,0.0
+kokoro,respelling,lamotrigine,2.05,0.892, Take LA Moot Raijin.,TAKE ELE MOOT RIGIN,1.5,0.2667,1.0,0.6364,0.0,0.0,1.5,0.2667,1.0,0.5455,0.0,0.0
+kokoro,no_intervention,mirtazapine,1.85,0.876, Take murder zapping.,TAKE MURDAZAPPING,1.0,0.4,1.0,0.6364,0.0,0.0,0.5,0.2667,1.0,0.3636,0.0,0.0
+kokoro,respelling,mirtazapine,2.1,0.896, Take Emiar to Zopin.,TAKE EMYARTOZOPIN,1.5,0.3333,1.0,0.6364,0.0,0.0,0.5,0.4,1.0,0.5455,0.0,0.0
+kokoro,no_intervention,citalopram,1.75,0.832, Take Citalopram.,TAKE CITILOPRIM,0.0,0.0,0.0,0.0,0.0,0.0,0.5,0.1429,1.0,0.2,0.0,0.0
+kokoro,respelling,citalopram,2.125,0.941, Take a Cytelopram.,TAKE A CITO LOPRAM,1.0,0.2143,1.0,0.2,0.0,0.0,1.5,0.1429,1.0,0.4,0.0,0.0
+kokoro,no_intervention,carbamazepine,1.9,0.921, Take carbamazepine.,TAKE CARBAMAZABINE,0.0,0.0,0.0,0.0,0.0,0.0,0.5,0.1176,1.0,0.1538,0.0,0.0
+kokoro,respelling,carbamazepine,2.3,1.033, Take Carba-MA-Zapine.,TAKE CARBA AND MAZA PENE,1.5,0.0588,1.0,0.6154,0.0,0.0,2.0,0.2941,1.0,0.7692,0.0,0.0
+kokoro,no_intervention,tadalafil,1.875,0.903, Take tatalafil.,TAKE TADELAFFELE,0.5,0.0769,1.0,0.1111,0.0,0.0,0.5,0.3077,1.0,0.4444,0.0,0.0
+kokoro,respelling,tadalafil,1.875,0.857, Take T.A. de la Fil.,TAKE TIETE LA FILL,2.0,0.1538,1.0,0.6667,0.0,0.0,1.5,0.3846,1.0,0.7778,0.0,0.0
+kokoro,no_intervention,olanzapine,1.8,0.821, Take olanzapine.,TAKE A LANZAPINE,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0714,1.0,0.1,0.0,0.0
+kokoro,respelling,olanzapine,1.8,0.83, Take Alanza pin.,TAKE A LANZA PIN,1.0,0.1429,1.0,0.7,0.0,0.0,1.5,0.1429,1.0,0.7,0.0,0.0
+kokoro,no_intervention,warfarin,1.65,0.753, Take Warfarin.,TAKE WARFERIN,0.0,0.0,0.0,0.0,0.0,0.0,0.5,0.0833,1.0,0.125,0.0,0.0
+kokoro,respelling,warfarin,2.575,1.108, Take WAWR Fa Roon.,TAKE W W R FAROON,1.5,0.25,1.0,0.75,0.0,0.0,2.0,0.25,1.0,0.625,0.0,0.0
+kokoro,no_intervention,lorazepam,1.75,0.784, Take lorazepam.,TAKLERAZAPEM,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.3077,1.0,0.6667,0.0,0.0
+kokoro,respelling,lorazepam,1.7,0.831, Take lorazepam.,TAKE LAURASA PAM,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.3077,1.0,0.6667,0.0,0.0
+kokoro,no_intervention,simvastatin,1.875,0.839, Take simvastatin.,TAKE SIMVESTATIN,0.0,0.0,0.0,0.0,0.0,0.0,0.5,0.0667,1.0,0.0909,0.0,0.0
+kokoro,respelling,simvastatin,1.975,0.885, Take Simba's Tatin.,TAKES HIM VAZ TATIN,1.5,0.0667,1.0,0.5455,0.0,0.0,2.0,0.1333,1.0,0.5455,0.0,0.0
+kokoro,no_intervention,alprazolam,1.8,0.825, Take Alprazolam.,TAKE A PRAISE LAMB,0.0,0.0,0.0,0.0,0.0,0.0,1.5,0.3571,1.0,0.8,0.0,0.0
+kokoro,respelling,alprazolam,1.925,0.913, Take out Braise a lamb.,TAKE OUT RAISE A LAMB,2.0,0.6429,1.0,0.8,0.0,0.0,2.0,0.5714,1.0,0.8,0.0,0.0
+kokoro,no_intervention,oxcarbazepine,1.925,0.861, Take Oxgar-based pine.,TAKE OXCAR BASEPINE,1.5,0.1765,1.0,0.6923,0.0,0.0,1.0,0.0588,1.0,0.4615,0.0,0.0
+kokoro,respelling,oxcarbazepine,2.55,1.106, Take AHKS CAR BASE PIN.,TAKE AGE CHAUS CAR BAY'S PIN,2.0,0.3529,1.0,0.7692,0.0,0.0,3.0,0.6471,1.0,0.7692,0.0,0.0
+kokoro,no_intervention,valacyclovir,1.925,0.863, Take Valacyclovir.,TAKE VALECYCLAVIR,0.0,0.0,0.0,0.0,0.0,0.0,0.5,0.125,1.0,0.1667,0.0,0.0
+kokoro,respelling,valacyclovir,2.325,1.079, Take VA la sick lover.,TAKE VIELA SICK LOVER,2.0,0.25,1.0,0.6667,0.0,0.0,1.5,0.375,1.0,0.6667,0.0,0.0
+kokoro,no_intervention,levofloxacin,1.95,0.865, Take levifloxacin.,TAKE LEVA FLOXES IN,0.5,0.0625,1.0,0.0833,0.0,0.0,1.5,0.1875,1.0,0.8333,0.0,0.0
+kokoro,respelling,levofloxacin,2.275,1.048, Take Elie Vuflaksa Sin.,TAKE ELI VUF LOCKS US IN,1.5,0.4375,1.0,0.8333,0.0,0.0,2.5,0.5,1.0,0.8333,0.0,0.0
+kokoro,no_intervention,finasteride,1.775,0.82, Take Finasteride.,TAKE FINEST ARIDE,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.1333,1.0,0.5455,0.0,0.0
+kokoro,respelling,finasteride,2.15,1.002, Take FYNAS to a RID.,TAKE EFUINAS TO A RID,2.0,0.2667,1.0,0.7273,0.0,0.0,2.0,0.3333,1.0,0.7273,0.0,0.0
+kokoro,no_intervention,losartan and hydrochlorothiazide,3.075,1.31, Take Losartan and hydrochlorothiazide.,TAKE LAWCARTON AND HYDROCHLAROTHIESIDE,0.0,0.0,0.0,0.0,0.0,0.0,0.5,0.2059,0.6667,0.2333,0.0,0.0
+kokoro,respelling,losartan and hydrochlorothiazide,4.25,1.874, Take LEH Sartoon and Hidruk LaRho Thai AYZ.,TAKE ELI H SARTOON AND HID RUK LAW RO THY A WISID,1.5,0.4412,0.6667,0.7,0.0,0.0,2.5,0.4706,0.6667,0.6667,0.0,0.0
+kokoro,no_intervention,montelukast,1.875,0.881, Take Montelukest.,TAKE MONTELUCEST,0.5,0.0667,1.0,0.0909,0.0,0.0,0.5,0.1333,1.0,0.1818,0.0,0.0
+kokoro,respelling,montelukast,1.975,0.877, Take Montelucast.,TAKE MONTILUCASTE,0.5,0.0667,1.0,0.0909,0.0,0.0,0.5,0.2,1.0,0.2727,0.0,0.0
+kokoro,no_intervention,eszopiclone,1.825,0.847, Take Essapic loan.,TAKE ESAPICLONE,1.0,0.2667,1.0,0.8182,0.0,0.0,0.5,0.1333,1.0,0.1818,0.0,0.0
+kokoro,respelling,eszopiclone,2.05,0.887, Take ease za Piclone.,TAKE EASE A PICKLOAN,1.5,0.2,1.0,0.3636,0.0,0.0,1.5,0.4,1.0,0.6364,0.0,0.0
+kokoro,no_intervention,diazepam,1.725,0.838, Take diazepam.,TAKE DIAZAPAM,0.0,0.0,0.0,0.0,0.0,0.0,0.5,0.0833,1.0,0.125,0.0,0.0
+kokoro,respelling,diazepam,1.9,0.853, Take diazepam.,TAKE DIAHS UPHAM,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.3333,1.0,0.75,0.0,0.0
+kokoro,no_intervention,ropinirole,1.65,0.767, Take Rapinarol.,TAKE REPINNERAL,0.5,0.2143,1.0,0.3,0.0,0.0,0.5,0.3571,1.0,0.5,0.0,0.0
+kokoro,respelling,ropinirole,1.95,0.877, Take Ruh Pai Nai roll.,TAKE RUPINNI ROLL,2.0,0.3571,1.0,0.7,0.0,0.0,1.0,0.2143,1.0,0.7,0.0,0.0
+kokoro,no_intervention,clopidogrel,1.85,0.798, Take Clopidagryl.,TAKE CLAPADAGREL,0.5,0.1333,1.0,0.1818,0.0,0.0,0.5,0.2,1.0,0.2727,0.0,0.0
+kokoro,respelling,clopidogrel,2.35,1.084, Take KalehPie dog rule.,TAKE CALIH PIE DOG RULE,1.5,0.4667,1.0,0.9091,0.0,0.0,2.0,0.4,1.0,0.9091,0.0,0.0
+kokoro,no_intervention,esomeprazole,1.85,0.829, Take S-Imprazzle.,TAKE ESIMPRAZIL,1.0,0.25,1.0,0.4167,0.0,0.0,0.5,0.25,1.0,0.3333,0.0,0.0
+kokoro,respelling,esomeprazole,1.925,0.856, Take esoprazol.,TAKE ISAMPRAZOL,0.5,0.1875,1.0,0.25,0.0,0.0,0.5,0.25,1.0,0.3333,0.0,0.0
+kokoro,no_intervention,lansoprazole,1.825,0.818, Take Lansiprazzle.,TAKE LANCIPRAZLE,0.5,0.125,1.0,0.1667,0.0,0.0,0.5,0.1875,1.0,0.25,0.0,0.0
+kokoro,respelling,lansoprazole,1.925,0.86, Take Lansuprazole.,TAKE LANSUBRAZOL,0.5,0.0625,1.0,0.0833,0.0,0.0,0.5,0.1875,1.0,0.25,0.0,0.0
+kokoro,no_intervention,methylphenidate,1.875,0.852, Take methylphenidate.,TAKE METHELFENADATE,0.0,0.0,0.0,0.0,0.0,0.0,0.5,0.2105,1.0,0.2667,0.0,0.0
+kokoro,respelling,methylphenidate,2.175,1.013, Take me Thule Afina date.,TAKE ME THOL EFINA DATE,2.0,0.3158,1.0,0.7333,0.0,0.0,2.0,0.2632,1.0,0.7333,0.0,0.0
+kokoro,no_intervention,fluconazole,1.775,0.857, Take Fluconazole.,TAKE FLUCHANAZL,0.0,0.0,0.0,0.0,0.0,0.0,0.5,0.2667,1.0,0.3636,0.0,0.0
+kokoro,respelling,fluconazole,2.15,1.016, Take ephelooconazole.,TAKE EFFELLOO CANEZZOLE,0.5,0.4,1.0,0.5455,0.0,0.0,1.0,0.6,1.0,0.5455,0.0,0.0
+kokoro,no_intervention,lacosamide,1.825,0.801, Take lakosamide.,TAKE LACCASAMIDE,0.5,0.0714,1.0,0.1,0.0,0.0,0.5,0.1429,1.0,0.2,0.0,0.0
+kokoro,respelling,lacosamide,1.975,0.888, Take LA Kasamid.,TAKE ELE CASAMED,1.0,0.2143,1.0,0.4,0.0,0.0,1.0,0.3571,1.0,0.5,0.0,0.0
+kokoro,no_intervention,temazepam,1.75,0.821, Take TemiSpam.,TAKE TEMMY'SBAM,0.5,0.2308,1.0,0.3333,0.0,0.0,1.0,0.3077,1.0,0.7778,0.0,0.0
+kokoro,respelling,temazepam,2.025,0.929, Take T.E. May's Pam.,TAKE TEA MAY'E PAM,2.0,0.2308,1.0,0.6667,0.0,0.0,2.0,0.1538,1.0,0.6667,0.0,0.0
+kokoro,no_intervention,desvenlafaxine,1.975,0.876, Take disvenlafaxine.,TAKE DIES VENLEFAXINE,0.5,0.0556,1.0,0.0714,0.0,0.0,1.0,0.1111,1.0,0.2857,0.0,0.0
+kokoro,respelling,desvenlafaxine,2.425,1.074, Take dis V and lefaxin.,TAKE TIS V AND LA FAXEN,2.0,0.2778,1.0,0.5714,0.0,0.0,2.5,0.3333,1.0,0.7143,0.0,0.0
+kokoro,no_intervention,oseltamivir,1.95,0.89, Take Oseltamivir.,TAKE OSELTOMEVIER,0.0,0.0,0.0,0.0,0.0,0.0,0.5,0.2,1.0,0.2727,0.0,0.0
+kokoro,respelling,oseltamivir,2.35,1.09, Take OHSL Tumiver.,TAKE OECHUS EL TUMIVER,1.0,0.2667,1.0,0.5455,0.0,0.0,1.5,0.4,1.0,0.5455,0.0,0.0
+kokoro,no_intervention,metoclopramide,1.875,0.878, Take metaclopramide.,TAKE MEDACLOPPER MIDE,0.5,0.0556,1.0,0.0714,0.0,0.0,1.0,0.2778,1.0,0.7143,0.0,0.0
+kokoro,respelling,metoclopramide,2.125,0.953, Take me to Glopramid.,TAKE ME TUKLOPRAMID,1.5,0.1111,1.0,0.4286,0.0,0.0,1.0,0.1667,1.0,0.3571,0.0,0.0
+kokoro,no_intervention,mycophenolate mofetil,2.25,1.019, Take mycophenolate Moftil.,TAKE MICOFENILATE MOAFDILL,0.3333,0.0417,0.5,0.05,0.0,0.0,0.6667,0.3333,1.0,0.4,0.0,0.0
+kokoro,respelling,mycophenolate mofetil,3.275,1.394," Take MY coffee, nalate MOHF till.",TAKE EM WI CUFFEE NALATE M AA CHEFFTILL,1.6667,0.2917,1.0,0.75,0.0,0.0,2.3333,0.625,1.0,0.85,0.0,0.0

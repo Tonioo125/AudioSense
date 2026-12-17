@@ -1,0 +1,51 @@
+{
+  "project": {
+    "name": "audiosense",
+    "seed": 1234,
+    "results_dir": "results",
+    "n_medicines": 50,
+    "budget_usd": 0.0,
+    "backend": "fastapi"
+  },
+  "data": {
+    "hf_repo": "obadakr/plainpairs",
+    "revision": "v0.1.0",
+    "revision_commit": "4ee94754872214eb9f00e0a9a5b5f359cb431241",
+    "configuration": "current",
+    "tables": [
+      "labels",
+      "patient_texts",
+      "section_pairs",
+      "codes",
+      "text_patient"
+    ],
+    "optional_tables": [
+      "text_prescriber"
+    ],
+    "download_optional": false,
+    "extra_files": [
+      "manifest.json",
+      "LICENSES.md",
+      "README.md"
+    ],
+    "raw_dir": "data/raw/plainpairs"
+  },
+  "llm": {
+    "experiment_provider": null,
+    "experiment_model": null,
+    "dev_provider": null,
+    "dev_model": null
+  },
+  "models": {
+    "tts_controllable": null,
+    "tts_quality_reference": null,
+    "tts_classic_baseline": null,
+    "tts_cloud_ssml": null,
+    "asr_wav2vec2_ctc": null,
+    "asr_whisper": null
+  },
+  "hardware": {
+    "device": "auto",
+    "detected": "NVIDIA GeForce RTX 3050 laptop GPU, 6 GB VRAM, Windows, Python 3.12"
+  }
+}
