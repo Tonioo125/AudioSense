@@ -26,6 +26,7 @@ The project code is under the repository `LICENSE` (MIT). Everything below keeps
 | espeak-ng (via `espeakng-loader`) | G2P fallback while building the lexicon (Phase 5). Installed as a wheel, not vendored or redistributed | GPL-3.0 |
 | Kokoro | Runs the Kokoro-82M quality reference (Phase 5) | Apache 2.0 |
 | PyTorch / torchaudio | Speech model runtime (Phase 5, `requirements-speech.txt`) | BSD-3-Clause |
+| SciPy | Polyphase resampling for the Phase 5 speech audio | BSD-3-Clause |
 | SoundFile (libsndfile) | Writes the Phase 5 audio samples | BSD-3-Clause |
 | Praat / Parselmouth | F0 measurement for control calibration (Phase 5, optional import) | GPL-3.0 |
 | pyloudnorm | Integrated loudness measurement and normalization (Phase 5, optional import) | MIT |
