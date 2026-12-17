@@ -13,11 +13,11 @@ Most health information systems are designed for reading. This project investiga
 ## Features
 
 - **Prescription parsing.** Converts instructions such as "Amoxicillin 500 mg 3 dd 1 cap p.c" or "1 tab PO TID" into structured dosing data. Both US-style and European/Indonesian-style Latin abbreviations are supported.
-- **Grounded answers.** Answers questions such as "What are the side effects?" using retrieval-augmented generation over patient-facing leaflet text only.
-- **Listening-optimized generation.** Answers are written as short spoken scripts that present the key information first and avoid tables, parentheses, and abbreviations.
-- **Speech rendering.** SSML is used to add pauses between points, slow the speaking rate for doses and timing, emphasize warnings, and apply a pronunciation lexicon for drug names.
-- **Round-trip audio verification.** Generated audio is transcribed with automatic speech recognition and compared against the structured dose. If the spoken drug name, dose, or timing does not match, the audio is regenerated or replaced with a fixed template.
-- **Safety guardrails.** Unknown drugs and high-risk questions (drug interactions, pregnancy, overdose, discontinuing medication) are referred to a pharmacist rather than answered.
+- **Grounded answers.** Questions about leaflets are retrieved only from patient-facing leaflet text for the matched drug and checked with an entailment model; a Gemini client and both prompt styles exist, but no real LLM key was configured in this environment, so typed answerable questions currently return a fixed safe message plus the parsed dose template.
+- **Listening-optimized generation.** The Phase 4 prompt supports reading and listening styles; the Phase 8 human-evaluation package builds reading/listening script variants mechanically from leaflet sentences without an LLM.
+- **Speech rendering.** FastSpeech 2 + HiFi-GAN renders spoken prescriptions with calibrated word-level duration, waveform pitch and energy controls plus a versioned drug pronunciation lexicon; Kokoro-82M is the quality reference. SSML is serialized for a future SSML-capable engine (no SSML-capable engine is configured yet).
+- **Round-trip audio verification.** Audio is transcribed by Whisper and wav2vec 2.0 and checked per slot (drug, strength, dose, frequency, timing) with targeted CTC scoring against confusable alternatives; if verification fails, the audio is regenerated once with flat controls, then replaced with a template render, or withheld.
+- **Safety guardrails.** Unknown drugs and high-risk questions (drug interactions, pregnancy, overdose, discontinuing medication) receive fixed safety messages; dose values come only from the parser template.
 
 ## System Pipeline
 
@@ -39,10 +39,10 @@ Most health information systems are designed for reading. This project investiga
 5. **Retrieval.** Relevant sections are retrieved for the specified drug only. Dosage sections are excluded.
 6. **Generation.** The language model writes a spoken-style script. Dose values are inserted from the parser output through a template.
 7. **Groundedness check.** Claims not supported by the retrieved text are removed, or the system falls back to a standard response.
-8. **Speech rendering.** The script is converted to SSML with pauses, rate control, emphasis, and lexicon entries.
-9. **Speech synthesis.** Audio is generated with streaming support.
-10. **Audio verification.** The audio is transcribed and compared with the structured dose. The result is accepted, regenerated, or replaced with a template.
-11. **Output.** The system returns the audio, a transcript, and the source leaflet section.
+8. **Prosody planning.** Word roles from the parser slots drive a prosody plan (durations, waveform pitch/energy, pauses). SSML serialization is available for a future SSML engine.
+9. **Speech synthesis.** FastSpeech 2 + HiFi-GAN (or Kokoro as reference) renders 22.05 kHz / -20 LUFS audio with an audio cache; streaming is not implemented.
+10. **Audio verification.** Whisper and wav2vec 2.0 transcription plus targeted CTC scoring check the parsed facts; failures trigger one conservative regeneration, then the template render, otherwise no audio is returned.
+11. **Output.** The API and web interface return the audio, transcript with highlighted critical slots, source leaflet sections with links, per-slot verification status, latency breakdown and disclaimer.
 
 ## Research Questions
 
@@ -51,17 +51,33 @@ Most health information systems are designed for reading. This project investiga
 3. Which method (pronunciation lexicon, phoneme input, or phonetic respelling) most improves the intelligibility of drug names?
 4. What proportion of injected dose and timing errors does round-trip audio verification detect?
 
-## Evaluation
+## Evaluation and measured results
 
-| Component | Metrics |
+All numbers below are from `AudioSense.ipynb` on the development machine (Windows 11, Python 3.12.10, RTX 3050
+Laptop GPU, torch 2.11.0+cu130). Full tables, figures and phase details are in
+[docs/results_summary.md](docs/results_summary.md); the course/related-work report is [docs/report.md](docs/report.md).
+
+| Component | Measured result |
 |---|---|
-| Retrieval | Recall at k for the correct leaflet section |
-| Generation safety | Groundedness, hallucination rate, label dose leakage, refusal rate for high-risk questions |
-| Speech quality | Intelligibility of drug names and numbers (character error rate), naturalness (UTMOS), time to first audio |
-| Audio verification | Detection rate on injected errors, false alarm rate |
-| End-to-end | Listening study measuring recall of key facts and perceived clarity |
+| Parser (347 instructions) | First-run critical errors 3.7 % hand / 5.0 % generated (silent 0.9 % / 0.0 %); final rules 0 % after error-driven fixes; ParseRx alone 49.5 % / 74.6 % |
+| Router (held-out 39 templates) | Used bge-small-en-v1.5 + rules: high-risk recall 100 %, high-risk precision 71.4 %, answerable topic accuracy 75.0 % (not an independent estimate; only 15 high-risk templates) |
+| Retrieval (864 passages, 50 leaflets) | bge-small-en-v1.5 Recall@3: 93.6 % section questions (n=109), 74.9 % fact questions (n=227) |
+| Groundedness checker | Accepted faithful everyday words 74.7 % (n=95), copied leaflet text 90.7 % (n=75), opposite claim 0 %, invented side effect 2.7 %, changed number 0 %, added dose 0 %; no real LLM answers measured |
+| Control calibration | FastSpeech 2: duration 0.6-1.5 (max error 0.021), pitch -1..2 st (0.100), energy -6..6 dB (0.024); Kokoro duration 0.6-1.5 (0.080); all monotone |
+| Prosody | Planned vs flat: energy MAE to Kokoro reference 13.34 -> 5.29 dB, DTW F0 0.924 -> 0.890 st; timing-word duration did not increase in forced alignment |
+| Round-trip verification (held-out 8 clean + 48 errors) | Combined rule (`whisper_and_ctc`): clean false alarms 0/8; detection wrong digits 8/8, confusable number 7/8, swapped frequency 8/8, flipped timing 8/8, dropped timing 8/8, wrong drug 7/8 |
+| Speech quality (8 held-out clean prescriptions) | Whisper WER: FastSpeech 2 flat 0.0955, planned 0.0282, Kokoro 0.0185; UTMOS: 3.539 / 2.875 / 4.515; RTF 0.032 / 0.030 / 0.381; model size 313 MB / 327 MB |
+| Pronunciation (50 drugs) | Kokoro plain text best (Whisper CER 0.0906); FastSpeech 2 lexicon equals fallback (0.2629, built from same G2P source); respelling worsens both |
+| API latency | Local app-mode startup 185.9 s cached; warm `/synthesize` dose-only 0.71 s in-process (real-HTTP referral 1.57 s); `/verify` 0.49 s; cold real-HTTP synthesis 14.76 s including ASR model load |
+| Human evaluation | Package built: 6 medicines × 4 conditions, 24 verified stimuli, 25 trials with duplicate attention check, 12 preference pairs, HTML form and analysis script. **No participant data collected yet; no human results reported.** |
 
-Results will be reported upon completion of the evaluation.
+**Human evaluation.** The package is generated by the notebook under the git-ignored
+`results/phase8_human/<timestamp>_<hash>/` folder (`form.html`, `stimuli.json`, `audio/*.wav`). To run the
+analysis once data are collected, put exported participant JSON files under `results/phase8_human/responses/`
+and re-run the Phase 8 analysis cell; it writes recall/MOS confidence intervals, paired contrasts, preference sign
+tests, UTMOS-human MOS correlations and figures to `results/phase8_analysis/`. See
+[docs/phase8_results.md](docs/phase8_results.md). No synthetic participant data are written to results or reported
+as findings.
 
 ## Data Sources
 
@@ -76,16 +92,19 @@ This repository does not redistribute raw leaflet text. The scripts in the `data
 
 ## Repository Structure
 
-| Directory | Contents |
+The whole project code lives in one notebook, `AudioSense.ipynb`, with logical sections for data/drugs, parser,
+normalizer, router, retrieval, generation/groundedness, speech lexicon/prosody/engines/verification, evaluation,
+application and human-evaluation analysis. Supporting files:
+
+| Path | Contents |
 |---|---|
-| `data` | Download and preprocessing scripts (raw text is not committed) |
-| `kb` | Chunking, embedding, and vector index construction |
-| `parser` | Prescription instruction parser and test set |
-| `rag` | Retrieval, question routing, generation prompts, and groundedness checking |
-| `speech` | SSML rendering, speech synthesis adapters, pronunciation lexicon, and audio verification |
-| `app` | Backend API and web interface |
-| `eval` | Retrieval, safety, intelligibility, and listening study evaluation |
-| `docs` | Report, figures, and study materials |
+| `AudioSense.ipynb` | All code, tests, experiments and app definitions |
+| `config/settings.yaml` | Single settings file; secrets in git-ignored `.env` (copy `.env.example`) |
+| `data/` | Supported drug lists, prescription/router test sets, versioned pronunciation lexicon; raw/processed leaflet text is git-ignored |
+| `docs/` | Phase results, consolidated results summary, course/related-work report, figures, study materials |
+| `Dockerfile`, `docker-compose.yml`, `.dockerignore` | One-command local API/web deployment (not built in the development environment because Docker was unavailable) |
+| `requirements.txt`, `requirements-speech.txt` | Pinned base/API packages and optional speech/ASR packages |
+| `models/`, `cache/`, `results/`, `vendor/` | Git-ignored local weights, caches, experiment outputs and ParseRx checkout |
 
 ## Status
 
@@ -97,8 +116,8 @@ This repository does not redistribute raw leaflet text. The scripts in the `data
 | 4 | Generation and groundedness | built, not yet run with a language model ([results](docs/phase4_results.md)) |
 | 5 | Speech engines, lexicon, prosody | built ([results](docs/phase5_results.md)) |
 | 6 | Verification and speech evaluation | built ([results](docs/phase6_results.md)) |
-| 7 | API, web interface, Docker | built ([results](docs/phase7_results.md)) |
-| 8 | Human evaluation and report | not started |
+| 7 | API, web interface, Docker | built; Docker not run locally ([results](docs/phase7_results.md)) |
+| 8 | Human evaluation package, analysis, final report | built; no participant data collected yet ([results](docs/phase8_results.md), [report](docs/report.md)) |
 
 ## Getting Started
 
@@ -140,7 +159,7 @@ Endpoints: `GET /` (web interface), `GET /health`, `POST /parse`, `POST /ask`, `
 
 The following components are to be finalized:
 
-- **Language model:** to be determined. Development uses a free tier; all experiments use a single fixed model.
+- **Language model:** client and structured prompts are built but no experiment model/API key was configured; no real LLM calls were measured. The app falls back to fixed safe messages plus the parsed dose template.
 - **Embeddings and vector store:** `bge-small-en-v1.5` through ONNX Runtime on the CPU, with exact search in NumPy (about 17 passages per medicine).
 - **Speech synthesis:** FastSpeech 2 + HiFi-GAN (LJSpeech checkpoints) as the controllable engine and Kokoro-82M (`af_heart`) as the quality reference; measured calibration and rendering results are in [docs/phase5_results.md](docs/phase5_results.md). SSML output is serialized for a future SSML-capable voice.
 - **Speech recognition and verification:** wav2vec 2.0 `facebook/wav2vec2-base-960h` (CTC transcription, targeted slot scoring and forced alignment, Apache-2.0) and `openai/whisper-large-v3-turbo` (transcription comparison, MIT), with `tarepan/SpeechMOS` UTMOS22 strong for predicted naturalness (MIT); measured verification, pronunciation and intelligibility results are in [docs/phase6_results.md](docs/phase6_results.md).
@@ -160,12 +179,16 @@ The following components are to be finalized:
 
 - **Text input only.** Image input through optical character recognition is planned as future work. Handwritten prescriptions are excluded from scope because misreading them poses a safety risk.
 - **English only.** Support for Indonesian, including speech synthesis quality and local drug leaflets, is planned as future work.
-- **Limited drug coverage.** The prototype covers 50 to 100 commonly used medicines.
-- **Not intended for clinical decisions.** Leaflet text describes general product information and is not personalized medical advice.
+- **Limited drug coverage.** The prototype covers 50 commonly used medicines.
+- **Not intended for clinical decisions.** Leaflet text describes general product information and is not personalized medical advice; no clinical validation has been performed.
+- **Human evaluation pending.** No participant data have been collected; recall, MOS, preference and UTMOS-human correlation results remain to be measured.
+- **Lexicon and ASR limits.** The 53-word drug lexicon is machine-generated and unreviewed; it did not improve intelligibility over the fallback G2P in Phase 6, and the small wav2vec2 base checkpoint was weak on synthetic speech and drug names.
+- **Prosody implementation.** Duration uses FastSpeech 2's variance adaptor, while pitch and energy are calibrated waveform post-processing because the checkpoint's own predictors were non-monotonic; no streaming synthesis yet.
+- **Deployment limits.** Docker files are provided but were not built/run locally; voice input in the web page uses the browser's optional speech recognition; no server-side upload transcription endpoint.
 
 ## License
 
-The source code is released under the Apache License 2.0 (proposed). Data is subject to the licenses of its original sources, as listed in the Data Sources section.
+The source code is released under the MIT License (see `LICENSE`). Third-party data, models and libraries keep their own terms, listed in [LICENSES.md](LICENSES.md).
 
 ## Acknowledgements
 
