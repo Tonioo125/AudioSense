@@ -29,6 +29,9 @@ The project code is under the repository `LICENSE` (MIT). Everything below keeps
 | SciPy | Polyphase resampling for the Phase 5 speech audio; contour statistics (Phase 6) | BSD-3-Clause |
 | Hugging Face Transformers | Loads and runs the Phase 6 wav2vec 2.0 and Whisper checkpoints | Apache 2.0 |
 | SpeechMOS (`tarepan/SpeechMOS:v1.2.0`) | Loads the UTMOS22 strong naturalness predictor (Phase 6) | MIT |
+| FastAPI / Starlette | REST API for the local application (Phase 7) | MIT / BSD-3-Clause |
+| Uvicorn | ASGI server for the local application (Phase 7) | BSD-3-Clause |
+| HTTPX | In-process HTTP client used for Phase 7 latency tests (Phase 7) | BSD-3-Clause |
 | SoundFile (libsndfile) | Writes the Phase 5 audio samples | BSD-3-Clause |
 | Praat / Parselmouth | F0 measurement for control calibration (Phase 5, optional import) | GPL-3.0 |
 | pyloudnorm | Integrated loudness measurement and normalization (Phase 5, optional import) | MIT |

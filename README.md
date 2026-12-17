@@ -97,7 +97,7 @@ This repository does not redistribute raw leaflet text. The scripts in the `data
 | 4 | Generation and groundedness | built, not yet run with a language model ([results](docs/phase4_results.md)) |
 | 5 | Speech engines, lexicon, prosody | built ([results](docs/phase5_results.md)) |
 | 6 | Verification and speech evaluation | built ([results](docs/phase6_results.md)) |
-| 7 | API, web interface, Docker | not started |
+| 7 | API, web interface, Docker | built ([results](docs/phase7_results.md)) |
 | 8 | Human evaluation and report | not started |
 
 ## Getting Started
@@ -114,9 +114,27 @@ pip install -r requirements-speech.txt   # optional: Phase 5 speech engines (CPU
 jupyter nbconvert --to notebook --execute --inplace AudioSense.ipynb   # downloads PlainPairs v0.1.0 into data/raw/
 ```
 
-The first run also downloads ParseRx at a pinned commit into the git-ignored `vendor/` folder and checks its hash. The speech engines need weights in the git-ignored `models/` folder at the revisions in `config/settings.yaml`: FastSpeech 2 and HiFi-GAN under `models/speechbrain/`, Kokoro-82M under `models/kokoro/` (or the Hugging Face cache).
+The first run also downloads ParseRx at a pinned commit into the git-ignored `vendor/` folder and checks its hash. The speech engines use weights from the git-ignored `models/` folder at the revisions in `config/settings.yaml` (FastSpeech 2 and HiFi-GAN under `models/speechbrain/`, Kokoro-82M under `models/kokoro/`), falling back to the pinned Hugging Face snapshots when a local folder is absent.
 
 Set `AUDIOSENSE_CI=1` to run the tests without downloading the leaflet data, speech packages or model weights.
+
+### Run the API and web interface
+
+The application is the same notebook in app mode: after loading the parser, knowledge base, FastSpeech 2 engine and verifier, the last notebook cell starts FastAPI/uvicorn. One command with Docker (requires Docker Engine/Compose; first start downloads the dataset and model weights into named volumes):
+
+```bash
+docker compose up --build
+```
+
+Or locally with Python (after installing `requirements.txt` and `requirements-speech.txt`):
+
+```bash
+# Linux/macOS; on Windows PowerShell set $env:AUDIOSENSE_APP="1" first
+AUDIOSENSE_APP=1 jupyter nbconvert --to notebook --execute --output-dir /tmp --output app_runtime AudioSense.ipynb
+# open http://localhost:8000
+```
+
+Endpoints: `GET /` (web interface), `GET /health`, `POST /parse`, `POST /ask`, `POST /synthesize`, `POST /verify`, `GET /sources/{chunk_id}`, and `/docs` (OpenAPI). Configuration is in `config/settings.yaml` (`app` block) and environment variables copied from `.env.example` (`AUDIOSENSE_SETTINGS`, `AUDIOSENSE_APP`, `AUDIOSENSE_HOST`, `AUDIOSENSE_PORT`). The web page uses the browser's optional speech recognition for voice input; the server-side API has no audio-upload transcription endpoint. Docker execution was not run in the development environment (no Docker binary); the local app-mode server and HTTP endpoints were tested directly (see [docs/phase7_results.md](docs/phase7_results.md)).
 
 ## Technology Stack
 
@@ -126,6 +144,7 @@ The following components are to be finalized:
 - **Embeddings and vector store:** `bge-small-en-v1.5` through ONNX Runtime on the CPU, with exact search in NumPy (about 17 passages per medicine).
 - **Speech synthesis:** FastSpeech 2 + HiFi-GAN (LJSpeech checkpoints) as the controllable engine and Kokoro-82M (`af_heart`) as the quality reference; measured calibration and rendering results are in [docs/phase5_results.md](docs/phase5_results.md). SSML output is serialized for a future SSML-capable voice.
 - **Speech recognition and verification:** wav2vec 2.0 `facebook/wav2vec2-base-960h` (CTC transcription, targeted slot scoring and forced alignment, Apache-2.0) and `openai/whisper-large-v3-turbo` (transcription comparison, MIT), with `tarepan/SpeechMOS` UTMOS22 strong for predicted naturalness (MIT); measured verification, pronunciation and intelligibility results are in [docs/phase6_results.md](docs/phase6_results.md).
+- **Application and API:** FastAPI + uvicorn local REST API and one-page HTML interface with audio player, highlighted transcript, sources, verification status and latency breakdown; optional Docker Compose deployment (CPU image; first start downloads weights/data). See [docs/phase7_results.md](docs/phase7_results.md).
 - **Parser baseline:** extended from [ParseRx](https://github.com/coderxio/parserx) (Apache License 2.0).
 
 ## Team
