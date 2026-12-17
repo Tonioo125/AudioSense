@@ -25,8 +25,10 @@ The project code is under the repository `LICENSE` (MIT). Everything below keeps
 | misaki | English G2P for the drug lexicon and for out-of-vocabulary words (Phase 5) | Apache 2.0 |
 | espeak-ng (via `espeakng-loader`) | G2P fallback while building the lexicon (Phase 5). Installed as a wheel, not vendored or redistributed | GPL-3.0 |
 | Kokoro | Runs the Kokoro-82M quality reference (Phase 5) | Apache 2.0 |
-| PyTorch / torchaudio | Speech model runtime (Phase 5, `requirements-speech.txt`) | BSD-3-Clause |
-| SciPy | Polyphase resampling for the Phase 5 speech audio | BSD-3-Clause |
+| PyTorch / torchaudio | Speech model runtime (Phase 5-6, `requirements-speech.txt`); CTC forced alignment (Phase 6) | BSD-3-Clause |
+| SciPy | Polyphase resampling for the Phase 5 speech audio; contour statistics (Phase 6) | BSD-3-Clause |
+| Hugging Face Transformers | Loads and runs the Phase 6 wav2vec 2.0 and Whisper checkpoints | Apache 2.0 |
+| SpeechMOS (`tarepan/SpeechMOS:v1.2.0`) | Loads the UTMOS22 strong naturalness predictor (Phase 6) | MIT |
 | SoundFile (libsndfile) | Writes the Phase 5 audio samples | BSD-3-Clause |
 | Praat / Parselmouth | F0 measurement for control calibration (Phase 5, optional import) | GPL-3.0 |
 | pyloudnorm | Integrated loudness measurement and normalization (Phase 5, optional import) | MIT |
@@ -43,8 +45,11 @@ The project code is under the repository `LICENSE` (MIT). Everything below keeps
 | speechbrain/tts-fastspeech2-ljspeech | c50d854 | Controllable TTS engine (Phase 5), weights in git-ignored `models/` | Apache 2.0 |
 | speechbrain/tts-hifigan-ljspeech | 17fbdc3 | Vocoder paired with FastSpeech 2 (Phase 5) | Apache 2.0 |
 | hexgrad/Kokoro-82M (`af_heart`) | f3ff357 | Quality reference voice (Phase 5), weights in git-ignored `models/kokoro/` or the HF cache | Apache 2.0 |
+| facebook/wav2vec2-base-960h | 22aad52 | CTC transcription, targeted slot scoring and forced alignment (Phase 6), weights in the HF cache | Apache 2.0 |
+| openai/whisper-large-v3-turbo | 41f01f3 | Comparison transcription model (Phase 6), weights in the HF cache | MIT |
+| tarepan/SpeechMOS (`utmos22_strong`, UTMOS22) | ed25eac | Predicted naturalness MOS (Phase 6), weights in the torch hub cache | MIT |
 
-Phase 6 speech models are added when that phase uses them.
+Phase 7-8 models are added when those phases use them.
 
 ## Disclaimer carried from the sources
 

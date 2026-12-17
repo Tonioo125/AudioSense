@@ -37,12 +37,12 @@ models:
   tts_quality_reference: kokoro  # Phase 5: modern open-weight reference for naturalness
   tts_classic_baseline: null     # optional: Tacotron 2 or VITS, LJSpeech
   tts_cloud_ssml: null           # optional
-  asr_wav2vec2_ctc: null         # Phase 6
-  asr_whisper: null              # Phase 6
+  asr_wav2vec2_ctc: wav2vec2     # Phase 6: key in speech.asr
+  asr_whisper: whisper           # Phase 6: key in speech.asr
 
 hardware:
   device: auto                  # auto picks cuda when available
-  detected: "NVIDIA GeForce RTX 3050 6GB Laptop GPU, Windows 11, Python 3.12 (Phase 5 measurements on CUDA: torch 2.11.0+cu130, torchaudio 2.11.0+cu130; requirements-speech.txt pins CPU wheels)"
+  detected: "NVIDIA GeForce RTX 3050 6GB Laptop GPU, Windows 11, Python 3.12 (Phase 5-6 measurements on CUDA: torch 2.11.0+cu130, torchaudio 2.11.0+cu130; requirements-speech.txt pins CPU wheels)"
 parser:
   parserx_repo: coderxio/parserx
   parserx_commit: 85d213cd9225ddb7d7f3dbfedb95680d1238ad75
@@ -110,6 +110,35 @@ speech:
   target_loudness_lufs: -20.0         # measured loudness target of the delivered audio
   frame_hop: 256                      # FastSpeech 2 mel hop: 22050 / 256 = 86.13 frames per second
   probe_text: "Take fifty milligrams twice a day after meals."
+  asr:
+    # Phase 6 models. Weights live in the git-ignored HF cache or torch hub cache.
+    wav2vec2:
+      kind: ctc
+      id: facebook/wav2vec2-base-960h
+      revision: 22aad52d435eb6dbaf354bdad9b0da84ce7d6156
+      license: apache-2.0
+      sample_rate: 16000
+    whisper:
+      kind: seq2seq
+      id: openai/whisper-large-v3-turbo
+      revision: 41f01f3fe87f28c78e2fbf8b568835947dd65ed9
+      license: mit
+      sample_rate: 16000
+    utmos:
+      kind: mos
+      id: "tarepan/SpeechMOS:v1.2.0"
+      revision: ed25eacbfa42b99156c36ebec67a733b5dbb9b79
+      license: mit
+      method: utmos22_strong
+      sample_rate: 16000
+  verification:
+    # Phase 6 gate; rule and margin are tuned on the development prescriptions, then frozen.
+    ctc_margin_candidates: [-15.0, -10.0, -5.0, -2.0, 0.0, 1.0, 2.0, 4.0]
+    drug_match_threshold: 0.65
+    drug_threshold_candidates: [0.60, 0.65, 0.70, 0.72, 0.75, 0.80]
+    combine_rules: [whisper_and_ctc, majority, all, whisper_or_ctc, whisper_or_w2v2]
+    ctc_region_pad_frames: 4    # 80 ms context around the aligned slot so a wrong onset cannot be cropped away
+    dev_fraction: 0.30
   calibration:
     duration_scales: [0.6, 0.8, 1.0, 1.2, 1.5]
     pitch_semitones: [-1.0, -0.5, 0.0, 0.5, 1.0, 1.5, 2.0]     # requested shift in semitones, swept and tabulated

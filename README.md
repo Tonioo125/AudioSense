@@ -96,7 +96,7 @@ This repository does not redistribute raw leaflet text. The scripts in the `data
 | 3 | Knowledge base and retrieval | built ([results](docs/phase3_results.md)) |
 | 4 | Generation and groundedness | built, not yet run with a language model ([results](docs/phase4_results.md)) |
 | 5 | Speech engines, lexicon, prosody | built ([results](docs/phase5_results.md)) |
-| 6 | Verification and speech evaluation | not started |
+| 6 | Verification and speech evaluation | built ([results](docs/phase6_results.md)) |
 | 7 | API, web interface, Docker | not started |
 | 8 | Human evaluation and report | not started |
 
@@ -125,7 +125,7 @@ The following components are to be finalized:
 - **Language model:** to be determined. Development uses a free tier; all experiments use a single fixed model.
 - **Embeddings and vector store:** `bge-small-en-v1.5` through ONNX Runtime on the CPU, with exact search in NumPy (about 17 passages per medicine).
 - **Speech synthesis:** FastSpeech 2 + HiFi-GAN (LJSpeech checkpoints) as the controllable engine and Kokoro-82M (`af_heart`) as the quality reference; measured calibration and rendering results are in [docs/phase5_results.md](docs/phase5_results.md). SSML output is serialized for a future SSML-capable voice.
-- **Speech recognition for verification:** Whisper or an equivalent model (Phase 6, not chosen yet).
+- **Speech recognition and verification:** wav2vec 2.0 `facebook/wav2vec2-base-960h` (CTC transcription, targeted slot scoring and forced alignment, Apache-2.0) and `openai/whisper-large-v3-turbo` (transcription comparison, MIT), with `tarepan/SpeechMOS` UTMOS22 strong for predicted naturalness (MIT); measured verification, pronunciation and intelligibility results are in [docs/phase6_results.md](docs/phase6_results.md).
 - **Parser baseline:** extended from [ParseRx](https://github.com/coderxio/parserx) (Apache License 2.0).
 
 ## Team
