@@ -140,12 +140,13 @@ repeats): `/ask` 1.3-32.8 ms server-side; `/parse` wall 13.8 ms in-process / 46.
 
 ## Human evaluation (Phase 8)
 
-The package generates 6 medicines × 4 conditions (FastSpeech 2 flat/planned × reading/listening style), 24
-verified audio stimuli, 25 trials including one duplicate attention check, and 12 side-by-side preference pairs;
-a self-contained HTML form exports JSON responses, and the analysis cell computes recall, MOS with 95 % CIs,
-paired contrasts, sign-test preferences, UTMOS-human MOS correlation and figures once real responses are placed
-under `results/phase8_human/responses/`. **No participant data exist yet; no human results are reported or
-fabricated.** See [phase8_results.md](phase8_results.md).
+The lite package generates 4 medicines × 4 conditions (FastSpeech 2 flat/planned × reading/listening style),
+16 verified audio stimuli, 17 trials including one duplicate attention check, and 4 side-by-side preference
+pairs; recall questions are clickable four-option choices; a self-contained HTML form exports JSON responses,
+and the analysis cell computes recall, MOS with 95 % CIs, paired contrasts, sign-test preferences, UTMOS-human
+MOS correlation and figures once real responses are placed under `results/phase8_human/responses/`. **No
+participant data exist yet; no human results are reported or fabricated.** The full 6-item free-text version is
+available with `lite=False`. See [phase8_results.md](phase8_results.md).
 
 ## Costs
 
