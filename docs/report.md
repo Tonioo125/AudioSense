@@ -105,11 +105,13 @@ Recall@3 variants, groundedness-checker acceptance on known-answer sentences, co
 metrics (F0 std/skew/kurtosis, DTW F0, energy MAE, per-role forced-alignment table), pronunciation comparisons
 across all 50 drugs, engine quality (CER/WER from both ASR models, UTMOS22, RTF, time-to-first-audio, parameter
 count/checkpoint size), verification detection/false alarms by error type, and API latency. The **human
-evaluation package** (Phase 8) adds a within-subject, randomized-order form comparing flat vs planned and reading
-vs listening: recall of dose, timing and a warning (primary outcome), MOS naturalness 1-5 with anchor descriptions
-and 95 % t-based confidence intervals, 12 side-by-side preference pairs with exact sign tests, attention checks
-(duplicate trial consistency and straight-line detection), and UTMOS-human MOS / recall-MOS correlations. MUSHRA
-is optional and not implemented. No participant data have been collected yet, so no human results are claimed.
+evaluation package** (Phase 8) adds a within-subject, randomized-order lite form comparing flat vs planned and
+reading vs listening on 4 medicines: clickable four-option recall of dose, timing and a warning (primary outcome),
+MOS naturalness 1-5 with anchor descriptions and 95 % t-based confidence intervals, 4 side-by-side preference
+pairs with exact sign tests, attention checks (duplicate trial consistency and straight-line detection), and
+UTMOS-human MOS / recall-MOS correlations. Multiple-choice recall is cued recognition rather than free recall;
+a full 6-item free-text variant remains available. MUSHRA is optional and not implemented. No participant data
+have been collected yet, so no human results are claimed.
 
 ## 3. Relation to prior work
 
