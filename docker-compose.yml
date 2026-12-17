@@ -1,0 +1,30 @@
+services:
+  audiosense:
+    build: .
+    image: audiosense:phase7
+    ports:
+      - "8000:8000"
+    environment:
+      AUDIOSENSE_APP: "1"
+      AUDIOSENSE_HOST: "0.0.0.0"
+      AUDIOSENSE_PORT: "8000"
+      AUDIOSENSE_SETTINGS: "config/settings.yaml"
+    volumes:
+      - hf_cache:/root/.cache/huggingface
+      - torch_cache:/root/.cache/torch
+      - raw_data:/srv/audiosense/data/raw
+      - processed_data:/srv/audiosense/data/processed
+      - vendor:/srv/audiosense/vendor
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8000/health', timeout=5)"]
+      interval: 30s
+      timeout: 10s
+      retries: 5
+      start_period: 600s
+
+volumes:
+  hf_cache:
+  torch_cache:
+  raw_data:
+  processed_data:
+  vendor:
