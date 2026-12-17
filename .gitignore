@@ -13,7 +13,6 @@ data/processed/
 # Model weights, audio and synthesis caches
 models/
 cache/
-*.wav
 *.pt
 *.pth
 *.ckpt
