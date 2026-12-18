@@ -19,3 +19,4 @@ cache/
 
 # Third-party code fetched at a pinned commit (ParseRx)
 vendor/
+.vscode/

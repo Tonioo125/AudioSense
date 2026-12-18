@@ -36,6 +36,7 @@ The project code is under the repository `LICENSE` (MIT). Everything below keeps
 | Praat / Parselmouth | F0 measurement for control calibration (Phase 5, optional import) | GPL-3.0 |
 | pyloudnorm | Integrated loudness measurement and normalization (Phase 5, optional import) | MIT |
 | HyperPyYAML | Loads the SpeechBrain checkpoint configuration without its G2P front-end (Phase 5) | Apache 2.0 |
+| Pillow | Checks, shrinks and re-encodes leaflet photos before OCR (Phase 9) | MIT-CMU (HPND) |
 | NLTK | One-off `cmudict` cross-check of the Phase 5 lexicon (optional, not a runtime dependency) | Apache 2.0 |
 
 ## Models
@@ -53,6 +54,8 @@ The project code is under the repository `LICENSE` (MIT). Everything below keeps
 | tarepan/SpeechMOS (`utmos22_strong`, UTMOS22) | ed25eac | Predicted naturalness MOS (Phase 6), weights in the torch hub cache | MIT |
 
 Phase 7-8 models are added when those phases use them.
+
+Phase 9 also calls a Google service through the Gemini API (not downloaded, used under the Gemini API terms): `gemini-3.5-flash-lite` reads leaflet photos and writes quoted answers. Photos and leaflet passages leave the machine.
 
 ## Disclaimer carried from the sources
 

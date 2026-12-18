@@ -15,10 +15,11 @@ Most health information systems are designed for reading. This project investiga
 ## Features
 
 - **Prescription parsing.** Converts instructions such as "Amoxicillin 500 mg 3 dd 1 cap p.c" or "1 tab PO TID" into structured dosing data. Both US-style and European/Indonesian-style Latin abbreviations are supported.
-- **Grounded answers.** Questions about leaflets are retrieved only from patient-facing leaflet text for the matched drug and checked with an entailment model; a Gemini client and both prompt styles exist, but no real LLM key was configured in this environment, so typed answerable questions currently return a fixed safe message plus the parsed dose template.
+- **Grounded answers.** Questions about leaflets are retrieved only from patient-facing leaflet text for the matched drug and checked with an entailment model. The language model is pinned to `gemini-3.5-flash-lite`; only public leaflet passages and the question are sent to Google, never the user's prescription. Without an API key, answerable questions return a fixed safe message plus the parsed dose template.
 - **Listening-optimized generation.** The Phase 4 prompt supports reading and listening styles; the Phase 8 human-evaluation package builds reading/listening script variants mechanically from leaflet sentences without an LLM.
-- **Speech rendering.** FastSpeech 2 + HiFi-GAN renders spoken prescriptions with calibrated word-level duration, waveform pitch and energy controls plus a versioned drug pronunciation lexicon; Kokoro-82M is the quality reference. SSML is serialized for a future SSML-capable engine (no SSML-capable engine is configured yet).
+- **Speech rendering.** FastSpeech 2 + HiFi-GAN renders spoken prescriptions with calibrated word-level duration, waveform pitch and energy controls plus a versioned drug pronunciation lexicon; Kokoro-82M is the quality reference, and the app speaks with a gentler Kokoro delivery voice (`apothecary`: `af_heart`, calmer pace, whole-sentence rendering, smooth joins). SSML is serialized for a future SSML-capable engine (no SSML-capable engine is configured yet).
 - **Round-trip audio verification.** Audio is transcribed by Whisper and wav2vec 2.0 and checked per slot (drug, strength, dose, frequency, timing) with targeted CTC scoring against confusable alternatives; if verification fails, the audio is regenerated once with flat controls, then replaced with a template render, or withheld.
+- **Leaflet photo scan (Phase 9, optional extension).** Off by default; start the app with `AUDIOSENSE_SCAN=1` to turn it on. At `/scan` a user photographs the English leaflet that came with a medicine; Gemini reads it into sections that are stored locally per user, and the user can ask about it or get a short spoken summary. Every spoken sentence must quote the leaflet word for word and pass the entailment check, dose questions are sent back to the prescription label, and the answer is spoken with the `apothecary` voice and played only after Whisper hears it correctly. Photos and leaflet passages are sent to Google; the page says so.
 - **Safety guardrails.** Unknown drugs and high-risk questions (drug interactions, pregnancy, overdose, discontinuing medication) receive fixed safety messages; dose values come only from the parser template.
 
 ## System Pipeline
@@ -26,11 +27,11 @@ Most health information systems are designed for reading. This project investiga
 ### Offline Preparation
 
 1. Download patient-facing leaflet texts from PlainPairs.
-2. Select 50 to 100 commonly used medicines.
+2. Select the 300 most commonly used medicines (MEPS ranking), with PlainPairs leaflets and openFDA labels for those PlainPairs lacks.
 3. Filter sections with verified heading mappings and available text.
 4. Split texts into chunks by leaflet section.
 5. Generate embeddings and build the vector index.
-6. Build a pronunciation lexicon for the selected drug names.
+6. Build a pronunciation lexicon for the selected drug names from MedlinePlus pronunciation guides (G2P fallback for names MedlinePlus lacks).
 
 ### Online Processing
 
@@ -42,7 +43,7 @@ Most health information systems are designed for reading. This project investiga
 6. **Generation.** The language model writes a spoken-style script. Dose values are inserted from the parser output through a template.
 7. **Groundedness check.** Claims not supported by the retrieved text are removed, or the system falls back to a standard response.
 8. **Prosody planning.** Word roles from the parser slots drive a prosody plan (durations, waveform pitch/energy, pauses). SSML serialization is available for a future SSML engine.
-9. **Speech synthesis.** FastSpeech 2 + HiFi-GAN (or Kokoro as reference) renders 22.05 kHz / -20 LUFS audio with an audio cache; streaming is not implemented.
+9. **Speech synthesis.** The app speaks with Kokoro-82M in the gentle `apothecary` delivery (never slower than Kokoro's base speed; the extra time becomes pauses). FastSpeech 2 + HiFi-GAN remains selectable. Audio is normalized to -20 LUFS and cached; streaming is not implemented.
 10. **Audio verification.** Whisper and wav2vec 2.0 transcription plus targeted CTC scoring check the parsed facts; failures trigger one conservative regeneration, then the template render, otherwise no audio is returned.
 11. **Output.** The API and web interface return the audio, transcript with highlighted critical slots, source leaflet sections with links, per-slot verification status, latency breakdown and disclaimer.
 
@@ -55,22 +56,24 @@ Most health information systems are designed for reading. This project investiga
 
 ## Evaluation and measured results
 
-All numbers below are from `AudioSense.ipynb` on the development machine (Windows 11, Python 3.12.10, RTX 3050
-Laptop GPU, torch 2.11.0+cu130). Full tables, figures and phase details are in
-[docs/results_summary.md](docs/results_summary.md); the course/related-work report is [docs/report.md](docs/report.md).
+All numbers below are from one full run of `AudioSense.ipynb` on 300 medicines (2026-12-19; Windows 11, Python
+3.12.13, RTX 4070 Laptop GPU, torch 2.11.0+cu126; 132/132 notebook tests passed or skipped). Full tables, figures
+and phase details are in [docs/results_summary.md](docs/results_summary.md); the course/related-work report is
+[docs/report.md](docs/report.md).
 
 | Component | Measured result |
 |---|---|
-| Parser (347 instructions) | First-run critical errors 3.7 % hand / 5.0 % generated (silent 0.9 % / 0.0 %); final rules 0 % after error-driven fixes; ParseRx alone 49.5 % / 74.6 % |
-| Router (held-out 39 templates) | Used bge-small-en-v1.5 + rules: high-risk recall 100 %, high-risk precision 71.4 %, answerable topic accuracy 75.0 % (not an independent estimate; only 15 high-risk templates) |
-| Retrieval (864 passages, 50 leaflets) | bge-small-en-v1.5 Recall@3: 93.6 % section questions (n=109), 74.9 % fact questions (n=227) |
-| Groundedness checker | Accepted faithful everyday words 74.7 % (n=95), copied leaflet text 90.7 % (n=75), opposite claim 0 %, invented side effect 2.7 %, changed number 0 %, added dose 0 %; no real LLM answers measured |
-| Control calibration | FastSpeech 2: duration 0.6-1.5 (max error 0.021), pitch -1..2 st (0.100), energy -6..6 dB (0.024); Kokoro duration 0.6-1.5 (0.080); all monotone |
-| Prosody | Planned vs flat: energy MAE to Kokoro reference 13.34 -> 5.29 dB, DTW F0 0.924 -> 0.890 st; timing-word duration did not increase in forced alignment |
-| Round-trip verification (held-out 8 clean + 48 errors) | Combined rule (`whisper_and_ctc`): clean false alarms 0/8; detection wrong digits 8/8, confusable number 7/8, swapped frequency 8/8, flipped timing 8/8, dropped timing 8/8, wrong drug 7/8 |
-| Speech quality (8 held-out clean prescriptions) | Whisper WER: FastSpeech 2 flat 0.0955, planned 0.0282, Kokoro 0.0185; UTMOS: 3.539 / 2.875 / 4.515; RTF 0.032 / 0.030 / 0.381; model size 313 MB / 327 MB |
-| Pronunciation (50 drugs) | Kokoro plain text best (Whisper CER 0.0906); FastSpeech 2 lexicon equals fallback (0.2629, built from same G2P source); respelling worsens both |
-| API latency | Local app-mode startup 185.9 s cached; warm `/synthesize` dose-only 0.71 s in-process (real-HTTP referral 1.57 s); `/verify` 0.49 s; cold real-HTTP synthesis 14.76 s including ASR model load |
+| Parser (347 instructions) | First-run critical errors 3.7 % hand / 5.0 % generated (silent 0.9 % / 0.0 %); final rules 0 % after error-driven fixes; ParseRx alone 49.5 % / 76.3 % |
+| Router (held-out 156 questions) | Used bge-small-en-v1.5 + rules: high-risk recall 100 %, high-risk precision 71.4 %, answerable topic accuracy 75.0 % (not an independent estimate; only 15 high-risk templates) |
+| Retrieval (3,877 passages, 300 leaflets) | bge-small-en-v1.5 Recall@3 on held-out medicines: 82.9 % section questions (n=111), 66.9 % fact questions (n=991), 73.1 % with router topic; MiniLM is better on fact questions (71.6 % / 80.0 %) |
+| Generation (Gemini, 79 questions × 2 styles) | Listening style: 12.9 words per answer, 8.0 per sentence; reading: 32.1 and 19.6; checker rejected 22.9 % / 14.3 % of written sentences; 0 dose leaks; 39 high-risk questions referred before the model. Answers not yet read by a person |
+| Groundedness checker (held-out 150 medicines) | Accepted faithful everyday words 69.6 % (n=467), copied leaflet text 96.0 % (n=450), opposite claim 0 %, invented side effect 2.5 %, changed number 0 %, added dose 0 % |
+| Control calibration | FastSpeech 2: duration 0.6-1.5 (max error 0.021), pitch -1..2 st (0.318), energy -6..6 dB (0.023); Kokoro duration 0.6-1.5 (0.080); all monotone |
+| Prosody | Planned vs flat: energy MAE to Kokoro reference 12.27 -> 4.58 dB, DTW F0 1.184 -> 1.114 st; timing words got shorter in forced alignment |
+| Round-trip verification (held-out 8 clean + 48 errors) | Combined rule (`whisper_and_ctc`): clean false alarms 1/8; detection wrong digits 8/8, confusable number 8/8, swapped frequency 8/8, flipped timing 8/8, dropped timing 8/8, wrong drug 6/8 |
+| Speech quality (8 held-out clean prescriptions) | Whisper WER: FastSpeech 2 flat 0.0865, planned 0.0865, Kokoro 0.0096, Kokoro apothecary (app voice) 0.0096; UTMOS 3.560 / 2.898 / 4.507 / 4.529; RTF 0.017 / 0.014 / 0.248 / 0.302 |
+| Pronunciation, RQ3 (300 drugs, 1,800 clips) | Whisper drug-name CER, no help -> MedlinePlus lexicon: Kokoro 0.156 -> **0.091** (-41 %), FastSpeech 2 0.404 -> 0.358; respelling worsens both (0.630 / 0.469) |
+| API latency | Warm `/synthesize` dose-only 2.31 s in-process with Kokoro (synthesis 1.62 s + verification 0.65 s); referral 4.38 s; `/verify` 0.50 s; `/parse` 4 ms |
 | Human evaluation | Lite package built: 4 medicines × 4 conditions, 16 verified stimuli, 17 trials with duplicate attention check, clickable 4-option recall questions, 4 preference pairs, HTML form and analysis script (~7-10 min). **No participant data collected yet; no human results reported.** |
 
 **Human evaluation.** The lite package is generated by the notebook under the git-ignored
@@ -121,6 +124,7 @@ application and human-evaluation analysis. Supporting files:
 | 6 | Verification and speech evaluation | built ([results](docs/phase6_results.md)) |
 | 7 | API, web interface, Docker | built; Docker not run locally ([results](docs/phase7_results.md)) |
 | 8 | Human evaluation package, analysis, final report | built; no participant data collected yet ([results](docs/phase8_results.md), [report](docs/report.md)) |
+| 9 | Leaflet photo scan (English), optional extension | built, off by default; checked on one invented leaflet, no evaluation set yet ([results](docs/phase9_results.md)) |
 
 ## Getting Started
 
@@ -142,7 +146,7 @@ Set `AUDIOSENSE_CI=1` to run the tests without downloading the leaflet data, spe
 
 ### Run the API and web interface
 
-The application is the same notebook in app mode: after loading the parser, knowledge base, FastSpeech 2 engine and verifier, the last notebook cell starts FastAPI/uvicorn. One command with Docker (requires Docker Engine/Compose; first start downloads the dataset and model weights into named volumes):
+The application is the same notebook in app mode: after loading the parser, knowledge base, speech engines (the Kokoro `apothecary` delivery voice speaks; FastSpeech 2 is calibrated) and verifier, the last notebook cell starts FastAPI/uvicorn. One command with Docker (requires Docker Engine/Compose; first start downloads the dataset and model weights into named volumes):
 
 ```bash
 docker compose up --build
@@ -160,9 +164,9 @@ Endpoints: `GET /` (web interface), `GET /health`, `POST /parse`, `POST /ask`, `
 
 ## Technology Stack
 
-- **Language model:** client and structured prompts are built but no experiment model/API key was configured; no real LLM calls were measured. The app falls back to fixed safe messages plus the parsed dose template.
-- **Embeddings and vector store:** `bge-small-en-v1.5` through ONNX Runtime on the CPU, with exact search in NumPy (about 17 passages per medicine).
-- **Speech synthesis:** FastSpeech 2 + HiFi-GAN (LJSpeech checkpoints) as the controllable engine and Kokoro-82M (`af_heart`) as the quality reference; measured calibration and rendering results are in [docs/phase5_results.md](docs/phase5_results.md). SSML output is serialized for a future SSML-capable voice.
+- **Language model:** `gemini-3.5-flash-lite` (pinned), with listening and reading prompt styles and structured JSON replies; measured in the Phase 4 generation evaluation. Without an API key the app falls back to fixed safe messages plus the parsed dose template.
+- **Embeddings and vector store:** `bge-small-en-v1.5` through ONNX Runtime on the CPU, with exact search in NumPy (about 13 passages per medicine).
+- **Speech synthesis:** Kokoro-82M (`af_heart`, `apothecary` delivery) as the app voice and FastSpeech 2 + HiFi-GAN (LJSpeech checkpoints) as the controllable, selectable engine; measured calibration and rendering results are in [docs/phase5_results.md](docs/phase5_results.md). SSML output is serialized for a future SSML-capable voice.
 - **Speech recognition and verification:** wav2vec 2.0 `facebook/wav2vec2-base-960h` (CTC transcription, targeted slot scoring and forced alignment, Apache-2.0) and `openai/whisper-large-v3-turbo` (transcription comparison, MIT), with `tarepan/SpeechMOS` UTMOS22 strong for predicted naturalness (MIT); measured verification, pronunciation and intelligibility results are in [docs/phase6_results.md](docs/phase6_results.md).
 - **Application and API:** FastAPI + uvicorn local REST API and one-page HTML interface with audio player, highlighted transcript, sources, verification status and latency breakdown; optional Docker Compose deployment (CPU image; first start downloads weights/data). See [docs/phase7_results.md](docs/phase7_results.md).
 - **Parser baseline:** extended from [ParseRx](https://github.com/coderxio/parserx) (Apache License 2.0).
@@ -178,12 +182,12 @@ Endpoints: `GET /` (web interface), `GET /health`, `POST /parse`, `POST /ask`, `
 
 ## Limitations and Future Work
 
-- **Text input only.** Image input through optical character recognition is planned as future work. Handwritten prescriptions are excluded from scope because misreading them poses a safety risk.
-- **English only.** Support for Indonesian, including speech synthesis quality and local drug leaflets, is planned as future work.
-- **Limited drug coverage.** The prototype covers 50 commonly used medicines.
+- **Prescriptions are typed.** Photos are accepted only for printed English leaflets (Phase 9), not prescriptions. Handwritten prescriptions stay out of scope because misreading them poses a safety risk.
+- **English only.** An Indonesian version (dataset, Gemini TTS) was prototyped and dropped; see [Phase 9 results](docs/phase9_results.md).
+- **Limited drug coverage.** The prototype covers the 300 most used oral medicines in the US (MEPS ranking, down to rank 456): 204 with a patient leaflet in PlainPairs, 72 with only an openFDA prescribing label and 24 with an OTC Drug Facts label. Medicines mostly not taken by mouth (209, such as inhalers and insulin) and 36 without a usable single-ingredient label are skipped (`data/skipped_drugs.csv`). Prescribing labels are written for clinicians, so answers for those 72 medicines are harder to put into plain words.
 - **Not intended for clinical decisions.** Leaflet text describes general product information and is not personalized medical advice; no clinical validation has been performed.
 - **Human evaluation pending.** No participant data have been collected; recall, MOS, preference and UTMOS-human correlation results remain to be measured.
-- **Lexicon and ASR limits.** The 53-word drug lexicon is machine-generated and unreviewed; it did not improve intelligibility over the fallback G2P in Phase 6, and the small wav2vec2 base checkpoint was weak on synthetic speech and drug names.
+- **Lexicon and ASR limits.** The drug lexicon (`data/lexicon_v3.json`) takes pronunciations from MedlinePlus for 270 of the 300 names and G2P for the rest; it cut Kokoro's drug-name error by 41 % in RQ3, but no pharmacist has reviewed it, and ASR error is only a proxy for correct pronunciation. The G2P entries made Kokoro slightly worse. The small wav2vec2 base checkpoint is weak on synthetic speech and drug names.
 - **Prosody implementation.** Duration uses FastSpeech 2's variance adaptor, while pitch and energy are calibrated waveform post-processing because the checkpoint's own predictors were non-monotonic; no streaming synthesis yet.
 - **Deployment limits.** Docker files are provided but were not built/run locally; voice input in the web page uses the browser's optional speech recognition; no server-side upload transcription endpoint.
 

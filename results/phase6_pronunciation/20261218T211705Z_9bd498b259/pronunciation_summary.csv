@@ -1,0 +1,7 @@
+engine,condition,whisper_wer,whisper_cer,whisper_drug_wer,whisper_drug_cer,whisper_number_wer,whisper_number_cer,wav2vec2_wer,wav2vec2_cer,wav2vec2_drug_wer,wav2vec2_drug_cer,wav2vec2_number_wer,wav2vec2_number_cer,clips
+fastspeech2,lexicon,0.8571,0.178,0.6917,0.3581,0.0,0.0,1.2088,0.2474,0.9617,0.552,0.0,0.0,300
+fastspeech2,no_intervention,0.8971,0.2094,0.7283,0.4038,0.0,0.0,1.1754,0.2676,0.9683,0.57,0.0,0.0,300
+fastspeech2,respelling,1.121,0.2507,0.8408,0.4686,0.0,0.0,1.3684,0.2979,0.995,0.6252,0.0,0.0,300
+kokoro,lexicon,0.2544,0.056,0.4167,0.0911,0.0,0.0,0.6741,0.1892,0.9433,0.3338,0.0,0.0,300
+kokoro,no_intervention,0.3367,0.092,0.515,0.1557,0.0,0.0,0.6974,0.2119,0.95,0.3893,0.0,0.0,300
+kokoro,respelling,1.4256,0.2801,0.9758,0.6299,0.0,0.0,1.5897,0.3578,1.0,0.6433,0.0,0.0,300

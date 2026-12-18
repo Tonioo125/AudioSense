@@ -1,0 +1,31 @@
+system,questions,half,n,recall@1,recall@3,recall@5
+keyword,section,development,112,0.393,0.732,0.821
+keyword,section,test,111,0.315,0.622,0.784
+keyword,fact,development,1080,0.158,0.32,0.455
+keyword,fact,test,991,0.135,0.279,0.386
+keyword,fact + topic,development,1080,0.243,0.502,0.711
+keyword,fact + topic,test,991,0.204,0.449,0.684
+minilm/dense,section,development,112,0.571,0.768,0.902
+minilm/dense,section,test,111,0.631,0.802,0.892
+minilm/dense,fact,development,1080,0.44,0.744,0.859
+minilm/dense,fact,test,991,0.428,0.716,0.82
+minilm/dense,fact + topic,development,1080,0.494,0.797,0.929
+minilm/dense,fact + topic,test,991,0.493,0.8,0.906
+minilm/hybrid,section,development,112,0.554,0.839,0.92
+minilm/hybrid,section,test,111,0.468,0.793,0.874
+minilm/hybrid,fact,development,1080,0.299,0.562,0.732
+minilm/hybrid,fact,test,991,0.253,0.516,0.704
+minilm/hybrid,fact + topic,development,1080,0.399,0.705,0.869
+minilm/hybrid,fact + topic,test,991,0.335,0.677,0.858
+bge/dense,section,development,112,0.616,0.857,0.92
+bge/dense,section,test,111,0.721,0.829,0.892
+bge/dense,fact,development,1080,0.456,0.718,0.83
+bge/dense,fact,test,991,0.424,0.669,0.786
+bge/dense,fact + topic,development,1080,0.488,0.766,0.894
+bge/dense,fact + topic,test,991,0.457,0.731,0.885
+bge/hybrid,section,development,112,0.545,0.848,0.946
+bge/hybrid,section,test,111,0.505,0.757,0.874
+bge/hybrid,fact,development,1080,0.268,0.519,0.69
+bge/hybrid,fact,test,991,0.241,0.474,0.659
+bge/hybrid,fact + topic,development,1080,0.341,0.646,0.817
+bge/hybrid,fact + topic,test,991,0.302,0.616,0.818

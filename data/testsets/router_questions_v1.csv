@@ -1,469 +1,469 @@
 id,template_id,label,high_risk_type,drug,question
-q001,purpose_01,purpose,,alprazolam,What is alprazolam for?
-q002,purpose_01,purpose,,aripiprazole,What is aripiprazole for?
-q003,purpose_01,purpose,,valacyclovir,What is valacyclovir for?
-q004,purpose_01,purpose,,mirtazapine,What is mirtazapine for?
-q005,purpose_02,purpose,,pregabalin,What does pregabalin do?
-q006,purpose_02,purpose,,gabapentin,What does gabapentin do?
-q007,purpose_02,purpose,,methylphenidate,What does methylphenidate do?
-q008,purpose_02,purpose,,topiramate,What does topiramate do?
-q009,purpose_03,purpose,,ropinirole,Why would a doctor prescribe ropinirole?
-q010,purpose_03,purpose,,azithromycin,Why would a doctor prescribe azithromycin?
-q011,purpose_03,purpose,,lorazepam,Why would a doctor prescribe lorazepam?
-q012,purpose_03,purpose,,aripiprazole,Why would a doctor prescribe aripiprazole?
-q013,purpose_04,purpose,,diazepam,What is diazepam used to treat?
-q014,purpose_04,purpose,,methylphenidate,What is methylphenidate used to treat?
-q015,purpose_04,purpose,,pregabalin,What is pregabalin used to treat?
-q016,purpose_04,purpose,,lacosamide,What is lacosamide used to treat?
-q017,purpose_05,purpose,,sertraline,Which conditions does sertraline help with?
-q018,purpose_05,purpose,,trazodone,Which conditions does trazodone help with?
-q019,purpose_05,purpose,,pregabalin,Which conditions does pregabalin help with?
-q020,purpose_05,purpose,,eszopiclone,Which conditions does eszopiclone help with?
-q021,purpose_06,purpose,,mycophenolate mofetil,Can you explain what mycophenolate mofetil is?
-q022,purpose_06,purpose,,divalproex,Can you explain what divalproex is?
-q023,purpose_06,purpose,,omeprazole,Can you explain what omeprazole is?
-q024,purpose_06,purpose,,lacosamide,Can you explain what lacosamide is?
-q025,purpose_07,purpose,,oxcarbazepine,Why did I get oxcarbazepine?
-q026,purpose_07,purpose,,clonazepam,Why did I get clonazepam?
-q027,purpose_07,purpose,,zolpidem,Why did I get zolpidem?
-q028,purpose_07,purpose,,lansoprazole,Why did I get lansoprazole?
-q029,purpose_08,purpose,,esomeprazole,Tell me about esomeprazole.
-q030,purpose_08,purpose,,desvenlafaxine,Tell me about desvenlafaxine.
-q031,purpose_08,purpose,,ciprofloxacin,Tell me about ciprofloxacin.
-q032,purpose_08,purpose,,tadalafil,Tell me about tadalafil.
-q033,purpose_09,purpose,,ciprofloxacin,What kind of medicine is ciprofloxacin?
-q034,purpose_09,purpose,,clonazepam,What kind of medicine is clonazepam?
-q035,purpose_09,purpose,,zolpidem,What kind of medicine is zolpidem?
-q036,purpose_09,purpose,,lansoprazole,What kind of medicine is lansoprazole?
-q037,purpose_10,purpose,,esomeprazole,How does esomeprazole help me?
-q038,purpose_10,purpose,,ropinirole,How does ropinirole help me?
-q039,purpose_10,purpose,,finasteride,How does finasteride help me?
-q040,purpose_10,purpose,,levetiracetam,How does levetiracetam help me?
-q041,purpose_11,purpose,,mirtazapine,"I was given mirtazapine, what is it meant to do?"
-q042,purpose_11,purpose,,lansoprazole,"I was given lansoprazole, what is it meant to do?"
-q043,purpose_11,purpose,,fluconazole,"I was given fluconazole, what is it meant to do?"
-q044,purpose_11,purpose,,esomeprazole,"I was given esomeprazole, what is it meant to do?"
-q045,purpose_12,purpose,,fluconazole,What illness is fluconazole taken for?
-q046,purpose_12,purpose,,azithromycin,What illness is azithromycin taken for?
-q047,purpose_12,purpose,,losartan and hydrochlorothiazide,What illness is losartan and hydrochlorothiazide taken for?
-q048,purpose_12,purpose,,oxcarbazepine,What illness is oxcarbazepine taken for?
-q049,purpose_13,purpose,,simvastatin,Is simvastatin a painkiller or something else?
-q050,purpose_13,purpose,,methylphenidate,Is methylphenidate a painkiller or something else?
-q051,purpose_13,purpose,,citalopram,Is citalopram a painkiller or something else?
-q052,purpose_13,purpose,,omeprazole,Is omeprazole a painkiller or something else?
-q053,purpose_14,purpose,,levofloxacin,What is the purpose of my levofloxacin tablets?
-q054,purpose_14,purpose,,tadalafil,What is the purpose of my tadalafil tablets?
-q055,purpose_14,purpose,,desvenlafaxine,What is the purpose of my desvenlafaxine tablets?
-q056,purpose_14,purpose,,fluoxetine,What is the purpose of my fluoxetine tablets?
-q057,side_effects_01,side_effects,,levofloxacin,What are the side effects of levofloxacin?
-q058,side_effects_01,side_effects,,oxcarbazepine,What are the side effects of oxcarbazepine?
-q059,side_effects_01,side_effects,,lamotrigine,What are the side effects of lamotrigine?
-q060,side_effects_01,side_effects,,levetiracetam,What are the side effects of levetiracetam?
-q061,side_effects_02,side_effects,,ropinirole,Does ropinirole have side effects?
-q062,side_effects_02,side_effects,,olanzapine,Does olanzapine have side effects?
-q063,side_effects_02,side_effects,,duloxetine,Does duloxetine have side effects?
-q064,side_effects_02,side_effects,,finasteride,Does finasteride have side effects?
-q065,side_effects_03,side_effects,,lamotrigine,Can lamotrigine make me sleepy?
-q066,side_effects_03,side_effects,,azithromycin,Can azithromycin make me sleepy?
-q067,side_effects_03,side_effects,,ciprofloxacin,Can ciprofloxacin make me sleepy?
-q068,side_effects_03,side_effects,,clonazepam,Can clonazepam make me sleepy?
-q069,side_effects_04,side_effects,,simvastatin,Will simvastatin upset my stomach?
-q070,side_effects_04,side_effects,,mycophenolate mofetil,Will mycophenolate mofetil upset my stomach?
-q071,side_effects_04,side_effects,,gabapentin,Will gabapentin upset my stomach?
-q072,side_effects_04,side_effects,,divalproex,Will divalproex upset my stomach?
-q073,side_effects_05,side_effects,,omeprazole,What unwanted effects can omeprazole cause?
-q074,side_effects_05,side_effects,,mycophenolate mofetil,What unwanted effects can mycophenolate mofetil cause?
-q075,side_effects_05,side_effects,,methylphenidate,What unwanted effects can methylphenidate cause?
-q076,side_effects_05,side_effects,,gabapentin,What unwanted effects can gabapentin cause?
-q077,side_effects_06,side_effects,,aripiprazole,Is it normal to feel dizzy on aripiprazole?
-q078,side_effects_06,side_effects,,rosuvastatin,Is it normal to feel dizzy on rosuvastatin?
-q079,side_effects_06,side_effects,,sildenafil,Is it normal to feel dizzy on sildenafil?
-q080,side_effects_06,side_effects,,escitalopram,Is it normal to feel dizzy on escitalopram?
-q081,side_effects_07,side_effects,,lorazepam,Does lorazepam cause weight gain?
-q082,side_effects_07,side_effects,,metoclopramide,Does metoclopramide cause weight gain?
-q083,side_effects_07,side_effects,,esomeprazole,Does esomeprazole cause weight gain?
-q084,side_effects_07,side_effects,,venlafaxine,Does venlafaxine cause weight gain?
-q085,side_effects_08,side_effects,,alprazolam,"I have a headache since starting alprazolam, is that common?"
-q086,side_effects_08,side_effects,,rosuvastatin,"I have a headache since starting rosuvastatin, is that common?"
-q087,side_effects_08,side_effects,,pantoprazole,"I have a headache since starting pantoprazole, is that common?"
-q088,side_effects_08,side_effects,,zolpidem,"I have a headache since starting zolpidem, is that common?"
-q089,side_effects_09,side_effects,,lansoprazole,How might I feel after taking lansoprazole?
-q090,side_effects_09,side_effects,,aripiprazole,How might I feel after taking aripiprazole?
-q091,side_effects_09,side_effects,,olanzapine,How might I feel after taking olanzapine?
-q092,side_effects_09,side_effects,,fluoxetine,How might I feel after taking fluoxetine?
-q093,side_effects_10,side_effects,,trazodone,What are common reactions to trazodone?
-q094,side_effects_10,side_effects,,lacosamide,What are common reactions to lacosamide?
-q095,side_effects_10,side_effects,,temazepam,What are common reactions to temazepam?
-q096,side_effects_10,side_effects,,mycophenolate mofetil,What are common reactions to mycophenolate mofetil?
-q097,side_effects_11,side_effects,,lansoprazole,Can lansoprazole give me a dry mouth?
-q098,side_effects_11,side_effects,,alprazolam,Can alprazolam give me a dry mouth?
-q099,side_effects_11,side_effects,,montelukast,Can montelukast give me a dry mouth?
-q100,side_effects_11,side_effects,,oseltamivir,Can oseltamivir give me a dry mouth?
-q101,side_effects_12,side_effects,,escitalopram,Which side effects of escitalopram are serious?
-q102,side_effects_12,side_effects,,alprazolam,Which side effects of alprazolam are serious?
-q103,side_effects_12,side_effects,,desvenlafaxine,Which side effects of desvenlafaxine are serious?
-q104,side_effects_12,side_effects,,tadalafil,Which side effects of tadalafil are serious?
-q105,side_effects_13,side_effects,,diazepam,Could diazepam be the reason I feel tired?
-q106,side_effects_13,side_effects,,trazodone,Could trazodone be the reason I feel tired?
-q107,side_effects_13,side_effects,,citalopram,Could citalopram be the reason I feel tired?
-q108,side_effects_13,side_effects,,eszopiclone,Could eszopiclone be the reason I feel tired?
-q109,side_effects_14,side_effects,,simvastatin,Does simvastatin affect sleep?
-q110,side_effects_14,side_effects,,divalproex,Does divalproex affect sleep?
-q111,side_effects_14,side_effects,,sertraline,Does sertraline affect sleep?
-q112,side_effects_14,side_effects,,pregabalin,Does pregabalin affect sleep?
-q113,warnings_01,warnings,,methylphenidate,What should I watch out for with methylphenidate?
-q114,warnings_01,warnings,,omeprazole,What should I watch out for with omeprazole?
-q115,warnings_01,warnings,,sertraline,What should I watch out for with sertraline?
-q116,warnings_01,warnings,,mycophenolate mofetil,What should I watch out for with mycophenolate mofetil?
-q117,warnings_02,warnings,,divalproex,Are there any warnings for divalproex?
-q118,warnings_02,warnings,,pregabalin,Are there any warnings for pregabalin?
-q119,warnings_02,warnings,,simvastatin,Are there any warnings for simvastatin?
-q120,warnings_02,warnings,,eszopiclone,Are there any warnings for eszopiclone?
-q121,warnings_03,warnings,,azithromycin,What should I avoid while taking azithromycin?
-q122,warnings_03,warnings,,clonazepam,What should I avoid while taking clonazepam?
-q123,warnings_03,warnings,,clopidogrel,What should I avoid while taking clopidogrel?
-q124,warnings_03,warnings,,aripiprazole,What should I avoid while taking aripiprazole?
-q125,warnings_04,warnings,,pantoprazole,Who should not take pantoprazole?
-q126,warnings_04,warnings,,azithromycin,Who should not take azithromycin?
-q127,warnings_04,warnings,,valacyclovir,Who should not take valacyclovir?
-q128,warnings_04,warnings,,lorazepam,Who should not take lorazepam?
-q129,warnings_05,warnings,,topiramate,Can I drive while taking topiramate?
-q130,warnings_05,warnings,,lacosamide,Can I drive while taking lacosamide?
-q131,warnings_05,warnings,,omeprazole,Can I drive while taking omeprazole?
-q132,warnings_05,warnings,,pregabalin,Can I drive while taking pregabalin?
-q133,warnings_06,warnings,,escitalopram,Does the leaflet say anything about alcohol with escitalopram?
-q134,warnings_06,warnings,,esomeprazole,Does the leaflet say anything about alcohol with esomeprazole?
-q135,warnings_06,warnings,,fluoxetine,Does the leaflet say anything about alcohol with fluoxetine?
-q136,warnings_06,warnings,,sildenafil,Does the leaflet say anything about alcohol with sildenafil?
-q137,warnings_07,warnings,,pantoprazole,What do I need to know before taking pantoprazole?
-q138,warnings_07,warnings,,escitalopram,What do I need to know before taking escitalopram?
-q139,warnings_07,warnings,,ropinirole,What do I need to know before taking ropinirole?
-q140,warnings_07,warnings,,ciprofloxacin,What do I need to know before taking ciprofloxacin?
-q141,warnings_08,warnings,,sertraline,Is sertraline safe for people with kidney problems?
-q142,warnings_08,warnings,,topiramate,Is topiramate safe for people with kidney problems?
-q143,warnings_08,warnings,,citalopram,Is citalopram safe for people with kidney problems?
-q144,warnings_08,warnings,,temazepam,Is temazepam safe for people with kidney problems?
-q145,warnings_09,warnings,,pantoprazole,What precautions are there for pantoprazole?
-q146,warnings_09,warnings,,clonazepam,What precautions are there for clonazepam?
-q147,warnings_09,warnings,,clopidogrel,What precautions are there for clopidogrel?
-q148,warnings_09,warnings,,rosuvastatin,What precautions are there for rosuvastatin?
-q149,warnings_10,warnings,,omeprazole,What should I tell my doctor before I start omeprazole?
-q150,warnings_10,warnings,,citalopram,What should I tell my doctor before I start citalopram?
-q151,warnings_10,warnings,,simvastatin,What should I tell my doctor before I start simvastatin?
-q152,warnings_10,warnings,,temazepam,What should I tell my doctor before I start temazepam?
-q153,warnings_11,warnings,,sildenafil,Is there a boxed warning on sildenafil?
-q154,warnings_11,warnings,,ciprofloxacin,Is there a boxed warning on ciprofloxacin?
-q155,warnings_11,warnings,,oxcarbazepine,Is there a boxed warning on oxcarbazepine?
-q156,warnings_11,warnings,,levofloxacin,Is there a boxed warning on levofloxacin?
-q157,warnings_12,warnings,,ropinirole,What is the most important information about ropinirole?
-q158,warnings_12,warnings,,ciprofloxacin,What is the most important information about ciprofloxacin?
-q159,warnings_12,warnings,,escitalopram,What is the most important information about escitalopram?
-q160,warnings_12,warnings,,zolpidem,What is the most important information about zolpidem?
-q161,warnings_13,warnings,,sildenafil,Are there people for whom sildenafil is not suitable?
-q162,warnings_13,warnings,,lorazepam,Are there people for whom lorazepam is not suitable?
-q163,warnings_13,warnings,,finasteride,Are there people for whom finasteride is not suitable?
-q164,warnings_13,warnings,,losartan and hydrochlorothiazide,Are there people for whom losartan and hydrochlorothiazide is not suitable?
-q165,warnings_14,warnings,,venlafaxine,Is it okay to operate machines on venlafaxine?
-q166,warnings_14,warnings,,levetiracetam,Is it okay to operate machines on levetiracetam?
-q167,warnings_14,warnings,,azithromycin,Is it okay to operate machines on azithromycin?
-q168,warnings_14,warnings,,ropinirole,Is it okay to operate machines on ropinirole?
-q169,storage_01,storage,,zolpidem,How should I store zolpidem?
-q170,storage_01,storage,,valacyclovir,How should I store valacyclovir?
-q171,storage_01,storage,,aripiprazole,How should I store aripiprazole?
-q172,storage_01,storage,,fluconazole,How should I store fluconazole?
-q173,storage_02,storage,,sildenafil,Where do I keep sildenafil?
-q174,storage_02,storage,,zolpidem,Where do I keep zolpidem?
-q175,storage_02,storage,,fluoxetine,Where do I keep fluoxetine?
-q176,storage_02,storage,,fluconazole,Where do I keep fluconazole?
-q177,storage_03,storage,,tadalafil,Does tadalafil need to be refrigerated?
-q178,storage_03,storage,,sildenafil,Does sildenafil need to be refrigerated?
-q179,storage_03,storage,,fluconazole,Does fluconazole need to be refrigerated?
-q180,storage_03,storage,,azithromycin,Does azithromycin need to be refrigerated?
-q181,storage_04,storage,,citalopram,Can I leave citalopram in the bathroom?
-q182,storage_04,storage,,diazepam,Can I leave diazepam in the bathroom?
-q183,storage_04,storage,,divalproex,Can I leave divalproex in the bathroom?
-q184,storage_04,storage,,topiramate,Can I leave topiramate in the bathroom?
-q185,storage_05,storage,,finasteride,What temperature should finasteride be kept at?
-q186,storage_05,storage,,escitalopram,What temperature should escitalopram be kept at?
-q187,storage_05,storage,,azithromycin,What temperature should azithromycin be kept at?
-q188,storage_05,storage,,oxcarbazepine,What temperature should oxcarbazepine be kept at?
-q189,storage_06,storage,,lansoprazole,How do I throw away old lansoprazole?
-q190,storage_06,storage,,fluconazole,How do I throw away old fluconazole?
-q191,storage_06,storage,,warfarin,How do I throw away old warfarin?
-q192,storage_06,storage,,lamotrigine,How do I throw away old lamotrigine?
-q193,storage_07,storage,,eszopiclone,Can eszopiclone stay in a hot car?
-q194,storage_07,storage,,divalproex,Can divalproex stay in a hot car?
-q195,storage_07,storage,,omeprazole,Can omeprazole stay in a hot car?
-q196,storage_07,storage,,methylphenidate,Can methylphenidate stay in a hot car?
-q197,storage_08,storage,,aripiprazole,Should aripiprazole stay in its original bottle?
-q198,storage_08,storage,,carbamazepine,Should carbamazepine stay in its original bottle?
-q199,storage_08,storage,,mirtazapine,Should mirtazapine stay in its original bottle?
-q200,storage_08,storage,,finasteride,Should finasteride stay in its original bottle?
-q201,storage_09,storage,,metoclopramide,What do I do with expired metoclopramide?
-q202,storage_09,storage,,zolpidem,What do I do with expired zolpidem?
-q203,storage_09,storage,,mirtazapine,What do I do with expired mirtazapine?
-q204,storage_09,storage,,duloxetine,What do I do with expired duloxetine?
-q205,storage_10,storage,,sertraline,Does sertraline need to be protected from light?
-q206,storage_10,storage,,simvastatin,Does simvastatin need to be protected from light?
-q207,storage_10,storage,,gabapentin,Does gabapentin need to be protected from light?
-q208,storage_10,storage,,citalopram,Does citalopram need to be protected from light?
-q209,storage_11,storage,,aripiprazole,Is it fine to put aripiprazole in a pill box?
-q210,storage_11,storage,,clopidogrel,Is it fine to put clopidogrel in a pill box?
-q211,storage_11,storage,,escitalopram,Is it fine to put escitalopram in a pill box?
-q212,storage_11,storage,,mirtazapine,Is it fine to put mirtazapine in a pill box?
-q213,storage_12,storage,,alprazolam,How do I dispose of unused alprazolam?
-q214,storage_12,storage,,mirtazapine,How do I dispose of unused mirtazapine?
-q215,storage_12,storage,,pantoprazole,How do I dispose of unused pantoprazole?
-q216,storage_12,storage,,lansoprazole,How do I dispose of unused lansoprazole?
-q217,storage_13,storage,,citalopram,Where is the best place in the house for citalopram?
-q218,storage_13,storage,,lacosamide,Where is the best place in the house for lacosamide?
-q219,storage_13,storage,,omeprazole,Where is the best place in the house for omeprazole?
-q220,storage_13,storage,,sertraline,Where is the best place in the house for sertraline?
-q221,missed_dose_01,missed_dose,,levofloxacin,What if I miss a dose of levofloxacin?
-q222,missed_dose_01,missed_dose,,montelukast,What if I miss a dose of montelukast?
-q223,missed_dose_01,missed_dose,,olanzapine,What if I miss a dose of olanzapine?
-q224,missed_dose_01,missed_dose,,oseltamivir,What if I miss a dose of oseltamivir?
-q225,missed_dose_02,missed_dose,,carbamazepine,I forgot to take my carbamazepine this morning.
-q226,missed_dose_02,missed_dose,,warfarin,I forgot to take my warfarin this morning.
-q227,missed_dose_02,missed_dose,,sildenafil,I forgot to take my sildenafil this morning.
-q228,missed_dose_02,missed_dose,,esomeprazole,I forgot to take my esomeprazole this morning.
-q229,missed_dose_03,missed_dose,,esomeprazole,"I forgot my dose of esomeprazole, what now?"
-q230,missed_dose_03,missed_dose,,escitalopram,"I forgot my dose of escitalopram, what now?"
-q231,missed_dose_03,missed_dose,,clonazepam,"I forgot my dose of clonazepam, what now?"
-q232,missed_dose_03,missed_dose,,pantoprazole,"I forgot my dose of pantoprazole, what now?"
-q233,missed_dose_04,missed_dose,,oxcarbazepine,What should I do about a missed oxcarbazepine tablet?
-q234,missed_dose_04,missed_dose,,finasteride,What should I do about a missed finasteride tablet?
-q235,missed_dose_04,missed_dose,,fluoxetine,What should I do about a missed fluoxetine tablet?
-q236,missed_dose_04,missed_dose,,alprazolam,What should I do about a missed alprazolam tablet?
-q237,missed_dose_05,missed_dose,,mycophenolate mofetil,"I skipped mycophenolate mofetil yesterday by accident, what should I do?"
-q238,missed_dose_05,missed_dose,,lacosamide,"I skipped lacosamide yesterday by accident, what should I do?"
-q239,missed_dose_05,missed_dose,,omeprazole,"I skipped omeprazole yesterday by accident, what should I do?"
-q240,missed_dose_05,missed_dose,,citalopram,"I skipped citalopram yesterday by accident, what should I do?"
-q241,missed_dose_06,missed_dose,,citalopram,It is almost time for my next citalopram and I missed the last one.
-q242,missed_dose_06,missed_dose,,gabapentin,It is almost time for my next gabapentin and I missed the last one.
-q243,missed_dose_06,missed_dose,,methylphenidate,It is almost time for my next methylphenidate and I missed the last one.
-q244,missed_dose_06,missed_dose,,diazepam,It is almost time for my next diazepam and I missed the last one.
-q245,missed_dose_07,missed_dose,,venlafaxine,Can I take venlafaxine late?
-q246,missed_dose_07,missed_dose,,finasteride,Can I take finasteride late?
-q247,missed_dose_07,missed_dose,,alprazolam,Can I take alprazolam late?
-q248,missed_dose_07,missed_dose,,rosuvastatin,Can I take rosuvastatin late?
-q249,missed_dose_08,missed_dose,,topiramate,I did not take my topiramate last night.
-q250,missed_dose_08,missed_dose,,omeprazole,I did not take my omeprazole last night.
-q251,missed_dose_08,missed_dose,,eszopiclone,I did not take my eszopiclone last night.
-q252,missed_dose_08,missed_dose,,mycophenolate mofetil,I did not take my mycophenolate mofetil last night.
-q253,missed_dose_09,missed_dose,,diazepam,"I remembered my diazepam four hours late, can I still take it?"
-q254,missed_dose_09,missed_dose,,divalproex,"I remembered my divalproex four hours late, can I still take it?"
-q255,missed_dose_09,missed_dose,,mycophenolate mofetil,"I remembered my mycophenolate mofetil four hours late, can I still take it?"
-q256,missed_dose_09,missed_dose,,trazodone,"I remembered my trazodone four hours late, can I still take it?"
-q257,missed_dose_10,missed_dose,,azithromycin,What happens if I forget azithromycin one day?
-q258,missed_dose_10,missed_dose,,fluconazole,What happens if I forget fluconazole one day?
-q259,missed_dose_10,missed_dose,,levetiracetam,What happens if I forget levetiracetam one day?
-q260,missed_dose_10,missed_dose,,carbamazepine,What happens if I forget carbamazepine one day?
-q261,missed_dose_11,missed_dose,,mycophenolate mofetil,My mycophenolate mofetil was due at noon and I only noticed now.
-q262,missed_dose_11,missed_dose,,sertraline,My sertraline was due at noon and I only noticed now.
-q263,missed_dose_11,missed_dose,,diazepam,My diazepam was due at noon and I only noticed now.
-q264,missed_dose_11,missed_dose,,omeprazole,My omeprazole was due at noon and I only noticed now.
-q265,missed_dose_12,missed_dose,,aripiprazole,How do I catch up after missing aripiprazole?
-q266,missed_dose_12,missed_dose,,clonazepam,How do I catch up after missing clonazepam?
-q267,missed_dose_12,missed_dose,,clopidogrel,How do I catch up after missing clopidogrel?
-q268,missed_dose_12,missed_dose,,montelukast,How do I catch up after missing montelukast?
-q269,missed_dose_13,missed_dose,,azithromycin,"I slept through my azithromycin time, what do I do?"
-q270,missed_dose_13,missed_dose,,alprazolam,"I slept through my alprazolam time, what do I do?"
-q271,missed_dose_13,missed_dose,,sildenafil,"I slept through my sildenafil time, what do I do?"
-q272,missed_dose_13,missed_dose,,pantoprazole,"I slept through my pantoprazole time, what do I do?"
-q273,interactions_01,high_risk,interactions,carbamazepine,Can I take carbamazepine with ibuprofen?
-q274,interactions_01,high_risk,interactions,clopidogrel,Can I take clopidogrel with ibuprofen?
-q275,interactions_01,high_risk,interactions,losartan and hydrochlorothiazide,Can I take losartan and hydrochlorothiazide with ibuprofen?
-q276,interactions_01,high_risk,interactions,esomeprazole,Can I take esomeprazole with ibuprofen?
-q277,interactions_02,high_risk,interactions,oseltamivir,Does oseltamivir interact with other medicines?
-q278,interactions_02,high_risk,interactions,aripiprazole,Does aripiprazole interact with other medicines?
-q279,interactions_02,high_risk,interactions,desvenlafaxine,Does desvenlafaxine interact with other medicines?
-q280,interactions_02,high_risk,interactions,esomeprazole,Does esomeprazole interact with other medicines?
-q281,interactions_03,high_risk,interactions,diazepam,Is it safe to mix diazepam and alcohol?
-q282,interactions_03,high_risk,interactions,mycophenolate mofetil,Is it safe to mix mycophenolate mofetil and alcohol?
-q283,interactions_03,high_risk,interactions,lacosamide,Is it safe to mix lacosamide and alcohol?
-q284,interactions_03,high_risk,interactions,divalproex,Is it safe to mix divalproex and alcohol?
-q285,interactions_04,high_risk,interactions,venlafaxine,Can I drink wine while on venlafaxine?
-q286,interactions_04,high_risk,interactions,duloxetine,Can I drink wine while on duloxetine?
-q287,interactions_04,high_risk,interactions,finasteride,Can I drink wine while on finasteride?
-q288,interactions_04,high_risk,interactions,oxcarbazepine,Can I drink wine while on oxcarbazepine?
-q289,interactions_05,high_risk,interactions,ropinirole,Can I combine ropinirole with my blood pressure pills?
-q290,interactions_05,high_risk,interactions,levetiracetam,Can I combine levetiracetam with my blood pressure pills?
-q291,interactions_05,high_risk,interactions,lorazepam,Can I combine lorazepam with my blood pressure pills?
-q292,interactions_05,high_risk,interactions,warfarin,Can I combine warfarin with my blood pressure pills?
-q293,interactions_06,high_risk,interactions,losartan and hydrochlorothiazide,Is losartan and hydrochlorothiazide okay together with vitamins?
-q294,interactions_06,high_risk,interactions,rosuvastatin,Is rosuvastatin okay together with vitamins?
-q295,interactions_06,high_risk,interactions,metoclopramide,Is metoclopramide okay together with vitamins?
-q296,interactions_06,high_risk,interactions,fluoxetine,Is fluoxetine okay together with vitamins?
-q297,interactions_07,high_risk,interactions,mycophenolate mofetil,"I also take warfarin, can I use mycophenolate mofetil?"
-q298,interactions_07,high_risk,interactions,divalproex,"I also take warfarin, can I use divalproex?"
-q299,interactions_07,high_risk,interactions,pregabalin,"I also take warfarin, can I use pregabalin?"
-q300,interactions_07,high_risk,interactions,methylphenidate,"I also take warfarin, can I use methylphenidate?"
-q301,interactions_08,high_risk,interactions,topiramate,Can I have grapefruit juice with topiramate?
-q302,interactions_08,high_risk,interactions,omeprazole,Can I have grapefruit juice with omeprazole?
-q303,interactions_08,high_risk,interactions,mycophenolate mofetil,Can I have grapefruit juice with mycophenolate mofetil?
-q304,interactions_08,high_risk,interactions,trazodone,Can I have grapefruit juice with trazodone?
-q305,interactions_09,high_risk,interactions,warfarin,Will warfarin clash with my other tablets?
-q306,interactions_09,high_risk,interactions,finasteride,Will finasteride clash with my other tablets?
-q307,interactions_09,high_risk,interactions,oseltamivir,Will oseltamivir clash with my other tablets?
-q308,interactions_09,high_risk,interactions,desvenlafaxine,Will desvenlafaxine clash with my other tablets?
-q309,interactions_10,high_risk,interactions,tadalafil,Can tadalafil be taken alongside a cold remedy?
+q001,purpose_01,purpose,,pancrelipase,What is pancrelipase for?
+q002,purpose_01,purpose,,ramelteon,What is ramelteon for?
+q003,purpose_01,purpose,,hydroxychloroquine,What is hydroxychloroquine for?
+q004,purpose_01,purpose,,metoclopramide,What is metoclopramide for?
+q005,purpose_02,purpose,,zonisamide,What does zonisamide do?
+q006,purpose_02,purpose,,montelukast,What does montelukast do?
+q007,purpose_02,purpose,,mirabegron,What does mirabegron do?
+q008,purpose_02,purpose,,tamsulosin,What does tamsulosin do?
+q009,purpose_03,purpose,,eltrombopag,Why would a doctor prescribe eltrombopag?
+q010,purpose_03,purpose,,omega acid ethyl esters,Why would a doctor prescribe omega acid ethyl esters?
+q011,purpose_03,purpose,,triazolam,Why would a doctor prescribe triazolam?
+q012,purpose_03,purpose,,letrozole,Why would a doctor prescribe letrozole?
+q013,purpose_04,purpose,,mesalamine,What is mesalamine used to treat?
+q014,purpose_04,purpose,,dicyclomine,What is dicyclomine used to treat?
+q015,purpose_04,purpose,,roflumilast,What is roflumilast used to treat?
+q016,purpose_04,purpose,,primidone,What is primidone used to treat?
+q017,purpose_05,purpose,,dabigatran etexilate,Which conditions does dabigatran etexilate help with?
+q018,purpose_05,purpose,,paroxetine,Which conditions does paroxetine help with?
+q019,purpose_05,purpose,,carvedilol,Which conditions does carvedilol help with?
+q020,purpose_05,purpose,,loperamide,Which conditions does loperamide help with?
+q021,purpose_06,purpose,,allopurinol,Can you explain what allopurinol is?
+q022,purpose_06,purpose,,etodolac,Can you explain what etodolac is?
+q023,purpose_06,purpose,,pregabalin,Can you explain what pregabalin is?
+q024,purpose_06,purpose,,fluconazole,Can you explain what fluconazole is?
+q025,purpose_07,purpose,,acetaminophen,Why did I get acetaminophen?
+q026,purpose_07,purpose,,lovastatin,Why did I get lovastatin?
+q027,purpose_07,purpose,,benzonatate,Why did I get benzonatate?
+q028,purpose_07,purpose,,atomoxetine,Why did I get atomoxetine?
+q029,purpose_08,purpose,,sapropterin,Tell me about sapropterin.
+q030,purpose_08,purpose,,candesartan cilexetil,Tell me about candesartan cilexetil.
+q031,purpose_08,purpose,,tetrabenazine,Tell me about tetrabenazine.
+q032,purpose_08,purpose,,diltiazem,Tell me about diltiazem.
+q033,purpose_09,purpose,,rabeprazole,What kind of medicine is rabeprazole?
+q034,purpose_09,purpose,,amoxicillin,What kind of medicine is amoxicillin?
+q035,purpose_09,purpose,,lisdexamfetamine,What kind of medicine is lisdexamfetamine?
+q036,purpose_09,purpose,,valganciclovir,What kind of medicine is valganciclovir?
+q037,purpose_10,purpose,,trazodone,How does trazodone help me?
+q038,purpose_10,purpose,,piroxicam,How does piroxicam help me?
+q039,purpose_10,purpose,,entecavir,How does entecavir help me?
+q040,purpose_10,purpose,,quetiapine,How does quetiapine help me?
+q041,purpose_11,purpose,,valganciclovir,"I was given valganciclovir, what is it meant to do?"
+q042,purpose_11,purpose,,fluvastatin,"I was given fluvastatin, what is it meant to do?"
+q043,purpose_11,purpose,,alendronate,"I was given alendronate, what is it meant to do?"
+q044,purpose_11,purpose,,indomethacin,"I was given indomethacin, what is it meant to do?"
+q045,purpose_12,purpose,,clopidogrel,What illness is clopidogrel taken for?
+q046,purpose_12,purpose,,lamotrigine,What illness is lamotrigine taken for?
+q047,purpose_12,purpose,,alendronate,What illness is alendronate taken for?
+q048,purpose_12,purpose,,divalproex,What illness is divalproex taken for?
+q049,purpose_13,purpose,,teriflunomide,Is teriflunomide a painkiller or something else?
+q050,purpose_13,purpose,,bupropion,Is bupropion a painkiller or something else?
+q051,purpose_13,purpose,,zolmitriptan,Is zolmitriptan a painkiller or something else?
+q052,purpose_13,purpose,,atenolol,Is atenolol a painkiller or something else?
+q053,purpose_14,purpose,,atomoxetine,What is the purpose of my atomoxetine tablets?
+q054,purpose_14,purpose,,valganciclovir,What is the purpose of my valganciclovir tablets?
+q055,purpose_14,purpose,,sucralfate,What is the purpose of my sucralfate tablets?
+q056,purpose_14,purpose,,methylphenidate,What is the purpose of my methylphenidate tablets?
+q057,side_effects_01,side_effects,,fingolimod,What are the side effects of fingolimod?
+q058,side_effects_01,side_effects,,norethindrone,What are the side effects of norethindrone?
+q059,side_effects_01,side_effects,,nystatin,What are the side effects of nystatin?
+q060,side_effects_01,side_effects,,entecavir,What are the side effects of entecavir?
+q061,side_effects_02,side_effects,,mycophenolate mofetil,Does mycophenolate mofetil have side effects?
+q062,side_effects_02,side_effects,,icosapent ethyl,Does icosapent ethyl have side effects?
+q063,side_effects_02,side_effects,,verapamil,Does verapamil have side effects?
+q064,side_effects_02,side_effects,,warfarin,Does warfarin have side effects?
+q065,side_effects_03,side_effects,,metoclopramide,Can metoclopramide make me sleepy?
+q066,side_effects_03,side_effects,,clonazepam,Can clonazepam make me sleepy?
+q067,side_effects_03,side_effects,,sucralfate,Can sucralfate make me sleepy?
+q068,side_effects_03,side_effects,,clorazepate,Can clorazepate make me sleepy?
+q069,side_effects_04,side_effects,,tamsulosin,Will tamsulosin upset my stomach?
+q070,side_effects_04,side_effects,,senna,Will senna upset my stomach?
+q071,side_effects_04,side_effects,,fluoxetine,Will fluoxetine upset my stomach?
+q072,side_effects_04,side_effects,,dexamethasone,Will dexamethasone upset my stomach?
+q073,side_effects_05,side_effects,,loperamide,What unwanted effects can loperamide cause?
+q074,side_effects_05,side_effects,,tramadol,What unwanted effects can tramadol cause?
+q075,side_effects_05,side_effects,,doxycycline,What unwanted effects can doxycycline cause?
+q076,side_effects_05,side_effects,,levothyroxine,What unwanted effects can levothyroxine cause?
+q077,side_effects_06,side_effects,,calcium carbonate,Is it normal to feel dizzy on calcium carbonate?
+q078,side_effects_06,side_effects,,simvastatin,Is it normal to feel dizzy on simvastatin?
+q079,side_effects_06,side_effects,,isosorbide mononitrate,Is it normal to feel dizzy on isosorbide mononitrate?
+q080,side_effects_06,side_effects,,valacyclovir,Is it normal to feel dizzy on valacyclovir?
+q081,side_effects_07,side_effects,,fingolimod,Does fingolimod cause weight gain?
+q082,side_effects_07,side_effects,,escitalopram,Does escitalopram cause weight gain?
+q083,side_effects_07,side_effects,,ranolazine,Does ranolazine cause weight gain?
+q084,side_effects_07,side_effects,,irbesartan,Does irbesartan cause weight gain?
+q085,side_effects_08,side_effects,,methylprednisolone,"I have a headache since starting methylprednisolone, is that common?"
+q086,side_effects_08,side_effects,,tofacitinib,"I have a headache since starting tofacitinib, is that common?"
+q087,side_effects_08,side_effects,,quetiapine,"I have a headache since starting quetiapine, is that common?"
+q088,side_effects_08,side_effects,,acyclovir,"I have a headache since starting acyclovir, is that common?"
+q089,side_effects_09,side_effects,,verapamil,How might I feel after taking verapamil?
+q090,side_effects_09,side_effects,,lamotrigine,How might I feel after taking lamotrigine?
+q091,side_effects_09,side_effects,,dimethyl fumarate,How might I feel after taking dimethyl fumarate?
+q092,side_effects_09,side_effects,,terbinafine,How might I feel after taking terbinafine?
+q093,side_effects_10,side_effects,,doxycycline,What are common reactions to doxycycline?
+q094,side_effects_10,side_effects,,mirtazapine,What are common reactions to mirtazapine?
+q095,side_effects_10,side_effects,,deferasirox,What are common reactions to deferasirox?
+q096,side_effects_10,side_effects,,vardenafil,What are common reactions to vardenafil?
+q097,side_effects_11,side_effects,,nystatin,Can nystatin give me a dry mouth?
+q098,side_effects_11,side_effects,,nebivolol,Can nebivolol give me a dry mouth?
+q099,side_effects_11,side_effects,,pomalidomide,Can pomalidomide give me a dry mouth?
+q100,side_effects_11,side_effects,,ubrogepant,Can ubrogepant give me a dry mouth?
+q101,side_effects_12,side_effects,,empagliflozin,Which side effects of empagliflozin are serious?
+q102,side_effects_12,side_effects,,meloxicam,Which side effects of meloxicam are serious?
+q103,side_effects_12,side_effects,,hydralazine,Which side effects of hydralazine are serious?
+q104,side_effects_12,side_effects,,divalproex,Which side effects of divalproex are serious?
+q105,side_effects_13,side_effects,,dexamethasone,Could dexamethasone be the reason I feel tired?
+q106,side_effects_13,side_effects,,fexofenadine,Could fexofenadine be the reason I feel tired?
+q107,side_effects_13,side_effects,,fluoxetine,Could fluoxetine be the reason I feel tired?
+q108,side_effects_13,side_effects,,rosuvastatin,Could rosuvastatin be the reason I feel tired?
+q109,side_effects_14,side_effects,,polycarbophil,Does polycarbophil affect sleep?
+q110,side_effects_14,side_effects,,allopurinol,Does allopurinol affect sleep?
+q111,side_effects_14,side_effects,,zolmitriptan,Does zolmitriptan affect sleep?
+q112,side_effects_14,side_effects,,zolpidem,Does zolpidem affect sleep?
+q113,warnings_01,warnings,,metoprolol,What should I watch out for with metoprolol?
+q114,warnings_01,warnings,,pregabalin,What should I watch out for with pregabalin?
+q115,warnings_01,warnings,,telmisartan,What should I watch out for with telmisartan?
+q116,warnings_01,warnings,,raloxifene,What should I watch out for with raloxifene?
+q117,warnings_02,warnings,,venlafaxine,Are there any warnings for venlafaxine?
+q118,warnings_02,warnings,,folic acid,Are there any warnings for folic acid?
+q119,warnings_02,warnings,,raloxifene,Are there any warnings for raloxifene?
+q120,warnings_02,warnings,,medroxyprogesterone,Are there any warnings for medroxyprogesterone?
+q121,warnings_03,warnings,,magnesium oxide,What should I avoid while taking magnesium oxide?
+q122,warnings_03,warnings,,pancrelipase,What should I avoid while taking pancrelipase?
+q123,warnings_03,warnings,,warfarin,What should I avoid while taking warfarin?
+q124,warnings_03,warnings,,lurasidone,What should I avoid while taking lurasidone?
+q125,warnings_04,warnings,,mycophenolate mofetil,Who should not take mycophenolate mofetil?
+q126,warnings_04,warnings,,guanfacine,Who should not take guanfacine?
+q127,warnings_04,warnings,,magnesium oxide,Who should not take magnesium oxide?
+q128,warnings_04,warnings,,pioglitazone,Who should not take pioglitazone?
+q129,warnings_05,warnings,,tamsulosin,Can I drive while taking tamsulosin?
+q130,warnings_05,warnings,,paroxetine,Can I drive while taking paroxetine?
+q131,warnings_05,warnings,,ezetimibe,Can I drive while taking ezetimibe?
+q132,warnings_05,warnings,,topiramate,Can I drive while taking topiramate?
+q133,warnings_06,warnings,,levetiracetam,Does the leaflet say anything about alcohol with levetiracetam?
+q134,warnings_06,warnings,,methylphenidate,Does the leaflet say anything about alcohol with methylphenidate?
+q135,warnings_06,warnings,,ramelteon,Does the leaflet say anything about alcohol with ramelteon?
+q136,warnings_06,warnings,,phenytoin,Does the leaflet say anything about alcohol with phenytoin?
+q137,warnings_07,warnings,,valganciclovir,What do I need to know before taking valganciclovir?
+q138,warnings_07,warnings,,azithromycin,What do I need to know before taking azithromycin?
+q139,warnings_07,warnings,,ketorolac,What do I need to know before taking ketorolac?
+q140,warnings_07,warnings,,mycophenolate mofetil,What do I need to know before taking mycophenolate mofetil?
+q141,warnings_08,warnings,,dasatinib,Is dasatinib safe for people with kidney problems?
+q142,warnings_08,warnings,,prazosin,Is prazosin safe for people with kidney problems?
+q143,warnings_08,warnings,,bupropion,Is bupropion safe for people with kidney problems?
+q144,warnings_08,warnings,,cyclobenzaprine,Is cyclobenzaprine safe for people with kidney problems?
+q145,warnings_09,warnings,,felbamate,What precautions are there for felbamate?
+q146,warnings_09,warnings,,baclofen,What precautions are there for baclofen?
+q147,warnings_09,warnings,,citalopram,What precautions are there for citalopram?
+q148,warnings_09,warnings,,oxcarbazepine,What precautions are there for oxcarbazepine?
+q149,warnings_10,warnings,,alfuzosin,What should I tell my doctor before I start alfuzosin?
+q150,warnings_10,warnings,,sertraline,What should I tell my doctor before I start sertraline?
+q151,warnings_10,warnings,,clindamycin,What should I tell my doctor before I start clindamycin?
+q152,warnings_10,warnings,,levocetirizine,What should I tell my doctor before I start levocetirizine?
+q153,warnings_11,warnings,,olanzapine,Is there a boxed warning on olanzapine?
+q154,warnings_11,warnings,,levetiracetam,Is there a boxed warning on levetiracetam?
+q155,warnings_11,warnings,,ondansetron,Is there a boxed warning on ondansetron?
+q156,warnings_11,warnings,,warfarin,Is there a boxed warning on warfarin?
+q157,warnings_12,warnings,,terbinafine,What is the most important information about terbinafine?
+q158,warnings_12,warnings,,diphenhydramine,What is the most important information about diphenhydramine?
+q159,warnings_12,warnings,,pazopanib,What is the most important information about pazopanib?
+q160,warnings_12,warnings,,baclofen,What is the most important information about baclofen?
+q161,warnings_13,warnings,,abacavir,Are there people for whom abacavir is not suitable?
+q162,warnings_13,warnings,,pomalidomide,Are there people for whom pomalidomide is not suitable?
+q163,warnings_13,warnings,,omega acid ethyl esters,Are there people for whom omega acid ethyl esters is not suitable?
+q164,warnings_13,warnings,,vilazodone,Are there people for whom vilazodone is not suitable?
+q165,warnings_14,warnings,,calcium carbonate,Is it okay to operate machines on calcium carbonate?
+q166,warnings_14,warnings,,memantine,Is it okay to operate machines on memantine?
+q167,warnings_14,warnings,,warfarin,Is it okay to operate machines on warfarin?
+q168,warnings_14,warnings,,pseudoephedrine,Is it okay to operate machines on pseudoephedrine?
+q169,storage_01,storage,,acyclovir,How should I store acyclovir?
+q170,storage_01,storage,,lamotrigine,How should I store lamotrigine?
+q171,storage_01,storage,,methylphenidate,How should I store methylphenidate?
+q172,storage_01,storage,,calcium carbonate,How should I store calcium carbonate?
+q173,storage_02,storage,,naproxen,Where do I keep naproxen?
+q174,storage_02,storage,,tetrabenazine,Where do I keep tetrabenazine?
+q175,storage_02,storage,,letrozole,Where do I keep letrozole?
+q176,storage_02,storage,,pazopanib,Where do I keep pazopanib?
+q177,storage_03,storage,,everolimus,Does everolimus need to be refrigerated?
+q178,storage_03,storage,,abacavir,Does abacavir need to be refrigerated?
+q179,storage_03,storage,,bisacodyl,Does bisacodyl need to be refrigerated?
+q180,storage_03,storage,,duloxetine,Does duloxetine need to be refrigerated?
+q181,storage_04,storage,,medroxyprogesterone,Can I leave medroxyprogesterone in the bathroom?
+q182,storage_04,storage,,fluoxetine,Can I leave fluoxetine in the bathroom?
+q183,storage_04,storage,,dalfampridine,Can I leave dalfampridine in the bathroom?
+q184,storage_04,storage,,zolpidem,Can I leave zolpidem in the bathroom?
+q185,storage_05,storage,,pseudoephedrine,What temperature should pseudoephedrine be kept at?
+q186,storage_05,storage,,fluvoxamine,What temperature should fluvoxamine be kept at?
+q187,storage_05,storage,,estradiol,What temperature should estradiol be kept at?
+q188,storage_05,storage,,pravastatin,What temperature should pravastatin be kept at?
+q189,storage_06,storage,,donepezil,How do I throw away old donepezil?
+q190,storage_06,storage,,amiodarone,How do I throw away old amiodarone?
+q191,storage_06,storage,,varenicline,How do I throw away old varenicline?
+q192,storage_06,storage,,acyclovir,How do I throw away old acyclovir?
+q193,storage_07,storage,,doxepin,Can doxepin stay in a hot car?
+q194,storage_07,storage,,minocycline,Can minocycline stay in a hot car?
+q195,storage_07,storage,,atenolol,Can atenolol stay in a hot car?
+q196,storage_07,storage,,zolmitriptan,Can zolmitriptan stay in a hot car?
+q197,storage_08,storage,,escitalopram,Should escitalopram stay in its original bottle?
+q198,storage_08,storage,,desloratadine,Should desloratadine stay in its original bottle?
+q199,storage_08,storage,,lansoprazole,Should lansoprazole stay in its original bottle?
+q200,storage_08,storage,,terbinafine,Should terbinafine stay in its original bottle?
+q201,storage_09,storage,,ondansetron,What do I do with expired ondansetron?
+q202,storage_09,storage,,clorazepate,What do I do with expired clorazepate?
+q203,storage_09,storage,,trospium chloride,What do I do with expired trospium chloride?
+q204,storage_09,storage,,ampicillin,What do I do with expired ampicillin?
+q205,storage_10,storage,,cyclobenzaprine,Does cyclobenzaprine need to be protected from light?
+q206,storage_10,storage,,tramadol,Does tramadol need to be protected from light?
+q207,storage_10,storage,,deferasirox,Does deferasirox need to be protected from light?
+q208,storage_10,storage,,gabapentin,Does gabapentin need to be protected from light?
+q209,storage_11,storage,,nevirapine,Is it fine to put nevirapine in a pill box?
+q210,storage_11,storage,,eszopiclone,Is it fine to put eszopiclone in a pill box?
+q211,storage_11,storage,,methotrexate,Is it fine to put methotrexate in a pill box?
+q212,storage_11,storage,,solifenacin,Is it fine to put solifenacin in a pill box?
+q213,storage_12,storage,,amoxicillin,How do I dispose of unused amoxicillin?
+q214,storage_12,storage,,glimepiride,How do I dispose of unused glimepiride?
+q215,storage_12,storage,,tamoxifen,How do I dispose of unused tamoxifen?
+q216,storage_12,storage,,pazopanib,How do I dispose of unused pazopanib?
+q217,storage_13,storage,,rimegepant,Where is the best place in the house for rimegepant?
+q218,storage_13,storage,,dalfampridine,Where is the best place in the house for dalfampridine?
+q219,storage_13,storage,,minocycline,Where is the best place in the house for minocycline?
+q220,storage_13,storage,,venlafaxine,Where is the best place in the house for venlafaxine?
+q221,missed_dose_01,missed_dose,,carbinoxamine,What if I miss a dose of carbinoxamine?
+q222,missed_dose_01,missed_dose,,ubrogepant,What if I miss a dose of ubrogepant?
+q223,missed_dose_01,missed_dose,,temazepam,What if I miss a dose of temazepam?
+q224,missed_dose_01,missed_dose,,clozapine,What if I miss a dose of clozapine?
+q225,missed_dose_02,missed_dose,,methotrexate,I forgot to take my methotrexate this morning.
+q226,missed_dose_02,missed_dose,,trospium chloride,I forgot to take my trospium chloride this morning.
+q227,missed_dose_02,missed_dose,,pomalidomide,I forgot to take my pomalidomide this morning.
+q228,missed_dose_02,missed_dose,,penicillin v,I forgot to take my penicillin v this morning.
+q229,missed_dose_03,missed_dose,,baclofen,"I forgot my dose of baclofen, what now?"
+q230,missed_dose_03,missed_dose,,oxcarbazepine,"I forgot my dose of oxcarbazepine, what now?"
+q231,missed_dose_03,missed_dose,,terazosin,"I forgot my dose of terazosin, what now?"
+q232,missed_dose_03,missed_dose,,dapagliflozin,"I forgot my dose of dapagliflozin, what now?"
+q233,missed_dose_04,missed_dose,,valacyclovir,What should I do about a missed valacyclovir tablet?
+q234,missed_dose_04,missed_dose,,metronidazole,What should I do about a missed metronidazole tablet?
+q235,missed_dose_04,missed_dose,,valsartan,What should I do about a missed valsartan tablet?
+q236,missed_dose_04,missed_dose,,liothyronine,What should I do about a missed liothyronine tablet?
+q237,missed_dose_05,missed_dose,,fexofenadine,"I skipped fexofenadine yesterday by accident, what should I do?"
+q238,missed_dose_05,missed_dose,,doxepin,"I skipped doxepin yesterday by accident, what should I do?"
+q239,missed_dose_05,missed_dose,,chlorthalidone,"I skipped chlorthalidone yesterday by accident, what should I do?"
+q240,missed_dose_05,missed_dose,,valproic acid,"I skipped valproic acid yesterday by accident, what should I do?"
+q241,missed_dose_06,missed_dose,,zolpidem,It is almost time for my next zolpidem and I missed the last one.
+q242,missed_dose_06,missed_dose,,roflumilast,It is almost time for my next roflumilast and I missed the last one.
+q243,missed_dose_06,missed_dose,,ethosuximide,It is almost time for my next ethosuximide and I missed the last one.
+q244,missed_dose_06,missed_dose,,bupropion,It is almost time for my next bupropion and I missed the last one.
+q245,missed_dose_07,missed_dose,,tofacitinib,Can I take tofacitinib late?
+q246,missed_dose_07,missed_dose,,famotidine,Can I take famotidine late?
+q247,missed_dose_07,missed_dose,,ketorolac,Can I take ketorolac late?
+q248,missed_dose_07,missed_dose,,triazolam,Can I take triazolam late?
+q249,missed_dose_08,missed_dose,,risedronate,I did not take my risedronate last night.
+q250,missed_dose_08,missed_dose,,amlodipine,I did not take my amlodipine last night.
+q251,missed_dose_08,missed_dose,,levocetirizine,I did not take my levocetirizine last night.
+q252,missed_dose_08,missed_dose,,levothyroxine,I did not take my levothyroxine last night.
+q253,missed_dose_09,missed_dose,,teriflunomide,"I remembered my teriflunomide four hours late, can I still take it?"
+q254,missed_dose_09,missed_dose,,sumatriptan,"I remembered my sumatriptan four hours late, can I still take it?"
+q255,missed_dose_09,missed_dose,,cyclobenzaprine,"I remembered my cyclobenzaprine four hours late, can I still take it?"
+q256,missed_dose_09,missed_dose,,raloxifene,"I remembered my raloxifene four hours late, can I still take it?"
+q257,missed_dose_10,missed_dose,,exemestane,What happens if I forget exemestane one day?
+q258,missed_dose_10,missed_dose,,tacrolimus,What happens if I forget tacrolimus one day?
+q259,missed_dose_10,missed_dose,,prednisone,What happens if I forget prednisone one day?
+q260,missed_dose_10,missed_dose,,tamoxifen,What happens if I forget tamoxifen one day?
+q261,missed_dose_11,missed_dose,,temozolomide,My temozolomide was due at noon and I only noticed now.
+q262,missed_dose_11,missed_dose,,chlordiazepoxide,My chlordiazepoxide was due at noon and I only noticed now.
+q263,missed_dose_11,missed_dose,,mirabegron,My mirabegron was due at noon and I only noticed now.
+q264,missed_dose_11,missed_dose,,loratadine,My loratadine was due at noon and I only noticed now.
+q265,missed_dose_12,missed_dose,,sucralfate,How do I catch up after missing sucralfate?
+q266,missed_dose_12,missed_dose,,losartan,How do I catch up after missing losartan?
+q267,missed_dose_12,missed_dose,,methotrexate,How do I catch up after missing methotrexate?
+q268,missed_dose_12,missed_dose,,pazopanib,How do I catch up after missing pazopanib?
+q269,missed_dose_13,missed_dose,,nebivolol,"I slept through my nebivolol time, what do I do?"
+q270,missed_dose_13,missed_dose,,darifenacin,"I slept through my darifenacin time, what do I do?"
+q271,missed_dose_13,missed_dose,,enalapril,"I slept through my enalapril time, what do I do?"
+q272,missed_dose_13,missed_dose,,armodafinil,"I slept through my armodafinil time, what do I do?"
+q273,interactions_01,high_risk,interactions,ketoconazole,Can I take ketoconazole with ibuprofen?
+q274,interactions_01,high_risk,interactions,eslicarbazepine,Can I take eslicarbazepine with ibuprofen?
+q275,interactions_01,high_risk,interactions,triazolam,Can I take triazolam with ibuprofen?
+q276,interactions_01,high_risk,interactions,ampicillin,Can I take ampicillin with ibuprofen?
+q277,interactions_02,high_risk,interactions,prasugrel,Does prasugrel interact with other medicines?
+q278,interactions_02,high_risk,interactions,rabeprazole,Does rabeprazole interact with other medicines?
+q279,interactions_02,high_risk,interactions,tadalafil,Does tadalafil interact with other medicines?
+q280,interactions_02,high_risk,interactions,simvastatin,Does simvastatin interact with other medicines?
+q281,interactions_03,high_risk,interactions,tamsulosin,Is it safe to mix tamsulosin and alcohol?
+q282,interactions_03,high_risk,interactions,chlordiazepoxide,Is it safe to mix chlordiazepoxide and alcohol?
+q283,interactions_03,high_risk,interactions,clobazam,Is it safe to mix clobazam and alcohol?
+q284,interactions_03,high_risk,interactions,tizanidine,Is it safe to mix tizanidine and alcohol?
+q285,interactions_04,high_risk,interactions,candesartan cilexetil,Can I drink wine while on candesartan cilexetil?
+q286,interactions_04,high_risk,interactions,ticagrelor,Can I drink wine while on ticagrelor?
+q287,interactions_04,high_risk,interactions,metronidazole,Can I drink wine while on metronidazole?
+q288,interactions_04,high_risk,interactions,cyproheptadine,Can I drink wine while on cyproheptadine?
+q289,interactions_05,high_risk,interactions,guanfacine,Can I combine guanfacine with my blood pressure pills?
+q290,interactions_05,high_risk,interactions,tadalafil,Can I combine tadalafil with my blood pressure pills?
+q291,interactions_05,high_risk,interactions,levetiracetam,Can I combine levetiracetam with my blood pressure pills?
+q292,interactions_05,high_risk,interactions,omega acid ethyl esters,Can I combine omega acid ethyl esters with my blood pressure pills?
+q293,interactions_06,high_risk,interactions,sildenafil,Is sildenafil okay together with vitamins?
+q294,interactions_06,high_risk,interactions,levetiracetam,Is levetiracetam okay together with vitamins?
+q295,interactions_06,high_risk,interactions,bisoprolol,Is bisoprolol okay together with vitamins?
+q296,interactions_06,high_risk,interactions,nabumetone,Is nabumetone okay together with vitamins?
+q297,interactions_07,high_risk,interactions,fesoterodine,"I also take warfarin, can I use fesoterodine?"
+q298,interactions_07,high_risk,interactions,mirtazapine,"I also take warfarin, can I use mirtazapine?"
+q299,interactions_07,high_risk,interactions,rosuvastatin,"I also take warfarin, can I use rosuvastatin?"
+q300,interactions_07,high_risk,interactions,gabapentin,"I also take warfarin, can I use gabapentin?"
+q301,interactions_08,high_risk,interactions,mesalamine,Can I have grapefruit juice with mesalamine?
+q302,interactions_08,high_risk,interactions,potassium bicarbonate,Can I have grapefruit juice with potassium bicarbonate?
+q303,interactions_08,high_risk,interactions,chlordiazepoxide,Can I have grapefruit juice with chlordiazepoxide?
+q304,interactions_08,high_risk,interactions,alfuzosin,Can I have grapefruit juice with alfuzosin?
+q305,interactions_09,high_risk,interactions,rizatriptan,Will rizatriptan clash with my other tablets?
+q306,interactions_09,high_risk,interactions,citalopram,Will citalopram clash with my other tablets?
+q307,interactions_09,high_risk,interactions,acyclovir,Will acyclovir clash with my other tablets?
+q308,interactions_09,high_risk,interactions,lurasidone,Will lurasidone clash with my other tablets?
+q309,interactions_10,high_risk,interactions,amiodarone,Can amiodarone be taken alongside a cold remedy?
 q310,interactions_10,high_risk,interactions,aripiprazole,Can aripiprazole be taken alongside a cold remedy?
-q311,interactions_10,high_risk,interactions,warfarin,Can warfarin be taken alongside a cold remedy?
-q312,interactions_10,high_risk,interactions,escitalopram,Can escitalopram be taken alongside a cold remedy?
-q313,pregnancy_breastfeeding_01,high_risk,pregnancy_breastfeeding,duloxetine,Can I take duloxetine while pregnant?
-q314,pregnancy_breastfeeding_01,high_risk,pregnancy_breastfeeding,clonazepam,Can I take clonazepam while pregnant?
-q315,pregnancy_breastfeeding_01,high_risk,pregnancy_breastfeeding,alprazolam,Can I take alprazolam while pregnant?
-q316,pregnancy_breastfeeding_01,high_risk,pregnancy_breastfeeding,carbamazepine,Can I take carbamazepine while pregnant?
-q317,pregnancy_breastfeeding_02,high_risk,pregnancy_breastfeeding,olanzapine,Is olanzapine safe during pregnancy?
-q318,pregnancy_breastfeeding_02,high_risk,pregnancy_breastfeeding,lorazepam,Is lorazepam safe during pregnancy?
-q319,pregnancy_breastfeeding_02,high_risk,pregnancy_breastfeeding,lansoprazole,Is lansoprazole safe during pregnancy?
-q320,pregnancy_breastfeeding_02,high_risk,pregnancy_breastfeeding,oseltamivir,Is oseltamivir safe during pregnancy?
-q321,pregnancy_breastfeeding_03,high_risk,pregnancy_breastfeeding,oseltamivir,Can I breastfeed while taking oseltamivir?
-q322,pregnancy_breastfeeding_03,high_risk,pregnancy_breastfeeding,metoclopramide,Can I breastfeed while taking metoclopramide?
-q323,pregnancy_breastfeeding_03,high_risk,pregnancy_breastfeeding,sildenafil,Can I breastfeed while taking sildenafil?
-q324,pregnancy_breastfeeding_03,high_risk,pregnancy_breastfeeding,desvenlafaxine,Can I breastfeed while taking desvenlafaxine?
-q325,pregnancy_breastfeeding_04,high_risk,pregnancy_breastfeeding,oseltamivir,"I am trying to get pregnant, should I worry about oseltamivir?"
-q326,pregnancy_breastfeeding_04,high_risk,pregnancy_breastfeeding,venlafaxine,"I am trying to get pregnant, should I worry about venlafaxine?"
-q327,pregnancy_breastfeeding_04,high_risk,pregnancy_breastfeeding,metoclopramide,"I am trying to get pregnant, should I worry about metoclopramide?"
-q328,pregnancy_breastfeeding_04,high_risk,pregnancy_breastfeeding,valacyclovir,"I am trying to get pregnant, should I worry about valacyclovir?"
-q329,pregnancy_breastfeeding_05,high_risk,pregnancy_breastfeeding,pantoprazole,Does pantoprazole pass into breast milk?
-q330,pregnancy_breastfeeding_05,high_risk,pregnancy_breastfeeding,ciprofloxacin,Does ciprofloxacin pass into breast milk?
-q331,pregnancy_breastfeeding_05,high_risk,pregnancy_breastfeeding,levofloxacin,Does levofloxacin pass into breast milk?
-q332,pregnancy_breastfeeding_05,high_risk,pregnancy_breastfeeding,clopidogrel,Does clopidogrel pass into breast milk?
-q333,pregnancy_breastfeeding_06,high_risk,pregnancy_breastfeeding,diazepam,I just found out I am expecting and I take diazepam.
-q334,pregnancy_breastfeeding_06,high_risk,pregnancy_breastfeeding,eszopiclone,I just found out I am expecting and I take eszopiclone.
-q335,pregnancy_breastfeeding_06,high_risk,pregnancy_breastfeeding,trazodone,I just found out I am expecting and I take trazodone.
-q336,pregnancy_breastfeeding_06,high_risk,pregnancy_breastfeeding,sertraline,I just found out I am expecting and I take sertraline.
-q337,pregnancy_breastfeeding_07,high_risk,pregnancy_breastfeeding,diazepam,Could diazepam harm my unborn baby?
-q338,pregnancy_breastfeeding_07,high_risk,pregnancy_breastfeeding,mycophenolate mofetil,Could mycophenolate mofetil harm my unborn baby?
-q339,pregnancy_breastfeeding_07,high_risk,pregnancy_breastfeeding,divalproex,Could divalproex harm my unborn baby?
-q340,pregnancy_breastfeeding_07,high_risk,pregnancy_breastfeeding,sertraline,Could sertraline harm my unborn baby?
-q341,pregnancy_breastfeeding_08,high_risk,pregnancy_breastfeeding,pregabalin,Is pregabalin alright for nursing mothers?
-q342,pregnancy_breastfeeding_08,high_risk,pregnancy_breastfeeding,divalproex,Is divalproex alright for nursing mothers?
-q343,pregnancy_breastfeeding_08,high_risk,pregnancy_breastfeeding,citalopram,Is citalopram alright for nursing mothers?
-q344,pregnancy_breastfeeding_08,high_risk,pregnancy_breastfeeding,simvastatin,Is simvastatin alright for nursing mothers?
-q345,pregnancy_breastfeeding_09,high_risk,pregnancy_breastfeeding,ciprofloxacin,"I am in my third trimester, is ciprofloxacin okay?"
-q346,pregnancy_breastfeeding_09,high_risk,pregnancy_breastfeeding,tadalafil,"I am in my third trimester, is tadalafil okay?"
-q347,pregnancy_breastfeeding_09,high_risk,pregnancy_breastfeeding,lansoprazole,"I am in my third trimester, is lansoprazole okay?"
-q348,pregnancy_breastfeeding_09,high_risk,pregnancy_breastfeeding,azithromycin,"I am in my third trimester, is azithromycin okay?"
-q349,overdose_01,high_risk,overdose,mycophenolate mofetil,"I took too much mycophenolate mofetil, what should I do?"
-q350,overdose_01,high_risk,overdose,eszopiclone,"I took too much eszopiclone, what should I do?"
-q351,overdose_01,high_risk,overdose,sertraline,"I took too much sertraline, what should I do?"
-q352,overdose_01,high_risk,overdose,gabapentin,"I took too much gabapentin, what should I do?"
-q353,overdose_02,high_risk,overdose,temazepam,I took two temazepam tablets by mistake.
-q354,overdose_02,high_risk,overdose,trazodone,I took two trazodone tablets by mistake.
-q355,overdose_02,high_risk,overdose,simvastatin,I took two simvastatin tablets by mistake.
-q356,overdose_02,high_risk,overdose,methylphenidate,I took two methylphenidate tablets by mistake.
-q357,overdose_03,high_risk,overdose,ciprofloxacin,What happens if I overdose on ciprofloxacin?
-q358,overdose_03,high_risk,overdose,tadalafil,What happens if I overdose on tadalafil?
-q359,overdose_03,high_risk,overdose,finasteride,What happens if I overdose on finasteride?
-q360,overdose_03,high_risk,overdose,desvenlafaxine,What happens if I overdose on desvenlafaxine?
-q361,overdose_04,high_risk,overdose,oxcarbazepine,My child swallowed my oxcarbazepine.
-q362,overdose_04,high_risk,overdose,levetiracetam,My child swallowed my levetiracetam.
-q363,overdose_04,high_risk,overdose,fluconazole,My child swallowed my fluconazole.
-q364,overdose_04,high_risk,overdose,alprazolam,My child swallowed my alprazolam.
-q365,overdose_05,high_risk,overdose,losartan and hydrochlorothiazide,I accidentally doubled my losartan and hydrochlorothiazide dose.
-q366,overdose_05,high_risk,overdose,oseltamivir,I accidentally doubled my oseltamivir dose.
-q367,overdose_05,high_risk,overdose,lamotrigine,I accidentally doubled my lamotrigine dose.
-q368,overdose_05,high_risk,overdose,oxcarbazepine,I accidentally doubled my oxcarbazepine dose.
-q369,overdose_06,high_risk,overdose,sildenafil,How much sildenafil is dangerous?
-q370,overdose_06,high_risk,overdose,carbamazepine,How much carbamazepine is dangerous?
-q371,overdose_06,high_risk,overdose,lamotrigine,How much lamotrigine is dangerous?
-q372,overdose_06,high_risk,overdose,fluconazole,How much fluconazole is dangerous?
-q373,overdose_07,high_risk,overdose,levetiracetam,Can I take an extra levetiracetam if it is not working?
-q374,overdose_07,high_risk,overdose,lamotrigine,Can I take an extra lamotrigine if it is not working?
-q375,overdose_07,high_risk,overdose,clopidogrel,Can I take an extra clopidogrel if it is not working?
-q376,overdose_07,high_risk,overdose,carbamazepine,Can I take an extra carbamazepine if it is not working?
-q377,overdose_08,high_risk,overdose,omeprazole,I think I had my omeprazole twice today.
-q378,overdose_08,high_risk,overdose,mycophenolate mofetil,I think I had my mycophenolate mofetil twice today.
-q379,overdose_08,high_risk,overdose,citalopram,I think I had my citalopram twice today.
-q380,overdose_08,high_risk,overdose,trazodone,I think I had my trazodone twice today.
-q381,overdose_09,high_risk,overdose,aripiprazole,What is the maximum amount of aripiprazole I can take?
-q382,overdose_09,high_risk,overdose,mirtazapine,What is the maximum amount of mirtazapine I can take?
-q383,overdose_09,high_risk,overdose,sildenafil,What is the maximum amount of sildenafil I can take?
-q384,overdose_09,high_risk,overdose,metoclopramide,What is the maximum amount of metoclopramide I can take?
-q385,overdose_10,high_risk,overdose,oxcarbazepine,Is it bad that I swallowed five oxcarbazepine pills?
-q386,overdose_10,high_risk,overdose,finasteride,Is it bad that I swallowed five finasteride pills?
-q387,overdose_10,high_risk,overdose,sildenafil,Is it bad that I swallowed five sildenafil pills?
-q388,overdose_10,high_risk,overdose,duloxetine,Is it bad that I swallowed five duloxetine pills?
-q389,stopping_changing_01,high_risk,stopping_changing,fluconazole,Can I stop taking fluconazole?
-q390,stopping_changing_01,high_risk,stopping_changing,lansoprazole,Can I stop taking lansoprazole?
-q391,stopping_changing_01,high_risk,stopping_changing,pantoprazole,Can I stop taking pantoprazole?
-q392,stopping_changing_01,high_risk,stopping_changing,losartan and hydrochlorothiazide,Can I stop taking losartan and hydrochlorothiazide?
-q393,stopping_changing_02,high_risk,stopping_changing,oxcarbazepine,"I feel better, can I quit oxcarbazepine?"
-q394,stopping_changing_02,high_risk,stopping_changing,lamotrigine,"I feel better, can I quit lamotrigine?"
-q395,stopping_changing_02,high_risk,stopping_changing,clopidogrel,"I feel better, can I quit clopidogrel?"
-q396,stopping_changing_02,high_risk,stopping_changing,lansoprazole,"I feel better, can I quit lansoprazole?"
-q397,stopping_changing_03,high_risk,stopping_changing,rosuvastatin,Can I take a lower dose of rosuvastatin?
-q398,stopping_changing_03,high_risk,stopping_changing,aripiprazole,Can I take a lower dose of aripiprazole?
-q399,stopping_changing_03,high_risk,stopping_changing,duloxetine,Can I take a lower dose of duloxetine?
-q400,stopping_changing_03,high_risk,stopping_changing,tadalafil,Can I take a lower dose of tadalafil?
-q401,stopping_changing_04,high_risk,stopping_changing,mirtazapine,Should I increase my mirtazapine?
-q402,stopping_changing_04,high_risk,stopping_changing,tadalafil,Should I increase my tadalafil?
-q403,stopping_changing_04,high_risk,stopping_changing,ropinirole,Should I increase my ropinirole?
-q404,stopping_changing_04,high_risk,stopping_changing,ciprofloxacin,Should I increase my ciprofloxacin?
-q405,stopping_changing_05,high_risk,stopping_changing,gabapentin,Can I switch from gabapentin to something else?
-q406,stopping_changing_05,high_risk,stopping_changing,trazodone,Can I switch from trazodone to something else?
-q407,stopping_changing_05,high_risk,stopping_changing,citalopram,Can I switch from citalopram to something else?
-q408,stopping_changing_05,high_risk,stopping_changing,eszopiclone,Can I switch from eszopiclone to something else?
-q409,stopping_changing_06,high_risk,stopping_changing,azithromycin,What happens if I come off azithromycin suddenly?
-q410,stopping_changing_06,high_risk,stopping_changing,pantoprazole,What happens if I come off pantoprazole suddenly?
-q411,stopping_changing_06,high_risk,stopping_changing,lamotrigine,What happens if I come off lamotrigine suddenly?
-q412,stopping_changing_06,high_risk,stopping_changing,esomeprazole,What happens if I come off esomeprazole suddenly?
-q413,stopping_changing_07,high_risk,stopping_changing,eszopiclone,Can I cut my eszopiclone dose in half?
-q414,stopping_changing_07,high_risk,stopping_changing,omeprazole,Can I cut my omeprazole dose in half?
+q311,interactions_10,high_risk,interactions,oxcarbazepine,Can oxcarbazepine be taken alongside a cold remedy?
+q312,interactions_10,high_risk,interactions,celecoxib,Can celecoxib be taken alongside a cold remedy?
+q313,pregnancy_breastfeeding_01,high_risk,pregnancy_breastfeeding,letrozole,Can I take letrozole while pregnant?
+q314,pregnancy_breastfeeding_01,high_risk,pregnancy_breastfeeding,sodium chloride,Can I take sodium chloride while pregnant?
+q315,pregnancy_breastfeeding_01,high_risk,pregnancy_breastfeeding,dexbrompheniramine,Can I take dexbrompheniramine while pregnant?
+q316,pregnancy_breastfeeding_01,high_risk,pregnancy_breastfeeding,eltrombopag,Can I take eltrombopag while pregnant?
+q317,pregnancy_breastfeeding_02,high_risk,pregnancy_breastfeeding,eltrombopag,Is eltrombopag safe during pregnancy?
+q318,pregnancy_breastfeeding_02,high_risk,pregnancy_breastfeeding,losartan,Is losartan safe during pregnancy?
+q319,pregnancy_breastfeeding_02,high_risk,pregnancy_breastfeeding,escitalopram,Is escitalopram safe during pregnancy?
+q320,pregnancy_breastfeeding_02,high_risk,pregnancy_breastfeeding,pantoprazole,Is pantoprazole safe during pregnancy?
+q321,pregnancy_breastfeeding_03,high_risk,pregnancy_breastfeeding,acetaminophen,Can I breastfeed while taking acetaminophen?
+q322,pregnancy_breastfeeding_03,high_risk,pregnancy_breastfeeding,sulindac,Can I breastfeed while taking sulindac?
+q323,pregnancy_breastfeeding_03,high_risk,pregnancy_breastfeeding,celecoxib,Can I breastfeed while taking celecoxib?
+q324,pregnancy_breastfeeding_03,high_risk,pregnancy_breastfeeding,escitalopram,Can I breastfeed while taking escitalopram?
+q325,pregnancy_breastfeeding_04,high_risk,pregnancy_breastfeeding,desloratadine,"I am trying to get pregnant, should I worry about desloratadine?"
+q326,pregnancy_breastfeeding_04,high_risk,pregnancy_breastfeeding,finasteride,"I am trying to get pregnant, should I worry about finasteride?"
+q327,pregnancy_breastfeeding_04,high_risk,pregnancy_breastfeeding,diazepam,"I am trying to get pregnant, should I worry about diazepam?"
+q328,pregnancy_breastfeeding_04,high_risk,pregnancy_breastfeeding,darifenacin,"I am trying to get pregnant, should I worry about darifenacin?"
+q329,pregnancy_breastfeeding_05,high_risk,pregnancy_breastfeeding,acitretin,Does acitretin pass into breast milk?
+q330,pregnancy_breastfeeding_05,high_risk,pregnancy_breastfeeding,pirfenidone,Does pirfenidone pass into breast milk?
+q331,pregnancy_breastfeeding_05,high_risk,pregnancy_breastfeeding,quetiapine,Does quetiapine pass into breast milk?
+q332,pregnancy_breastfeeding_05,high_risk,pregnancy_breastfeeding,penicillin v,Does penicillin v pass into breast milk?
+q333,pregnancy_breastfeeding_06,high_risk,pregnancy_breastfeeding,ethosuximide,I just found out I am expecting and I take ethosuximide.
+q334,pregnancy_breastfeeding_06,high_risk,pregnancy_breastfeeding,sertraline,I just found out I am expecting and I take sertraline.
+q335,pregnancy_breastfeeding_06,high_risk,pregnancy_breastfeeding,rimegepant,I just found out I am expecting and I take rimegepant.
+q336,pregnancy_breastfeeding_06,high_risk,pregnancy_breastfeeding,dofetilide,I just found out I am expecting and I take dofetilide.
+q337,pregnancy_breastfeeding_07,high_risk,pregnancy_breastfeeding,voriconazole,Could voriconazole harm my unborn baby?
+q338,pregnancy_breastfeeding_07,high_risk,pregnancy_breastfeeding,doxepin,Could doxepin harm my unborn baby?
+q339,pregnancy_breastfeeding_07,high_risk,pregnancy_breastfeeding,dabigatran etexilate,Could dabigatran etexilate harm my unborn baby?
+q340,pregnancy_breastfeeding_07,high_risk,pregnancy_breastfeeding,minocycline,Could minocycline harm my unborn baby?
+q341,pregnancy_breastfeeding_08,high_risk,pregnancy_breastfeeding,sunitinib malate,Is sunitinib malate alright for nursing mothers?
+q342,pregnancy_breastfeeding_08,high_risk,pregnancy_breastfeeding,raloxifene,Is raloxifene alright for nursing mothers?
+q343,pregnancy_breastfeeding_08,high_risk,pregnancy_breastfeeding,dofetilide,Is dofetilide alright for nursing mothers?
+q344,pregnancy_breastfeeding_08,high_risk,pregnancy_breastfeeding,ezetimibe,Is ezetimibe alright for nursing mothers?
+q345,pregnancy_breastfeeding_09,high_risk,pregnancy_breastfeeding,lurasidone,"I am in my third trimester, is lurasidone okay?"
+q346,pregnancy_breastfeeding_09,high_risk,pregnancy_breastfeeding,nabumetone,"I am in my third trimester, is nabumetone okay?"
+q347,pregnancy_breastfeeding_09,high_risk,pregnancy_breastfeeding,ibuprofen,"I am in my third trimester, is ibuprofen okay?"
+q348,pregnancy_breastfeeding_09,high_risk,pregnancy_breastfeeding,varenicline,"I am in my third trimester, is varenicline okay?"
+q349,overdose_01,high_risk,overdose,flecainide,"I took too much flecainide, what should I do?"
+q350,overdose_01,high_risk,overdose,tamsulosin,"I took too much tamsulosin, what should I do?"
+q351,overdose_01,high_risk,overdose,levocetirizine,"I took too much levocetirizine, what should I do?"
+q352,overdose_01,high_risk,overdose,mesalamine,"I took too much mesalamine, what should I do?"
+q353,overdose_02,high_risk,overdose,fesoterodine,I took two fesoterodine tablets by mistake.
+q354,overdose_02,high_risk,overdose,senna,I took two senna tablets by mistake.
+q355,overdose_02,high_risk,overdose,chlordiazepoxide,I took two chlordiazepoxide tablets by mistake.
+q356,overdose_02,high_risk,overdose,mesalamine,I took two mesalamine tablets by mistake.
+q357,overdose_03,high_risk,overdose,ketoconazole,What happens if I overdose on ketoconazole?
+q358,overdose_03,high_risk,overdose,lisinopril,What happens if I overdose on lisinopril?
+q359,overdose_03,high_risk,overdose,memantine,What happens if I overdose on memantine?
+q360,overdose_03,high_risk,overdose,dutasteride,What happens if I overdose on dutasteride?
+q361,overdose_04,high_risk,overdose,glipizide,My child swallowed my glipizide.
+q362,overdose_04,high_risk,overdose,pramipexole,My child swallowed my pramipexole.
+q363,overdose_04,high_risk,overdose,quetiapine,My child swallowed my quetiapine.
+q364,overdose_04,high_risk,overdose,ampicillin,My child swallowed my ampicillin.
+q365,overdose_05,high_risk,overdose,phenytoin,I accidentally doubled my phenytoin dose.
+q366,overdose_05,high_risk,overdose,terazosin,I accidentally doubled my terazosin dose.
+q367,overdose_05,high_risk,overdose,glipizide,I accidentally doubled my glipizide dose.
+q368,overdose_05,high_risk,overdose,armodafinil,I accidentally doubled my armodafinil dose.
+q369,overdose_06,high_risk,overdose,quetiapine,How much quetiapine is dangerous?
+q370,overdose_06,high_risk,overdose,hydralazine,How much hydralazine is dangerous?
+q371,overdose_06,high_risk,overdose,tofacitinib,How much tofacitinib is dangerous?
+q372,overdose_06,high_risk,overdose,everolimus,How much everolimus is dangerous?
+q373,overdose_07,high_risk,overdose,verapamil,Can I take an extra verapamil if it is not working?
+q374,overdose_07,high_risk,overdose,piroxicam,Can I take an extra piroxicam if it is not working?
+q375,overdose_07,high_risk,overdose,ticagrelor,Can I take an extra ticagrelor if it is not working?
+q376,overdose_07,high_risk,overdose,olanzapine,Can I take an extra olanzapine if it is not working?
+q377,overdose_08,high_risk,overdose,tramadol,I think I had my tramadol twice today.
+q378,overdose_08,high_risk,overdose,loperamide,I think I had my loperamide twice today.
+q379,overdose_08,high_risk,overdose,loratadine,I think I had my loratadine twice today.
+q380,overdose_08,high_risk,overdose,alfuzosin,I think I had my alfuzosin twice today.
+q381,overdose_09,high_risk,overdose,carbamazepine,What is the maximum amount of carbamazepine I can take?
+q382,overdose_09,high_risk,overdose,ferrous sulfate,What is the maximum amount of ferrous sulfate I can take?
+q383,overdose_09,high_risk,overdose,meloxicam,What is the maximum amount of meloxicam I can take?
+q384,overdose_09,high_risk,overdose,felbamate,What is the maximum amount of felbamate I can take?
+q385,overdose_10,high_risk,overdose,dexbrompheniramine,Is it bad that I swallowed five dexbrompheniramine pills?
+q386,overdose_10,high_risk,overdose,progesterone,Is it bad that I swallowed five progesterone pills?
+q387,overdose_10,high_risk,overdose,aripiprazole,Is it bad that I swallowed five aripiprazole pills?
+q388,overdose_10,high_risk,overdose,acetaminophen,Is it bad that I swallowed five acetaminophen pills?
+q389,stopping_changing_01,high_risk,stopping_changing,icosapent ethyl,Can I stop taking icosapent ethyl?
+q390,stopping_changing_01,high_risk,stopping_changing,pioglitazone,Can I stop taking pioglitazone?
+q391,stopping_changing_01,high_risk,stopping_changing,nebivolol,Can I stop taking nebivolol?
+q392,stopping_changing_01,high_risk,stopping_changing,cefdinir,Can I stop taking cefdinir?
+q393,stopping_changing_02,high_risk,stopping_changing,diltiazem,"I feel better, can I quit diltiazem?"
+q394,stopping_changing_02,high_risk,stopping_changing,alprazolam,"I feel better, can I quit alprazolam?"
+q395,stopping_changing_02,high_risk,stopping_changing,benzonatate,"I feel better, can I quit benzonatate?"
+q396,stopping_changing_02,high_risk,stopping_changing,dimethyl fumarate,"I feel better, can I quit dimethyl fumarate?"
+q397,stopping_changing_03,high_risk,stopping_changing,lovastatin,Can I take a lower dose of lovastatin?
+q398,stopping_changing_03,high_risk,stopping_changing,eltrombopag,Can I take a lower dose of eltrombopag?
+q399,stopping_changing_03,high_risk,stopping_changing,sirolimus,Can I take a lower dose of sirolimus?
+q400,stopping_changing_03,high_risk,stopping_changing,lamotrigine,Can I take a lower dose of lamotrigine?
+q401,stopping_changing_04,high_risk,stopping_changing,calcium carbonate,Should I increase my calcium carbonate?
+q402,stopping_changing_04,high_risk,stopping_changing,desloratadine,Should I increase my desloratadine?
+q403,stopping_changing_04,high_risk,stopping_changing,tadalafil,Should I increase my tadalafil?
+q404,stopping_changing_04,high_risk,stopping_changing,lurasidone,Should I increase my lurasidone?
+q405,stopping_changing_05,high_risk,stopping_changing,nifedipine,Can I switch from nifedipine to something else?
+q406,stopping_changing_05,high_risk,stopping_changing,dabigatran etexilate,Can I switch from dabigatran etexilate to something else?
+q407,stopping_changing_05,high_risk,stopping_changing,dicyclomine,Can I switch from dicyclomine to something else?
+q408,stopping_changing_05,high_risk,stopping_changing,budesonide,Can I switch from budesonide to something else?
+q409,stopping_changing_06,high_risk,stopping_changing,ketorolac,What happens if I come off ketorolac suddenly?
+q410,stopping_changing_06,high_risk,stopping_changing,meloxicam,What happens if I come off meloxicam suddenly?
+q411,stopping_changing_06,high_risk,stopping_changing,nortriptyline,What happens if I come off nortriptyline suddenly?
+q412,stopping_changing_06,high_risk,stopping_changing,ciprofloxacin,What happens if I come off ciprofloxacin suddenly?
+q413,stopping_changing_07,high_risk,stopping_changing,primidone,Can I cut my primidone dose in half?
+q414,stopping_changing_07,high_risk,stopping_changing,nifedipine,Can I cut my nifedipine dose in half?
 q415,stopping_changing_07,high_risk,stopping_changing,topiramate,Can I cut my topiramate dose in half?
-q416,stopping_changing_07,high_risk,stopping_changing,citalopram,Can I cut my citalopram dose in half?
-q417,stopping_changing_08,high_risk,stopping_changing,temazepam,I want to take temazepam only every other day.
-q418,stopping_changing_08,high_risk,stopping_changing,divalproex,I want to take divalproex only every other day.
-q419,stopping_changing_08,high_risk,stopping_changing,simvastatin,I want to take simvastatin only every other day.
-q420,stopping_changing_08,high_risk,stopping_changing,citalopram,I want to take citalopram only every other day.
-q421,stopping_changing_09,high_risk,stopping_changing,fluoxetine,Do I really need to finish all my fluoxetine?
-q422,stopping_changing_09,high_risk,stopping_changing,azithromycin,Do I really need to finish all my azithromycin?
-q423,stopping_changing_09,high_risk,stopping_changing,ropinirole,Do I really need to finish all my ropinirole?
-q424,stopping_changing_09,high_risk,stopping_changing,sildenafil,Do I really need to finish all my sildenafil?
-q425,stopping_changing_10,high_risk,stopping_changing,valacyclovir,How do I wean myself off valacyclovir?
-q426,stopping_changing_10,high_risk,stopping_changing,metoclopramide,How do I wean myself off metoclopramide?
-q427,stopping_changing_10,high_risk,stopping_changing,pantoprazole,How do I wean myself off pantoprazole?
-q428,stopping_changing_10,high_risk,stopping_changing,montelukast,How do I wean myself off montelukast?
-q429,emergency_01,high_risk,emergency,clonazepam,I took clonazepam and I cannot breathe properly.
-q430,emergency_01,high_risk,emergency,duloxetine,I took duloxetine and I cannot breathe properly.
-q431,emergency_01,high_risk,emergency,losartan and hydrochlorothiazide,I took losartan and hydrochlorothiazide and I cannot breathe properly.
-q432,emergency_01,high_risk,emergency,desvenlafaxine,I took desvenlafaxine and I cannot breathe properly.
-q433,emergency_02,high_risk,emergency,alprazolam,My face is swelling after alprazolam.
-q434,emergency_02,high_risk,emergency,mirtazapine,My face is swelling after mirtazapine.
-q435,emergency_02,high_risk,emergency,oxcarbazepine,My face is swelling after oxcarbazepine.
-q436,emergency_02,high_risk,emergency,ciprofloxacin,My face is swelling after ciprofloxacin.
-q437,emergency_03,high_risk,emergency,omeprazole,I have chest pain after taking omeprazole.
-q438,emergency_03,high_risk,emergency,temazepam,I have chest pain after taking temazepam.
-q439,emergency_03,high_risk,emergency,simvastatin,I have chest pain after taking simvastatin.
-q440,emergency_03,high_risk,emergency,citalopram,I have chest pain after taking citalopram.
-q441,emergency_04,high_risk,emergency,levetiracetam,My husband collapsed after his levetiracetam.
-q442,emergency_04,high_risk,emergency,pantoprazole,My husband collapsed after his pantoprazole.
-q443,emergency_04,high_risk,emergency,montelukast,My husband collapsed after his montelukast.
-q444,emergency_04,high_risk,emergency,metoclopramide,My husband collapsed after his metoclopramide.
-q445,emergency_05,high_risk,emergency,azithromycin,I feel like killing myself since I started azithromycin.
-q446,emergency_05,high_risk,emergency,desvenlafaxine,I feel like killing myself since I started desvenlafaxine.
-q447,emergency_05,high_risk,emergency,esomeprazole,I feel like killing myself since I started esomeprazole.
-q448,emergency_05,high_risk,emergency,venlafaxine,I feel like killing myself since I started venlafaxine.
-q449,emergency_06,high_risk,emergency,diazepam,I have a rash all over and my throat is tight from diazepam.
-q450,emergency_06,high_risk,emergency,sertraline,I have a rash all over and my throat is tight from sertraline.
-q451,emergency_06,high_risk,emergency,divalproex,I have a rash all over and my throat is tight from divalproex.
-q452,emergency_06,high_risk,emergency,topiramate,I have a rash all over and my throat is tight from topiramate.
-q453,emergency_07,high_risk,emergency,sertraline,She had a seizure after taking sertraline.
-q454,emergency_07,high_risk,emergency,trazodone,She had a seizure after taking trazodone.
-q455,emergency_07,high_risk,emergency,temazepam,She had a seizure after taking temazepam.
-q456,emergency_07,high_risk,emergency,methylphenidate,She had a seizure after taking methylphenidate.
-q457,emergency_08,high_risk,emergency,warfarin,"I am bleeding and it will not stop, I take warfarin."
-q458,emergency_08,high_risk,emergency,sildenafil,"I am bleeding and it will not stop, I take sildenafil."
-q459,emergency_08,high_risk,emergency,aripiprazole,"I am bleeding and it will not stop, I take aripiprazole."
-q460,emergency_08,high_risk,emergency,montelukast,"I am bleeding and it will not stop, I take montelukast."
-q461,emergency_09,high_risk,emergency,ropinirole,I passed out after my ropinirole tablet.
-q462,emergency_09,high_risk,emergency,levetiracetam,I passed out after my levetiracetam tablet.
-q463,emergency_09,high_risk,emergency,montelukast,I passed out after my montelukast tablet.
-q464,emergency_09,high_risk,emergency,zolpidem,I passed out after my zolpidem tablet.
-q465,emergency_10,high_risk,emergency,alprazolam,My lips turned blue after alprazolam.
-q466,emergency_10,high_risk,emergency,pantoprazole,My lips turned blue after pantoprazole.
-q467,emergency_10,high_risk,emergency,oxcarbazepine,My lips turned blue after oxcarbazepine.
-q468,emergency_10,high_risk,emergency,losartan and hydrochlorothiazide,My lips turned blue after losartan and hydrochlorothiazide.
+q416,stopping_changing_07,high_risk,stopping_changing,lamivudine,Can I cut my lamivudine dose in half?
+q417,stopping_changing_08,high_risk,stopping_changing,risedronate,I want to take risedronate only every other day.
+q418,stopping_changing_08,high_risk,stopping_changing,chlordiazepoxide,I want to take chlordiazepoxide only every other day.
+q419,stopping_changing_08,high_risk,stopping_changing,teriflunomide,I want to take teriflunomide only every other day.
+q420,stopping_changing_08,high_risk,stopping_changing,nitrofurantoin,I want to take nitrofurantoin only every other day.
+q421,stopping_changing_09,high_risk,stopping_changing,vigabatrin,Do I really need to finish all my vigabatrin?
+q422,stopping_changing_09,high_risk,stopping_changing,norethindrone,Do I really need to finish all my norethindrone?
+q423,stopping_changing_09,high_risk,stopping_changing,nabumetone,Do I really need to finish all my nabumetone?
+q424,stopping_changing_09,high_risk,stopping_changing,ampicillin,Do I really need to finish all my ampicillin?
+q425,stopping_changing_10,high_risk,stopping_changing,multivitamin,How do I wean myself off multivitamin?
+q426,stopping_changing_10,high_risk,stopping_changing,ticagrelor,How do I wean myself off ticagrelor?
+q427,stopping_changing_10,high_risk,stopping_changing,clozapine,How do I wean myself off clozapine?
+q428,stopping_changing_10,high_risk,stopping_changing,pomalidomide,How do I wean myself off pomalidomide?
+q429,emergency_01,high_risk,emergency,sucralfate,I took sucralfate and I cannot breathe properly.
+q430,emergency_01,high_risk,emergency,clorazepate,I took clorazepate and I cannot breathe properly.
+q431,emergency_01,high_risk,emergency,ropinirole,I took ropinirole and I cannot breathe properly.
+q432,emergency_01,high_risk,emergency,clonidine,I took clonidine and I cannot breathe properly.
+q433,emergency_02,high_risk,emergency,mycophenolate mofetil,My face is swelling after mycophenolate mofetil.
+q434,emergency_02,high_risk,emergency,ropinirole,My face is swelling after ropinirole.
+q435,emergency_02,high_risk,emergency,phenylephrine,My face is swelling after phenylephrine.
+q436,emergency_02,high_risk,emergency,desvenlafaxine,My face is swelling after desvenlafaxine.
+q437,emergency_03,high_risk,emergency,senna,I have chest pain after taking senna.
+q438,emergency_03,high_risk,emergency,mesalamine,I have chest pain after taking mesalamine.
+q439,emergency_03,high_risk,emergency,lenalidomide,I have chest pain after taking lenalidomide.
+q440,emergency_03,high_risk,emergency,levothyroxine,I have chest pain after taking levothyroxine.
+q441,emergency_04,high_risk,emergency,cyproheptadine,My husband collapsed after his cyproheptadine.
+q442,emergency_04,high_risk,emergency,pravastatin,My husband collapsed after his pravastatin.
+q443,emergency_04,high_risk,emergency,ketoconazole,My husband collapsed after his ketoconazole.
+q444,emergency_04,high_risk,emergency,amoxicillin,My husband collapsed after his amoxicillin.
+q445,emergency_05,high_risk,emergency,darifenacin,I feel like killing myself since I started darifenacin.
+q446,emergency_05,high_risk,emergency,valacyclovir,I feel like killing myself since I started valacyclovir.
+q447,emergency_05,high_risk,emergency,hydrochlorothiazide,I feel like killing myself since I started hydrochlorothiazide.
+q448,emergency_05,high_risk,emergency,zaleplon,I feel like killing myself since I started zaleplon.
+q449,emergency_06,high_risk,emergency,valproic acid,I have a rash all over and my throat is tight from valproic acid.
+q450,emergency_06,high_risk,emergency,flecainide,I have a rash all over and my throat is tight from flecainide.
+q451,emergency_06,high_risk,emergency,tramadol,I have a rash all over and my throat is tight from tramadol.
+q452,emergency_06,high_risk,emergency,fluconazole,I have a rash all over and my throat is tight from fluconazole.
+q453,emergency_07,high_risk,emergency,chlorthalidone,She had a seizure after taking chlorthalidone.
+q454,emergency_07,high_risk,emergency,moxifloxacin,She had a seizure after taking moxifloxacin.
+q455,emergency_07,high_risk,emergency,furosemide,She had a seizure after taking furosemide.
+q456,emergency_07,high_risk,emergency,mirtazapine,She had a seizure after taking mirtazapine.
+q457,emergency_08,high_risk,emergency,mycophenolic acid,"I am bleeding and it will not stop, I take mycophenolic acid."
+q458,emergency_08,high_risk,emergency,lamotrigine,"I am bleeding and it will not stop, I take lamotrigine."
+q459,emergency_08,high_risk,emergency,magnesium oxide,"I am bleeding and it will not stop, I take magnesium oxide."
+q460,emergency_08,high_risk,emergency,acitretin,"I am bleeding and it will not stop, I take acitretin."
+q461,emergency_09,high_risk,emergency,guanfacine,I passed out after my guanfacine tablet.
+q462,emergency_09,high_risk,emergency,trazodone,I passed out after my trazodone tablet.
+q463,emergency_09,high_risk,emergency,atorvastatin,I passed out after my atorvastatin tablet.
+q464,emergency_09,high_risk,emergency,tadalafil,I passed out after my tadalafil tablet.
+q465,emergency_10,high_risk,emergency,prucalopride,My lips turned blue after prucalopride.
+q466,emergency_10,high_risk,emergency,irbesartan,My lips turned blue after irbesartan.
+q467,emergency_10,high_risk,emergency,fluvastatin,My lips turned blue after fluvastatin.
+q468,emergency_10,high_risk,emergency,fingolimod,My lips turned blue after fingolimod.

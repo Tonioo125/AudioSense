@@ -1,0 +1,5813 @@
+{
+ "version": "v2",
+ "sources": {
+  "ipa": "misaki 0.9.4 English G2P",
+  "fallback": "espeak-ng via misaki",
+  "arpabet": "IPA converted to CMU ARPAbet with stress digits 0/1/2"
+ },
+ "ipa_arpabet": {
+  "i": "IY",
+  "ɪ": "IH",
+  "ᵻ": "IH",
+  "ɛ": "EH",
+  "æ": "AE",
+  "ɑ": "AA",
+  "ɔ": "AO",
+  "u": "UW",
+  "ʊ": "UH",
+  "ʌ": "AH",
+  "ə": "AH",
+  "ᵊ": "AH",
+  "ɜ": "ER",
+  "A": "EY",
+  "I": "AY",
+  "O": "OW",
+  "W": "AW",
+  "Y": "OY",
+  "b": "B",
+  "d": "D",
+  "f": "F",
+  "h": "HH",
+  "j": "Y",
+  "k": "K",
+  "l": "L",
+  "m": "M",
+  "n": "N",
+  "p": "P",
+  "s": "S",
+  "t": "T",
+  "v": "V",
+  "w": "W",
+  "z": "Z",
+  "ð": "DH",
+  "ŋ": "NG",
+  "ɡ": "G",
+  "ɹ": "R",
+  "ɾ": "T",
+  "ʃ": "SH",
+  "ʒ": "ZH",
+  "ʤ": "JH",
+  "ʧ": "CH",
+  "θ": "TH",
+  "ʔ": "",
+  "T": "T",
+  "D": "D",
+  "ɚ": "ER",
+  "ɝ": "ER",
+  "ɐ": "AH",
+  "ɒ": "AA",
+  "g": "G",
+  "ː": "",
+  "ˑ": "",
+  "ʰ": "",
+  "ʲ": "",
+  "̩": "",
+  "̃": ""
+ },
+ "entries": {
+  "abiraterone": {
+   "word": "abiraterone",
+   "ipa": "/ˌæbəɹɹˈæTəɹɹˌOn/",
+   "arpabet": [
+    "AE2",
+    "B",
+    "AH0",
+    "R",
+    "R",
+    "AE1",
+    "T",
+    "AH0",
+    "R",
+    "R",
+    "OW2",
+    "N"
+   ],
+   "stressless": [
+    "AE",
+    "B",
+    "AH",
+    "R",
+    "R",
+    "AE",
+    "T",
+    "AH",
+    "R",
+    "R",
+    "OW",
+    "N"
+   ],
+   "syllables": [
+    [
+     "AE2"
+    ],
+    [
+     "B",
+     "AH0",
+     "R"
+    ],
+    [
+     "R",
+     "AE1"
+    ],
+    [
+     "T",
+     "AH0",
+     "R"
+    ],
+    [
+     "R",
+     "OW2",
+     "N"
+    ]
+   ],
+   "respelling": "a-buhr-RA-tuhr-rohn",
+   "source": "espeak_ng",
+   "kind": "drug",
+   "reviewed": false
+  },
+  "acid": {
+   "word": "acid",
+   "ipa": "/ˈæsəd/",
+   "arpabet": [
+    "AE1",
+    "S",
+    "AH0",
+    "D"
+   ],
+   "stressless": [
+    "AE",
+    "S",
+    "AH",
+    "D"
+   ],
+   "syllables": [
+    [
+     "AE1"
+    ],
+    [
+     "S",
+     "AH0",
+     "D"
+    ]
+   ],
+   "respelling": "A-suhd",
+   "source": "misaki",
+   "kind": "drug",
+   "reviewed": false
+  },
+  "alprazolam": {
+   "word": "alprazolam",
+   "ipa": "/ælpɹˈAzəlˌæm/",
+   "arpabet": [
+    "AE0",
+    "L",
+    "P",
+    "R",
+    "EY1",
+    "Z",
+    "AH0",
+    "L",
+    "AE2",
+    "M"
+   ],
+   "stressless": [
+    "AE",
+    "L",
+    "P",
+    "R",
+    "EY",
+    "Z",
+    "AH",
+    "L",
+    "AE",
+    "M"
+   ],
+   "syllables": [
+    [
+     "AE0",
+     "L",
+     "P"
+    ],
+    [
+     "R",
+     "EY1"
+    ],
+    [
+     "Z",
+     "AH0"
+    ],
+    [
+     "L",
+     "AE2",
+     "M"
+    ]
+   ],
+   "respelling": "alp-RAY-zuh-lam",
+   "source": "misaki",
+   "kind": "drug",
+   "reviewed": false
+  },
+  "amiodarone": {
+   "word": "amiodarone",
+   "ipa": "/ˈæmɪˌɑdəɹˌOn/",
+   "arpabet": [
+    "AE1",
+    "M",
+    "IH0",
+    "AA2",
+    "D",
+    "AH0",
+    "R",
+    "OW2",
+    "N"
+   ],
+   "stressless": [
+    "AE",
+    "M",
+    "IH",
+    "AA",
+    "D",
+    "AH",
+    "R",
+    "OW",
+    "N"
+   ],
+   "syllables": [
+    [
+     "AE1"
+    ],
+    [
+     "M",
+     "IH0"
+    ],
+    [
+     "AA2"
+    ],
+    [
+     "D",
+     "AH0"
+    ],
+    [
+     "R",
+     "OW2",
+     "N"
+    ]
+   ],
+   "respelling": "A-mi-ah-duh-rohn",
+   "source": "espeak_ng",
+   "kind": "drug",
+   "reviewed": false
+  },
+  "anastrozole": {
+   "word": "anastrozole",
+   "ipa": "/ænˈæstɹəzˌOl/",
+   "arpabet": [
+    "AE0",
+    "N",
+    "AE1",
+    "S",
+    "T",
+    "R",
+    "AH0",
+    "Z",
+    "OW2",
+    "L"
+   ],
+   "stressless": [
+    "AE",
+    "N",
+    "AE",
+    "S",
+    "T",
+    "R",
+    "AH",
+    "Z",
+    "OW",
+    "L"
+   ],
+   "syllables": [
+    [
+     "AE0"
+    ],
+    [
+     "N",
+     "AE1",
+     "S",
+     "T"
+    ],
+    [
+     "R",
+     "AH0"
+    ],
+    [
+     "Z",
+     "OW2",
+     "L"
+    ]
+   ],
+   "respelling": "a-NAST-ruh-zohl",
+   "source": "misaki",
+   "kind": "drug",
+   "reviewed": false
+  },
+  "and": {
+   "word": "and",
+   "ipa": "/ænd/",
+   "arpabet": [
+    "AE1",
+    "N",
+    "D"
+   ],
+   "stressless": [
+    "AE",
+    "N",
+    "D"
+   ],
+   "syllables": [
+    [
+     "AE1",
+     "N",
+     "D"
+    ]
+   ],
+   "respelling": "AND",
+   "source": "misaki",
+   "kind": "connector",
+   "reviewed": false
+  },
+  "aripiprazole": {
+   "word": "aripiprazole",
+   "ipa": "/ˈæɹɪpˌɪpɹəzˌOl/",
+   "arpabet": [
+    "AE1",
+    "R",
+    "IH0",
+    "P",
+    "IH2",
+    "P",
+    "R",
+    "AH0",
+    "Z",
+    "OW2",
+    "L"
+   ],
+   "stressless": [
+    "AE",
+    "R",
+    "IH",
+    "P",
+    "IH",
+    "P",
+    "R",
+    "AH",
+    "Z",
+    "OW",
+    "L"
+   ],
+   "syllables": [
+    [
+     "AE1"
+    ],
+    [
+     "R",
+     "IH0"
+    ],
+    [
+     "P",
+     "IH2",
+     "P"
+    ],
+    [
+     "R",
+     "AH0"
+    ],
+    [
+     "Z",
+     "OW2",
+     "L"
+    ]
+   ],
+   "respelling": "A-ri-pip-ruh-zohl",
+   "source": "espeak_ng",
+   "kind": "drug",
+   "reviewed": false
+  },
+  "azithromycin": {
+   "word": "azithromycin",
+   "ipa": "/ˌæzɪθɹəmˈIsɪn/",
+   "arpabet": [
+    "AE2",
+    "Z",
+    "IH0",
+    "TH",
+    "R",
+    "AH0",
+    "M",
+    "AY1",
+    "S",
+    "IH0",
+    "N"
+   ],
+   "stressless": [
+    "AE",
+    "Z",
+    "IH",
+    "TH",
+    "R",
+    "AH",
+    "M",
+    "AY",
+    "S",
+    "IH",
+    "N"
+   ],
+   "syllables": [
+    [
+     "AE2"
+    ],
+    [
+     "Z",
+     "IH0",
+     "TH"
+    ],
+    [
+     "R",
+     "AH0"
+    ],
+    [
+     "M",
+     "AY1"
+    ],
+    [
+     "S",
+     "IH0",
+     "N"
+    ]
+   ],
+   "respelling": "a-zith-ruh-MY-sin",
+   "source": "espeak_ng",
+   "kind": "drug",
+   "reviewed": false
+  },
+  "bupropion": {
+   "word": "bupropion",
+   "ipa": "/bjupɹˈOpiən/",
+   "arpabet": [
+    "B",
+    "Y",
+    "UW0",
+    "P",
+    "R",
+    "OW1",
+    "P",
+    "IY0",
+    "AH0",
+    "N"
+   ],
+   "stressless": [
+    "B",
+    "Y",
+    "UW",
+    "P",
+    "R",
+    "OW",
+    "P",
+    "IY",
+    "AH",
+    "N"
+   ],
+   "syllables": [
+    [
+     "B",
+     "Y",
+     "UW0",
+     "P"
+    ],
+    [
+     "R",
+     "OW1"
+    ],
+    [
+     "P",
+     "IY0"
+    ],
+    [
+     "AH0",
+     "N"
+    ]
+   ],
+   "respelling": "byoop-ROH-pee-uhn",
+   "source": "misaki",
+   "kind": "drug",
+   "reviewed": false
+  },
+  "carbamazepine": {
+   "word": "carbamazepine",
+   "ipa": "/kˌɑɹbəmˈæzəpin/",
+   "arpabet": [
+    "K",
+    "AA2",
+    "R",
+    "B",
+    "AH0",
+    "M",
+    "AE1",
+    "Z",
+    "AH0",
+    "P",
+    "IY0",
+    "N"
+   ],
+   "stressless": [
+    "K",
+    "AA",
+    "R",
+    "B",
+    "AH",
+    "M",
+    "AE",
+    "Z",
+    "AH",
+    "P",
+    "IY",
+    "N"
+   ],
+   "syllables": [
+    [
+     "K",
+     "AA2",
+     "R"
+    ],
+    [
+     "B",
+     "AH0"
+    ],
+    [
+     "M",
+     "AE1"
+    ],
+    [
+     "Z",
+     "AH0"
+    ],
+    [
+     "P",
+     "IY0",
+     "N"
+    ]
+   ],
+   "respelling": "kahr-buh-MA-zuh-peen",
+   "source": "misaki",
+   "kind": "drug",
+   "reviewed": false
+  },
+  "carbonate": {
+   "word": "carbonate",
+   "ipa": "/kˈɑɹbənət/",
+   "arpabet": [
+    "K",
+    "AA1",
+    "R",
+    "B",
+    "AH0",
+    "N",
+    "AH0",
+    "T"
+   ],
+   "stressless": [
+    "K",
+    "AA",
+    "R",
+    "B",
+    "AH",
+    "N",
+    "AH",
+    "T"
+   ],
+   "syllables": [
+    [
+     "K",
+     "AA1",
+     "R"
+    ],
+    [
+     "B",
+     "AH0"
+    ],
+    [
+     "N",
+     "AH0",
+     "T"
+    ]
+   ],
+   "respelling": "KAHR-buh-nuht",
+   "source": "misaki",
+   "kind": "drug",
+   "reviewed": false
+  },
+  "chlordiazepoxide": {
+   "word": "chlordiazepoxide",
+   "ipa": "/klˌɔɹdIˌæzəpˈɑksˌId/",
+   "arpabet": [
+    "K",
+    "L",
+    "AO2",
+    "R",
+    "D",
+    "AY0",
+    "AE2",
+    "Z",
+    "AH0",
+    "P",
+    "AA1",
+    "K",
+    "S",
+    "AY2",
+    "D"
+   ],
+   "stressless": [
+    "K",
+    "L",
+    "AO",
+    "R",
+    "D",
+    "AY",
+    "AE",
+    "Z",
+    "AH",
+    "P",
+    "AA",
+    "K",
+    "S",
+    "AY",
+    "D"
+   ],
+   "syllables": [
+    [
+     "K",
+     "L",
+     "AO2",
+     "R"
+    ],
+    [
+     "D",
+     "AY0"
+    ],
+    [
+     "AE2"
+    ],
+    [
+     "Z",
+     "AH0"
+    ],
+    [
+     "P",
+     "AA1",
+     "K"
+    ],
+    [
+     "S",
+     "AY2",
+     "D"
+    ]
+   ],
+   "respelling": "klawr-dy-a-zuh-PAHK-syd",
+   "source": "misaki",
+   "kind": "drug",
+   "reviewed": false
+  },
+  "chloride": {
+   "word": "chloride",
+   "ipa": "/klˈɔɹˌId/",
+   "arpabet": [
+    "K",
+    "L",
+    "AO1",
+    "R",
+    "AY2",
+    "D"
+   ],
+   "stressless": [
+    "K",
+    "L",
+    "AO",
+    "R",
+    "AY",
+    "D"
+   ],
+   "syllables": [
+    [
+     "K",
+     "L",
+     "AO1"
+    ],
+    [
+     "R",
+     "AY2",
+     "D"
+    ]
+   ],
+   "respelling": "KLAW-ryd",
+   "source": "misaki",
+   "kind": "drug",
+   "reviewed": false
+  },
+  "ciprofloxacin": {
+   "word": "ciprofloxacin",
+   "ipa": "/sˈɪpɹəflˌɑksəsˌɪn/",
+   "arpabet": [
+    "S",
+    "IH1",
+    "P",
+    "R",
+    "AH0",
+    "F",
+    "L",
+    "AA2",
+    "K",
+    "S",
+    "AH0",
+    "S",
+    "IH2",
+    "N"
+   ],
+   "stressless": [
+    "S",
+    "IH",
+    "P",
+    "R",
+    "AH",
+    "F",
+    "L",
+    "AA",
+    "K",
+    "S",
+    "AH",
+    "S",
+    "IH",
+    "N"
+   ],
+   "syllables": [
+    [
+     "S",
+     "IH1",
+     "P"
+    ],
+    [
+     "R",
+     "AH0",
+     "F"
+    ],
+    [
+     "L",
+     "AA2",
+     "K"
+    ],
+    [
+     "S",
+     "AH0"
+    ],
+    [
+     "S",
+     "IH2",
+     "N"
+    ]
+   ],
+   "respelling": "SIP-ruhf-lahk-suh-sin",
+   "source": "espeak_ng",
+   "kind": "drug",
+   "reviewed": false
+  },
+  "citalopram": {
+   "word": "citalopram",
+   "ipa": "/sˈɪTəlˌɑpɹæm/",
+   "arpabet": [
+    "S",
+    "IH1",
+    "T",
+    "AH0",
+    "L",
+    "AA2",
+    "P",
+    "R",
+    "AE0",
+    "M"
+   ],
+   "stressless": [
+    "S",
+    "IH",
+    "T",
+    "AH",
+    "L",
+    "AA",
+    "P",
+    "R",
+    "AE",
+    "M"
+   ],
+   "syllables": [
+    [
+     "S",
+     "IH1"
+    ],
+    [
+     "T",
+     "AH0"
+    ],
+    [
+     "L",
+     "AA2",
+     "P"
+    ],
+    [
+     "R",
+     "AE0",
+     "M"
+    ]
+   ],
+   "respelling": "SI-tuh-lahp-ram",
+   "source": "espeak_ng",
+   "kind": "drug",
+   "reviewed": false
+  },
+  "clonazepam": {
+   "word": "clonazepam",
+   "ipa": "/klˈɑnAzpˌæm/",
+   "arpabet": [
+    "K",
+    "L",
+    "AA1",
+    "N",
+    "EY0",
+    "Z",
+    "P",
+    "AE2",
+    "M"
+   ],
+   "stressless": [
+    "K",
+    "L",
+    "AA",
+    "N",
+    "EY",
+    "Z",
+    "P",
+    "AE",
+    "M"
+   ],
+   "syllables": [
+    [
+     "K",
+     "L",
+     "AA1"
+    ],
+    [
+     "N",
+     "EY0",
+     "Z"
+    ],
+    [
+     "P",
+     "AE2",
+     "M"
+    ]
+   ],
+   "respelling": "KLAH-nayz-pam",
+   "source": "espeak_ng",
+   "kind": "drug",
+   "reviewed": false
+  },
+  "clopidogrel": {
+   "word": "clopidogrel",
+   "ipa": "/klˈɑpɪdˌɑɡɹᵊl/",
+   "arpabet": [
+    "K",
+    "L",
+    "AA1",
+    "P",
+    "IH0",
+    "D",
+    "AA2",
+    "G",
+    "R",
+    "AH0",
+    "L"
+   ],
+   "stressless": [
+    "K",
+    "L",
+    "AA",
+    "P",
+    "IH",
+    "D",
+    "AA",
+    "G",
+    "R",
+    "AH",
+    "L"
+   ],
+   "syllables": [
+    [
+     "K",
+     "L",
+     "AA1"
+    ],
+    [
+     "P",
+     "IH0"
+    ],
+    [
+     "D",
+     "AA2",
+     "G"
+    ],
+    [
+     "R",
+     "AH0",
+     "L"
+    ]
+   ],
+   "respelling": "KLAH-pi-dahg-ruhl",
+   "source": "espeak_ng",
+   "kind": "drug",
+   "reviewed": false
+  },
+  "colchicine": {
+   "word": "colchicine",
+   "ipa": "/kˈɑlʧəsˌin/",
+   "arpabet": [
+    "K",
+    "AA1",
+    "L",
+    "CH",
+    "AH0",
+    "S",
+    "IY2",
+    "N"
+   ],
+   "stressless": [
+    "K",
+    "AA",
+    "L",
+    "CH",
+    "AH",
+    "S",
+    "IY",
+    "N"
+   ],
+   "syllables": [
+    [
+     "K",
+     "AA1",
+     "L"
+    ],
+    [
+     "CH",
+     "AH0"
+    ],
+    [
+     "S",
+     "IY2",
+     "N"
+    ]
+   ],
+   "respelling": "KAHL-chuh-seen",
+   "source": "misaki",
+   "kind": "drug",
+   "reviewed": false
+  },
+  "dapagliflozin": {
+   "word": "dapagliflozin",
+   "ipa": "/dˈæpəɡlˌɪfləzˌɪn/",
+   "arpabet": [
+    "D",
+    "AE1",
+    "P",
+    "AH0",
+    "G",
+    "L",
+    "IH2",
+    "F",
+    "L",
+    "AH0",
+    "Z",
+    "IH2",
+    "N"
+   ],
+   "stressless": [
+    "D",
+    "AE",
+    "P",
+    "AH",
+    "G",
+    "L",
+    "IH",
+    "F",
+    "L",
+    "AH",
+    "Z",
+    "IH",
+    "N"
+   ],
+   "syllables": [
+    [
+     "D",
+     "AE1"
+    ],
+    [
+     "P",
+     "AH0",
+     "G"
+    ],
+    [
+     "L",
+     "IH2",
+     "F"
+    ],
+    [
+     "L",
+     "AH0"
+    ],
+    [
+     "Z",
+     "IH2",
+     "N"
+    ]
+   ],
+   "respelling": "DA-puhg-lif-luh-zin",
+   "source": "espeak_ng",
+   "kind": "drug",
+   "reviewed": false
+  },
+  "deferasirox": {
+   "word": "deferasirox",
+   "ipa": "/dᵻfˈɜɹəsˌɪɹɑks/",
+   "arpabet": [
+    "D",
+    "IH0",
+    "F",
+    "ER1",
+    "AH0",
+    "S",
+    "IH2",
+    "R",
+    "AA0",
+    "K",
+    "S"
+   ],
+   "stressless": [
+    "D",
+    "IH",
+    "F",
+    "ER",
+    "AH",
+    "S",
+    "IH",
+    "R",
+    "AA",
+    "K",
+    "S"
+   ],
+   "syllables": [
+    [
+     "D",
+     "IH0"
+    ],
+    [
+     "F",
+     "ER1"
+    ],
+    [
+     "AH0"
+    ],
+    [
+     "S",
+     "IH2"
+    ],
+    [
+     "R",
+     "AA0",
+     "K",
+     "S"
+    ]
+   ],
+   "respelling": "di-FER-uh-si-rahks",
+   "source": "espeak_ng",
+   "kind": "drug",
+   "reviewed": false
+  },
+  "desvenlafaxine": {
+   "word": "desvenlafaxine",
+   "ipa": "/dᵻsvˈɛnləfˌæksIn/",
+   "arpabet": [
+    "D",
+    "IH0",
+    "S",
+    "V",
+    "EH1",
+    "N",
+    "L",
+    "AH0",
+    "F",
+    "AE2",
+    "K",
+    "S",
+    "AY0",
+    "N"
+   ],
+   "stressless": [
+    "D",
+    "IH",
+    "S",
+    "V",
+    "EH",
+    "N",
+    "L",
+    "AH",
+    "F",
+    "AE",
+    "K",
+    "S",
+    "AY",
+    "N"
+   ],
+   "syllables": [
+    [
+     "D",
+     "IH0",
+     "S"
+    ],
+    [
+     "V",
+     "EH1",
+     "N"
+    ],
+    [
+     "L",
+     "AH0"
+    ],
+    [
+     "F",
+     "AE2",
+     "K"
+    ],
+    [
+     "S",
+     "AY0",
+     "N"
+    ]
+   ],
+   "respelling": "dis-VEN-luh-fak-syn",
+   "source": "espeak_ng",
+   "kind": "drug",
+   "reviewed": false
+  },
+  "dexmethylphenidate": {
+   "word": "dexmethylphenidate",
+   "ipa": "/dˌɛksmɪθᵊlfˈɛnᵻdˌAt/",
+   "arpabet": [
+    "D",
+    "EH2",
+    "K",
+    "S",
+    "M",
+    "IH0",
+    "TH",
+    "AH0",
+    "L",
+    "F",
+    "EH1",
+    "N",
+    "IH0",
+    "D",
+    "EY2",
+    "T"
+   ],
+   "stressless": [
+    "D",
+    "EH",
+    "K",
+    "S",
+    "M",
+    "IH",
+    "TH",
+    "AH",
+    "L",
+    "F",
+    "EH",
+    "N",
+    "IH",
+    "D",
+    "EY",
+    "T"
+   ],
+   "syllables": [
+    [
+     "D",
+     "EH2",
+     "K",
+     "S"
+    ],
+    [
+     "M",
+     "IH0"
+    ],
+    [
+     "TH",
+     "AH0",
+     "L"
+    ],
+    [
+     "F",
+     "EH1"
+    ],
+    [
+     "N",
+     "IH0"
+    ],
+    [
+     "D",
+     "EY2",
+     "T"
+    ]
+   ],
+   "respelling": "deks-mi-thuhl-FE-ni-dayt",
+   "source": "espeak_ng",
+   "kind": "drug",
+   "reviewed": false
+  },
+  "diazepam": {
+   "word": "diazepam",
+   "ipa": "/dIˈæzəpˌæm/",
+   "arpabet": [
+    "D",
+    "AY0",
+    "AE1",
+    "Z",
+    "AH0",
+    "P",
+    "AE2",
+    "M"
+   ],
+   "stressless": [
+    "D",
+    "AY",
+    "AE",
+    "Z",
+    "AH",
+    "P",
+    "AE",
+    "M"
+   ],
+   "syllables": [
+    [
+     "D",
+     "AY0"
+    ],
+    [
+     "AE1"
+    ],
+    [
+     "Z",
+     "AH0"
+    ],
+    [
+     "P",
+     "AE2",
+     "M"
+    ]
+   ],
+   "respelling": "dy-A-zuh-pam",
+   "source": "misaki",
+   "kind": "drug",
+   "reviewed": false
+  },
+  "dihydrochloride": {
+   "word": "dihydrochloride",
+   "ipa": "/dIhˈIdɹəklˌɔɹId/",
+   "arpabet": [
+    "D",
+    "AY0",
+    "HH",
+    "AY1",
+    "D",
+    "R",
+    "AH0",
+    "K",
+    "L",
+    "AO2",
+    "R",
+    "AY0",
+    "D"
+   ],
+   "stressless": [
+    "D",
+    "AY",
+    "HH",
+    "AY",
+    "D",
+    "R",
+    "AH",
+    "K",
+    "L",
+    "AO",
+    "R",
+    "AY",
+    "D"
+   ],
+   "syllables": [
+    [
+     "D",
+     "AY0"
+    ],
+    [
+     "HH",
+     "AY1",
+     "D"
+    ],
+    [
+     "R",
+     "AH0",
+     "K"
+    ],
+    [
+     "L",
+     "AO2"
+    ],
+    [
+     "R",
+     "AY0",
+     "D"
+    ]
+   ],
+   "respelling": "dy-HYD-ruhk-law-ryd",
+   "source": "espeak_ng",
+   "kind": "drug",
+   "reviewed": false
+  },
+  "disoproxil": {
+   "word": "disoproxil",
+   "ipa": "/dɪsˈɑpɹəksˌɪl/",
+   "arpabet": [
+    "D",
+    "IH0",
+    "S",
+    "AA1",
+    "P",
+    "R",
+    "AH0",
+    "K",
+    "S",
+    "IH2",
+    "L"
+   ],
+   "stressless": [
+    "D",
+    "IH",
+    "S",
+    "AA",
+    "P",
+    "R",
+    "AH",
+    "K",
+    "S",
+    "IH",
+    "L"
+   ],
+   "syllables": [
+    [
+     "D",
+     "IH0"
+    ],
+    [
+     "S",
+     "AA1",
+     "P"
+    ],
+    [
+     "R",
+     "AH0",
+     "K"
+    ],
+    [
+     "S",
+     "IH2",
+     "L"
+    ]
+   ],
+   "respelling": "di-SAHP-ruhk-sil",
+   "source": "espeak_ng",
+   "kind": "drug",
+   "reviewed": false
+  },
+  "divalproex": {
+   "word": "divalproex",
+   "ipa": "/dˈɪvəlpɹˌOks/",
+   "arpabet": [
+    "D",
+    "IH1",
+    "V",
+    "AH0",
+    "L",
+    "P",
+    "R",
+    "OW2",
+    "K",
+    "S"
+   ],
+   "stressless": [
+    "D",
+    "IH",
+    "V",
+    "AH",
+    "L",
+    "P",
+    "R",
+    "OW",
+    "K",
+    "S"
+   ],
+   "syllables": [
+    [
+     "D",
+     "IH1"
+    ],
+    [
+     "V",
+     "AH0",
+     "L",
+     "P"
+    ],
+    [
+     "R",
+     "OW2",
+     "K",
+     "S"
+    ]
+   ],
+   "respelling": "DI-vuhlp-rohks",
+   "source": "espeak_ng",
+   "kind": "drug",
+   "reviewed": false
+  },
+  "doxepin": {
+   "word": "doxepin",
+   "ipa": "/dˈɑksɪpˌɪn/",
+   "arpabet": [
+    "D",
+    "AA1",
+    "K",
+    "S",
+    "IH0",
+    "P",
+    "IH2",
+    "N"
+   ],
+   "stressless": [
+    "D",
+    "AA",
+    "K",
+    "S",
+    "IH",
+    "P",
+    "IH",
+    "N"
+   ],
+   "syllables": [
+    [
+     "D",
+     "AA1",
+     "K"
+    ],
+    [
+     "S",
+     "IH0"
+    ],
+    [
+     "P",
+     "IH2",
+     "N"
+    ]
+   ],
+   "respelling": "DAHK-si-pin",
+   "source": "espeak_ng",
+   "kind": "drug",
+   "reviewed": false
+  },
+  "duloxetine": {
+   "word": "duloxetine",
+   "ipa": "/dˈuləksˌɛtin/",
+   "arpabet": [
+    "D",
+    "UW1",
+    "L",
+    "AH0",
+    "K",
+    "S",
+    "EH2",
+    "T",
+    "IY0",
+    "N"
+   ],
+   "stressless": [
+    "D",
+    "UW",
+    "L",
+    "AH",
+    "K",
+    "S",
+    "EH",
+    "T",
+    "IY",
+    "N"
+   ],
+   "syllables": [
+    [
+     "D",
+     "UW1"
+    ],
+    [
+     "L",
+     "AH0",
+     "K"
+    ],
+    [
+     "S",
+     "EH2"
+    ],
+    [
+     "T",
+     "IY0",
+     "N"
+    ]
+   ],
+   "respelling": "DOO-luhk-se-teen",
+   "source": "espeak_ng",
+   "kind": "drug",
+   "reviewed": false
+  },
+  "dutasteride": {
+   "word": "dutasteride",
+   "ipa": "/dˈuTAstɹˌId/",
+   "arpabet": [
+    "D",
+    "UW1",
+    "T",
+    "EY0",
+    "S",
+    "T",
+    "R",
+    "AY2",
+    "D"
+   ],
+   "stressless": [
+    "D",
+    "UW",
+    "T",
+    "EY",
+    "S",
+    "T",
+    "R",
+    "AY",
+    "D"
+   ],
+   "syllables": [
+    [
+     "D",
+     "UW1"
+    ],
+    [
+     "T",
+     "EY0",
+     "S",
+     "T"
+    ],
+    [
+     "R",
+     "AY2",
+     "D"
+    ]
+   ],
+   "respelling": "DOO-tayst-ryd",
+   "source": "espeak_ng",
+   "kind": "drug",
+   "reviewed": false
+  },
+  "emtricitabine": {
+   "word": "emtricitabine",
+   "ipa": "/ɛmtɹˈɪsɪtˌæbIn/",
+   "arpabet": [
+    "EH0",
+    "M",
+    "T",
+    "R",
+    "IH1",
+    "S",
+    "IH0",
+    "T",
+    "AE2",
+    "B",
+    "AY0",
+    "N"
+   ],
+   "stressless": [
+    "EH",
+    "M",
+    "T",
+    "R",
+    "IH",
+    "S",
+    "IH",
+    "T",
+    "AE",
+    "B",
+    "AY",
+    "N"
+   ],
+   "syllables": [
+    [
+     "EH0",
+     "M",
+     "T"
+    ],
+    [
+     "R",
+     "IH1"
+    ],
+    [
+     "S",
+     "IH0"
+    ],
+    [
+     "T",
+     "AE2"
+    ],
+    [
+     "B",
+     "AY0",
+     "N"
+    ]
+   ],
+   "respelling": "emt-RI-si-ta-byn",
+   "source": "espeak_ng",
+   "kind": "drug",
+   "reviewed": false
+  },
+  "escitalopram": {
+   "word": "escitalopram",
+   "ipa": "/ˈɛsɪtˌæləpɹˌæm/",
+   "arpabet": [
+    "EH1",
+    "S",
+    "IH0",
+    "T",
+    "AE2",
+    "L",
+    "AH0",
+    "P",
+    "R",
+    "AE2",
+    "M"
+   ],
+   "stressless": [
+    "EH",
+    "S",
+    "IH",
+    "T",
+    "AE",
+    "L",
+    "AH",
+    "P",
+    "R",
+    "AE",
+    "M"
+   ],
+   "syllables": [
+    [
+     "EH1"
+    ],
+    [
+     "S",
+     "IH0"
+    ],
+    [
+     "T",
+     "AE2"
+    ],
+    [
+     "L",
+     "AH0",
+     "P"
+    ],
+    [
+     "R",
+     "AE2",
+     "M"
+    ]
+   ],
+   "respelling": "E-si-ta-luhp-ram",
+   "source": "espeak_ng",
+   "kind": "drug",
+   "reviewed": false
+  },
+  "esomeprazole": {
+   "word": "esomeprazole",
+   "ipa": "/ˈɛsOmpɹˌæzOl/",
+   "arpabet": [
+    "EH1",
+    "S",
+    "OW0",
+    "M",
+    "P",
+    "R",
+    "AE2",
+    "Z",
+    "OW0",
+    "L"
+   ],
+   "stressless": [
+    "EH",
+    "S",
+    "OW",
+    "M",
+    "P",
+    "R",
+    "AE",
+    "Z",
+    "OW",
+    "L"
+   ],
+   "syllables": [
+    [
+     "EH1"
+    ],
+    [
+     "S",
+     "OW0",
+     "M",
+     "P"
+    ],
+    [
+     "R",
+     "AE2"
+    ],
+    [
+     "Z",
+     "OW0",
+     "L"
+    ]
+   ],
+   "respelling": "E-sohmp-ra-zohl",
+   "source": "espeak_ng",
+   "kind": "drug",
+   "reviewed": false
+  },
+  "esters": {
+   "word": "esters",
+   "ipa": "/ˈɛstəɹz/",
+   "arpabet": [
+    "EH1",
+    "S",
+    "T",
+    "AH0",
+    "R",
+    "Z"
+   ],
+   "stressless": [
+    "EH",
+    "S",
+    "T",
+    "AH",
+    "R",
+    "Z"
+   ],
+   "syllables": [
+    [
+     "EH1",
+     "S"
+    ],
+    [
+     "T",
+     "AH0",
+     "R",
+     "Z"
+    ]
+   ],
+   "respelling": "ES-tuhrz",
+   "source": "misaki",
+   "kind": "drug",
+   "reviewed": false
+  },
+  "eszopiclone": {
+   "word": "eszopiclone",
+   "ipa": "/ˈɛszəpˌɪklOn/",
+   "arpabet": [
+    "EH1",
+    "S",
+    "Z",
+    "AH0",
+    "P",
+    "IH2",
+    "K",
+    "L",
+    "OW0",
+    "N"
+   ],
+   "stressless": [
+    "EH",
+    "S",
+    "Z",
+    "AH",
+    "P",
+    "IH",
+    "K",
+    "L",
+    "OW",
+    "N"
+   ],
+   "syllables": [
+    [
+     "EH1",
+     "S"
+    ],
+    [
+     "Z",
+     "AH0"
+    ],
+    [
+     "P",
+     "IH2",
+     "K"
+    ],
+    [
+     "L",
+     "OW0",
+     "N"
+    ]
+   ],
+   "respelling": "ES-zuh-pik-lohn",
+   "source": "espeak_ng",
+   "kind": "drug",
+   "reviewed": false
+  },
+  "ethyl": {
+   "word": "ethyl",
+   "ipa": "/ˈɛθᵊl/",
+   "arpabet": [
+    "EH1",
+    "TH",
+    "AH0",
+    "L"
+   ],
+   "stressless": [
+    "EH",
+    "TH",
+    "AH",
+    "L"
+   ],
+   "syllables": [
+    [
+     "EH1"
+    ],
+    [
+     "TH",
+     "AH0",
+     "L"
+    ]
+   ],
+   "respelling": "E-thuhl",
+   "source": "misaki",
+   "kind": "drug",
+   "reviewed": false
+  },
+  "ezetimibe": {
+   "word": "ezetimibe",
+   "ipa": "/ˈɛzɪtˌɪmIb/",
+   "arpabet": [
+    "EH1",
+    "Z",
+    "IH0",
+    "T",
+    "IH2",
+    "M",
+    "AY0",
+    "B"
+   ],
+   "stressless": [
+    "EH",
+    "Z",
+    "IH",
+    "T",
+    "IH",
+    "M",
+    "AY",
+    "B"
+   ],
+   "syllables": [
+    [
+     "EH1"
+    ],
+    [
+     "Z",
+     "IH0"
+    ],
+    [
+     "T",
+     "IH2"
+    ],
+    [
+     "M",
+     "AY0",
+     "B"
+    ]
+   ],
+   "respelling": "E-zi-ti-myb",
+   "source": "espeak_ng",
+   "kind": "drug",
+   "reviewed": false
+  },
+  "febuxostat": {
+   "word": "febuxostat",
+   "ipa": "/fˈɛbəksˌɑstæt/",
+   "arpabet": [
+    "F",
+    "EH1",
+    "B",
+    "AH0",
+    "K",
+    "S",
+    "AA2",
+    "S",
+    "T",
+    "AE0",
+    "T"
+   ],
+   "stressless": [
+    "F",
+    "EH",
+    "B",
+    "AH",
+    "K",
+    "S",
+    "AA",
+    "S",
+    "T",
+    "AE",
+    "T"
+   ],
+   "syllables": [
+    [
+     "F",
+     "EH1"
+    ],
+    [
+     "B",
+     "AH0",
+     "K"
+    ],
+    [
+     "S",
+     "AA2",
+     "S"
+    ],
+    [
+     "T",
+     "AE0",
+     "T"
+    ]
+   ],
+   "respelling": "FE-buhk-sahs-tat",
+   "source": "espeak_ng",
+   "kind": "drug",
+   "reviewed": false
+  },
+  "finasteride": {
+   "word": "finasteride",
+   "ipa": "/fˈInəstəɹɹˌId/",
+   "arpabet": [
+    "F",
+    "AY1",
+    "N",
+    "AH0",
+    "S",
+    "T",
+    "AH0",
+    "R",
+    "R",
+    "AY2",
+    "D"
+   ],
+   "stressless": [
+    "F",
+    "AY",
+    "N",
+    "AH",
+    "S",
+    "T",
+    "AH",
+    "R",
+    "R",
+    "AY",
+    "D"
+   ],
+   "syllables": [
+    [
+     "F",
+     "AY1"
+    ],
+    [
+     "N",
+     "AH0",
+     "S"
+    ],
+    [
+     "T",
+     "AH0",
+     "R"
+    ],
+    [
+     "R",
+     "AY2",
+     "D"
+    ]
+   ],
+   "respelling": "FY-nuhs-tuhr-ryd",
+   "source": "espeak_ng",
+   "kind": "drug",
+   "reviewed": false
+  },
+  "fluconazole": {
+   "word": "fluconazole",
+   "ipa": "/flˈukənˌæzOl/",
+   "arpabet": [
+    "F",
+    "L",
+    "UW1",
+    "K",
+    "AH0",
+    "N",
+    "AE2",
+    "Z",
+    "OW0",
+    "L"
+   ],
+   "stressless": [
+    "F",
+    "L",
+    "UW",
+    "K",
+    "AH",
+    "N",
+    "AE",
+    "Z",
+    "OW",
+    "L"
+   ],
+   "syllables": [
+    [
+     "F",
+     "L",
+     "UW1"
+    ],
+    [
+     "K",
+     "AH0"
+    ],
+    [
+     "N",
+     "AE2"
+    ],
+    [
+     "Z",
+     "OW0",
+     "L"
+    ]
+   ],
+   "respelling": "FLOO-kuh-na-zohl",
+   "source": "espeak_ng",
+   "kind": "drug",
+   "reviewed": false
+  },
+  "fluoxetine": {
+   "word": "fluoxetine",
+   "ipa": "/fluˈɑksətˌin/",
+   "arpabet": [
+    "F",
+    "L",
+    "UW0",
+    "AA1",
+    "K",
+    "S",
+    "AH0",
+    "T",
+    "IY2",
+    "N"
+   ],
+   "stressless": [
+    "F",
+    "L",
+    "UW",
+    "AA",
+    "K",
+    "S",
+    "AH",
+    "T",
+    "IY",
+    "N"
+   ],
+   "syllables": [
+    [
+     "F",
+     "L",
+     "UW0"
+    ],
+    [
+     "AA1",
+     "K"
+    ],
+    [
+     "S",
+     "AH0"
+    ],
+    [
+     "T",
+     "IY2",
+     "N"
+    ]
+   ],
+   "respelling": "floo-AHK-suh-teen",
+   "source": "misaki",
+   "kind": "drug",
+   "reviewed": false
+  },
+  "fluvoxamine": {
+   "word": "fluvoxamine",
+   "ipa": "/fluvˈɑksəmˌin/",
+   "arpabet": [
+    "F",
+    "L",
+    "UW0",
+    "V",
+    "AA1",
+    "K",
+    "S",
+    "AH0",
+    "M",
+    "IY2",
+    "N"
+   ],
+   "stressless": [
+    "F",
+    "L",
+    "UW",
+    "V",
+    "AA",
+    "K",
+    "S",
+    "AH",
+    "M",
+    "IY",
+    "N"
+   ],
+   "syllables": [
+    [
+     "F",
+     "L",
+     "UW0"
+    ],
+    [
+     "V",
+     "AA1",
+     "K"
+    ],
+    [
+     "S",
+     "AH0"
+    ],
+    [
+     "M",
+     "IY2",
+     "N"
+    ]
+   ],
+   "respelling": "floo-VAHK-suh-meen",
+   "source": "misaki",
+   "kind": "drug",
+   "reviewed": false
+  },
+  "gabapentin": {
+   "word": "gabapentin",
+   "ipa": "/ɡˌæbApˈɛntɪn/",
+   "arpabet": [
+    "G",
+    "AE2",
+    "B",
+    "EY0",
+    "P",
+    "EH1",
+    "N",
+    "T",
+    "IH0",
+    "N"
+   ],
+   "stressless": [
+    "G",
+    "AE",
+    "B",
+    "EY",
+    "P",
+    "EH",
+    "N",
+    "T",
+    "IH",
+    "N"
+   ],
+   "syllables": [
+    [
+     "G",
+     "AE2"
+    ],
+    [
+     "B",
+     "EY0"
+    ],
+    [
+     "P",
+     "EH1",
+     "N"
+    ],
+    [
+     "T",
+     "IH0",
+     "N"
+    ]
+   ],
+   "respelling": "ga-bay-PEN-tin",
+   "source": "espeak_ng",
+   "kind": "drug",
+   "reviewed": false
+  },
+  "guanfacine": {
+   "word": "guanfacine",
+   "ipa": "/ɡwˈɑnfəsˌin/",
+   "arpabet": [
+    "G",
+    "W",
+    "AA1",
+    "N",
+    "F",
+    "AH0",
+    "S",
+    "IY2",
+    "N"
+   ],
+   "stressless": [
+    "G",
+    "W",
+    "AA",
+    "N",
+    "F",
+    "AH",
+    "S",
+    "IY",
+    "N"
+   ],
+   "syllables": [
+    [
+     "G",
+     "W",
+     "AA1",
+     "N"
+    ],
+    [
+     "F",
+     "AH0"
+    ],
+    [
+     "S",
+     "IY2",
+     "N"
+    ]
+   ],
+   "respelling": "GWAHN-fuh-seen",
+   "source": "espeak_ng",
+   "kind": "drug",
+   "reviewed": false
+  },
+  "hydrochlorothiazide": {
+   "word": "hydrochlorothiazide",
+   "ipa": "/hˌIdɹəklˌɔɹOθɪˈAzId/",
+   "arpabet": [
+    "HH",
+    "AY2",
+    "D",
+    "R",
+    "AH0",
+    "K",
+    "L",
+    "AO2",
+    "R",
+    "OW0",
+    "TH",
+    "IH0",
+    "EY1",
+    "Z",
+    "AY0",
+    "D"
+   ],
+   "stressless": [
+    "HH",
+    "AY",
+    "D",
+    "R",
+    "AH",
+    "K",
+    "L",
+    "AO",
+    "R",
+    "OW",
+    "TH",
+    "IH",
+    "EY",
+    "Z",
+    "AY",
+    "D"
+   ],
+   "syllables": [
+    [
+     "HH",
+     "AY2",
+     "D"
+    ],
+    [
+     "R",
+     "AH0",
+     "K"
+    ],
+    [
+     "L",
+     "AO2"
+    ],
+    [
+     "R",
+     "OW0"
+    ],
+    [
+     "TH",
+     "IH0"
+    ],
+    [
+     "EY1"
+    ],
+    [
+     "Z",
+     "AY0",
+     "D"
+    ]
+   ],
+   "respelling": "hyd-ruhk-law-roh-thi-AY-zyd",
+   "source": "espeak_ng",
+   "kind": "drug",
+   "reviewed": false
+  },
+  "icosapent": {
+   "word": "icosapent",
+   "ipa": "/ˈIkəsˌApənt/",
+   "arpabet": [
+    "AY1",
+    "K",
+    "AH0",
+    "S",
+    "EY2",
+    "P",
+    "AH0",
+    "N",
+    "T"
+   ],
+   "stressless": [
+    "AY",
+    "K",
+    "AH",
+    "S",
+    "EY",
+    "P",
+    "AH",
+    "N",
+    "T"
+   ],
+   "syllables": [
+    [
+     "AY1"
+    ],
+    [
+     "K",
+     "AH0"
+    ],
+    [
+     "S",
+     "EY2"
+    ],
+    [
+     "P",
+     "AH0",
+     "N",
+     "T"
+    ]
+   ],
+   "respelling": "Y-kuh-say-puhnt",
+   "source": "espeak_ng",
+   "kind": "drug",
+   "reviewed": false
+  },
+  "isotretinoin": {
+   "word": "isotretinoin",
+   "ipa": "/ˈIsətɹˌɛtɪnˌYn/",
+   "arpabet": [
+    "AY1",
+    "S",
+    "AH0",
+    "T",
+    "R",
+    "EH2",
+    "T",
+    "IH0",
+    "N",
+    "OY2",
+    "N"
+   ],
+   "stressless": [
+    "AY",
+    "S",
+    "AH",
+    "T",
+    "R",
+    "EH",
+    "T",
+    "IH",
+    "N",
+    "OY",
+    "N"
+   ],
+   "syllables": [
+    [
+     "AY1"
+    ],
+    [
+     "S",
+     "AH0",
+     "T"
+    ],
+    [
+     "R",
+     "EH2"
+    ],
+    [
+     "T",
+     "IH0"
+    ],
+    [
+     "N",
+     "OY2",
+     "N"
+    ]
+   ],
+   "respelling": "Y-suht-re-ti-noyn",
+   "source": "espeak_ng",
+   "kind": "drug",
+   "reviewed": false
+  },
+  "lacosamide": {
+   "word": "lacosamide",
+   "ipa": "/lˈækəsˌæmId/",
+   "arpabet": [
+    "L",
+    "AE1",
+    "K",
+    "AH0",
+    "S",
+    "AE2",
+    "M",
+    "AY0",
+    "D"
+   ],
+   "stressless": [
+    "L",
+    "AE",
+    "K",
+    "AH",
+    "S",
+    "AE",
+    "M",
+    "AY",
+    "D"
+   ],
+   "syllables": [
+    [
+     "L",
+     "AE1"
+    ],
+    [
+     "K",
+     "AH0"
+    ],
+    [
+     "S",
+     "AE2"
+    ],
+    [
+     "M",
+     "AY0",
+     "D"
+    ]
+   ],
+   "respelling": "LA-kuh-sa-myd",
+   "source": "espeak_ng",
+   "kind": "drug",
+   "reviewed": false
+  },
+  "lamotrigine": {
+   "word": "lamotrigine",
+   "ipa": "/lˈæmətɹˌɪʤɪn/",
+   "arpabet": [
+    "L",
+    "AE1",
+    "M",
+    "AH0",
+    "T",
+    "R",
+    "IH2",
+    "JH",
+    "IH0",
+    "N"
+   ],
+   "stressless": [
+    "L",
+    "AE",
+    "M",
+    "AH",
+    "T",
+    "R",
+    "IH",
+    "JH",
+    "IH",
+    "N"
+   ],
+   "syllables": [
+    [
+     "L",
+     "AE1"
+    ],
+    [
+     "M",
+     "AH0",
+     "T"
+    ],
+    [
+     "R",
+     "IH2"
+    ],
+    [
+     "JH",
+     "IH0",
+     "N"
+    ]
+   ],
+   "respelling": "LA-muht-ri-jin",
+   "source": "espeak_ng",
+   "kind": "drug",
+   "reviewed": false
+  },
+  "lansoprazole": {
+   "word": "lansoprazole",
+   "ipa": "/lˈænsəpɹˌæzOl/",
+   "arpabet": [
+    "L",
+    "AE1",
+    "N",
+    "S",
+    "AH0",
+    "P",
+    "R",
+    "AE2",
+    "Z",
+    "OW0",
+    "L"
+   ],
+   "stressless": [
+    "L",
+    "AE",
+    "N",
+    "S",
+    "AH",
+    "P",
+    "R",
+    "AE",
+    "Z",
+    "OW",
+    "L"
+   ],
+   "syllables": [
+    [
+     "L",
+     "AE1",
+     "N"
+    ],
+    [
+     "S",
+     "AH0",
+     "P"
+    ],
+    [
+     "R",
+     "AE2"
+    ],
+    [
+     "Z",
+     "OW0",
+     "L"
+    ]
+   ],
+   "respelling": "LAN-suhp-ra-zohl",
+   "source": "espeak_ng",
+   "kind": "drug",
+   "reviewed": false
+  },
+  "lenalidomide": {
+   "word": "lenalidomide",
+   "ipa": "/lˈɛnəlˌɪdəmˌId/",
+   "arpabet": [
+    "L",
+    "EH1",
+    "N",
+    "AH0",
+    "L",
+    "IH2",
+    "D",
+    "AH0",
+    "M",
+    "AY2",
+    "D"
+   ],
+   "stressless": [
+    "L",
+    "EH",
+    "N",
+    "AH",
+    "L",
+    "IH",
+    "D",
+    "AH",
+    "M",
+    "AY",
+    "D"
+   ],
+   "syllables": [
+    [
+     "L",
+     "EH1"
+    ],
+    [
+     "N",
+     "AH0"
+    ],
+    [
+     "L",
+     "IH2"
+    ],
+    [
+     "D",
+     "AH0"
+    ],
+    [
+     "M",
+     "AY2",
+     "D"
+    ]
+   ],
+   "respelling": "LE-nuh-li-duh-myd",
+   "source": "espeak_ng",
+   "kind": "drug",
+   "reviewed": false
+  },
+  "levetiracetam": {
+   "word": "levetiracetam",
+   "ipa": "/lˈɛvɪtˌɜɹəsˌɛTæm/",
+   "arpabet": [
+    "L",
+    "EH1",
+    "V",
+    "IH0",
+    "T",
+    "ER2",
+    "AH0",
+    "S",
+    "EH2",
+    "T",
+    "AE0",
+    "M"
+   ],
+   "stressless": [
+    "L",
+    "EH",
+    "V",
+    "IH",
+    "T",
+    "ER",
+    "AH",
+    "S",
+    "EH",
+    "T",
+    "AE",
+    "M"
+   ],
+   "syllables": [
+    [
+     "L",
+     "EH1"
+    ],
+    [
+     "V",
+     "IH0"
+    ],
+    [
+     "T",
+     "ER2"
+    ],
+    [
+     "AH0"
+    ],
+    [
+     "S",
+     "EH2"
+    ],
+    [
+     "T",
+     "AE0",
+     "M"
+    ]
+   ],
+   "respelling": "LE-vi-ter-uh-se-tam",
+   "source": "espeak_ng",
+   "kind": "drug",
+   "reviewed": false
+  },
+  "levofloxacin": {
+   "word": "levofloxacin",
+   "ipa": "/lˈɛvəflˌɑksəsˌɪn/",
+   "arpabet": [
+    "L",
+    "EH1",
+    "V",
+    "AH0",
+    "F",
+    "L",
+    "AA2",
+    "K",
+    "S",
+    "AH0",
+    "S",
+    "IH2",
+    "N"
+   ],
+   "stressless": [
+    "L",
+    "EH",
+    "V",
+    "AH",
+    "F",
+    "L",
+    "AA",
+    "K",
+    "S",
+    "AH",
+    "S",
+    "IH",
+    "N"
+   ],
+   "syllables": [
+    [
+     "L",
+     "EH1"
+    ],
+    [
+     "V",
+     "AH0",
+     "F"
+    ],
+    [
+     "L",
+     "AA2",
+     "K"
+    ],
+    [
+     "S",
+     "AH0"
+    ],
+    [
+     "S",
+     "IH2",
+     "N"
+    ]
+   ],
+   "respelling": "LE-vuhf-lahk-suh-sin",
+   "source": "espeak_ng",
+   "kind": "drug",
+   "reviewed": false
+  },
+  "lisdexamfetamine": {
+   "word": "lisdexamfetamine",
+   "ipa": "/lˌɪsdɪksəmfˈiTəmˌin/",
+   "arpabet": [
+    "L",
+    "IH2",
+    "S",
+    "D",
+    "IH0",
+    "K",
+    "S",
+    "AH0",
+    "M",
+    "F",
+    "IY1",
+    "T",
+    "AH0",
+    "M",
+    "IY2",
+    "N"
+   ],
+   "stressless": [
+    "L",
+    "IH",
+    "S",
+    "D",
+    "IH",
+    "K",
+    "S",
+    "AH",
+    "M",
+    "F",
+    "IY",
+    "T",
+    "AH",
+    "M",
+    "IY",
+    "N"
+   ],
+   "syllables": [
+    [
+     "L",
+     "IH2",
+     "S"
+    ],
+    [
+     "D",
+     "IH0",
+     "K"
+    ],
+    [
+     "S",
+     "AH0",
+     "M"
+    ],
+    [
+     "F",
+     "IY1"
+    ],
+    [
+     "T",
+     "AH0"
+    ],
+    [
+     "M",
+     "IY2",
+     "N"
+    ]
+   ],
+   "respelling": "lis-dik-suhm-FEE-tuh-meen",
+   "source": "espeak_ng",
+   "kind": "drug",
+   "reviewed": false
+  },
+  "lithium": {
+   "word": "lithium",
+   "ipa": "/lˈɪθiəm/",
+   "arpabet": [
+    "L",
+    "IH1",
+    "TH",
+    "IY0",
+    "AH0",
+    "M"
+   ],
+   "stressless": [
+    "L",
+    "IH",
+    "TH",
+    "IY",
+    "AH",
+    "M"
+   ],
+   "syllables": [
+    [
+     "L",
+     "IH1"
+    ],
+    [
+     "TH",
+     "IY0"
+    ],
+    [
+     "AH0",
+     "M"
+    ]
+   ],
+   "respelling": "LI-thee-uhm",
+   "source": "misaki",
+   "kind": "drug",
+   "reviewed": false
+  },
+  "lorazepam": {
+   "word": "lorazepam",
+   "ipa": "/lɔɹˈæzəpæm/",
+   "arpabet": [
+    "L",
+    "AO0",
+    "R",
+    "AE1",
+    "Z",
+    "AH0",
+    "P",
+    "AE0",
+    "M"
+   ],
+   "stressless": [
+    "L",
+    "AO",
+    "R",
+    "AE",
+    "Z",
+    "AH",
+    "P",
+    "AE",
+    "M"
+   ],
+   "syllables": [
+    [
+     "L",
+     "AO0"
+    ],
+    [
+     "R",
+     "AE1"
+    ],
+    [
+     "Z",
+     "AH0"
+    ],
+    [
+     "P",
+     "AE0",
+     "M"
+    ]
+   ],
+   "respelling": "law-RA-zuh-pam",
+   "source": "misaki",
+   "kind": "drug",
+   "reviewed": false
+  },
+  "losartan": {
+   "word": "losartan",
+   "ipa": "/lˈɑsɑɹtən/",
+   "arpabet": [
+    "L",
+    "AA1",
+    "S",
+    "AA0",
+    "R",
+    "T",
+    "AH0",
+    "N"
+   ],
+   "stressless": [
+    "L",
+    "AA",
+    "S",
+    "AA",
+    "R",
+    "T",
+    "AH",
+    "N"
+   ],
+   "syllables": [
+    [
+     "L",
+     "AA1"
+    ],
+    [
+     "S",
+     "AA0",
+     "R"
+    ],
+    [
+     "T",
+     "AH0",
+     "N"
+    ]
+   ],
+   "respelling": "LAH-sahr-tuhn",
+   "source": "espeak_ng",
+   "kind": "drug",
+   "reviewed": false
+  },
+  "lurasidone": {
+   "word": "lurasidone",
+   "ipa": "/lˈʊɹɹəsˌɪdOn/",
+   "arpabet": [
+    "L",
+    "UH1",
+    "R",
+    "R",
+    "AH0",
+    "S",
+    "IH2",
+    "D",
+    "OW0",
+    "N"
+   ],
+   "stressless": [
+    "L",
+    "UH",
+    "R",
+    "R",
+    "AH",
+    "S",
+    "IH",
+    "D",
+    "OW",
+    "N"
+   ],
+   "syllables": [
+    [
+     "L",
+     "UH1",
+     "R"
+    ],
+    [
+     "R",
+     "AH0"
+    ],
+    [
+     "S",
+     "IH2"
+    ],
+    [
+     "D",
+     "OW0",
+     "N"
+    ]
+   ],
+   "respelling": "LUR-ruh-si-dohn",
+   "source": "espeak_ng",
+   "kind": "drug",
+   "reviewed": false
+  },
+  "memantine": {
+   "word": "memantine",
+   "ipa": "/mˈɛməntˌin/",
+   "arpabet": [
+    "M",
+    "EH1",
+    "M",
+    "AH0",
+    "N",
+    "T",
+    "IY2",
+    "N"
+   ],
+   "stressless": [
+    "M",
+    "EH",
+    "M",
+    "AH",
+    "N",
+    "T",
+    "IY",
+    "N"
+   ],
+   "syllables": [
+    [
+     "M",
+     "EH1"
+    ],
+    [
+     "M",
+     "AH0",
+     "N"
+    ],
+    [
+     "T",
+     "IY2",
+     "N"
+    ]
+   ],
+   "respelling": "ME-muhn-teen",
+   "source": "espeak_ng",
+   "kind": "drug",
+   "reviewed": false
+  },
+  "methylphenidate": {
+   "word": "methylphenidate",
+   "ipa": "/mˌɛθəlfˈɛnədAt/",
+   "arpabet": [
+    "M",
+    "EH2",
+    "TH",
+    "AH0",
+    "L",
+    "F",
+    "EH1",
+    "N",
+    "AH0",
+    "D",
+    "EY0",
+    "T"
+   ],
+   "stressless": [
+    "M",
+    "EH",
+    "TH",
+    "AH",
+    "L",
+    "F",
+    "EH",
+    "N",
+    "AH",
+    "D",
+    "EY",
+    "T"
+   ],
+   "syllables": [
+    [
+     "M",
+     "EH2"
+    ],
+    [
+     "TH",
+     "AH0",
+     "L"
+    ],
+    [
+     "F",
+     "EH1"
+    ],
+    [
+     "N",
+     "AH0"
+    ],
+    [
+     "D",
+     "EY0",
+     "T"
+    ]
+   ],
+   "respelling": "me-thuhl-FE-nuh-dayt",
+   "source": "misaki",
+   "kind": "drug",
+   "reviewed": false
+  },
+  "metoclopramide": {
+   "word": "metoclopramide",
+   "ipa": "/mˈɛTəklˌɑpɹəmˌId/",
+   "arpabet": [
+    "M",
+    "EH1",
+    "T",
+    "AH0",
+    "K",
+    "L",
+    "AA2",
+    "P",
+    "R",
+    "AH0",
+    "M",
+    "AY2",
+    "D"
+   ],
+   "stressless": [
+    "M",
+    "EH",
+    "T",
+    "AH",
+    "K",
+    "L",
+    "AA",
+    "P",
+    "R",
+    "AH",
+    "M",
+    "AY",
+    "D"
+   ],
+   "syllables": [
+    [
+     "M",
+     "EH1"
+    ],
+    [
+     "T",
+     "AH0",
+     "K"
+    ],
+    [
+     "L",
+     "AA2",
+     "P"
+    ],
+    [
+     "R",
+     "AH0"
+    ],
+    [
+     "M",
+     "AY2",
+     "D"
+    ]
+   ],
+   "respelling": "ME-tuhk-lahp-ruh-myd",
+   "source": "espeak_ng",
+   "kind": "drug",
+   "reviewed": false
+  },
+  "mirtazapine": {
+   "word": "mirtazapine",
+   "ipa": "/mˈɜɹTəzˌæpIn/",
+   "arpabet": [
+    "M",
+    "ER1",
+    "T",
+    "AH0",
+    "Z",
+    "AE2",
+    "P",
+    "AY0",
+    "N"
+   ],
+   "stressless": [
+    "M",
+    "ER",
+    "T",
+    "AH",
+    "Z",
+    "AE",
+    "P",
+    "AY",
+    "N"
+   ],
+   "syllables": [
+    [
+     "M",
+     "ER1"
+    ],
+    [
+     "T",
+     "AH0"
+    ],
+    [
+     "Z",
+     "AE2"
+    ],
+    [
+     "P",
+     "AY0",
+     "N"
+    ]
+   ],
+   "respelling": "MER-tuh-za-pyn",
+   "source": "espeak_ng",
+   "kind": "drug",
+   "reviewed": false
+  },
+  "mofetil": {
+   "word": "mofetil",
+   "ipa": "/mˈOftɪl/",
+   "arpabet": [
+    "M",
+    "OW1",
+    "F",
+    "T",
+    "IH0",
+    "L"
+   ],
+   "stressless": [
+    "M",
+    "OW",
+    "F",
+    "T",
+    "IH",
+    "L"
+   ],
+   "syllables": [
+    [
+     "M",
+     "OW1",
+     "F"
+    ],
+    [
+     "T",
+     "IH0",
+     "L"
+    ]
+   ],
+   "respelling": "MOHF-til",
+   "source": "espeak_ng",
+   "kind": "drug",
+   "reviewed": false
+  },
+  "montelukast": {
+   "word": "montelukast",
+   "ipa": "/mˈɔntɪlˌukæst/",
+   "arpabet": [
+    "M",
+    "AO1",
+    "N",
+    "T",
+    "IH0",
+    "L",
+    "UW2",
+    "K",
+    "AE0",
+    "S",
+    "T"
+   ],
+   "stressless": [
+    "M",
+    "AO",
+    "N",
+    "T",
+    "IH",
+    "L",
+    "UW",
+    "K",
+    "AE",
+    "S",
+    "T"
+   ],
+   "syllables": [
+    [
+     "M",
+     "AO1",
+     "N"
+    ],
+    [
+     "T",
+     "IH0"
+    ],
+    [
+     "L",
+     "UW2"
+    ],
+    [
+     "K",
+     "AE0",
+     "S",
+     "T"
+    ]
+   ],
+   "respelling": "MAWN-ti-loo-kast",
+   "source": "espeak_ng",
+   "kind": "drug",
+   "reviewed": false
+  },
+  "moxifloxacin": {
+   "word": "moxifloxacin",
+   "ipa": "/mˈɑksɪflˌɑksəsˌɪn/",
+   "arpabet": [
+    "M",
+    "AA1",
+    "K",
+    "S",
+    "IH0",
+    "F",
+    "L",
+    "AA2",
+    "K",
+    "S",
+    "AH0",
+    "S",
+    "IH2",
+    "N"
+   ],
+   "stressless": [
+    "M",
+    "AA",
+    "K",
+    "S",
+    "IH",
+    "F",
+    "L",
+    "AA",
+    "K",
+    "S",
+    "AH",
+    "S",
+    "IH",
+    "N"
+   ],
+   "syllables": [
+    [
+     "M",
+     "AA1",
+     "K"
+    ],
+    [
+     "S",
+     "IH0",
+     "F"
+    ],
+    [
+     "L",
+     "AA2",
+     "K"
+    ],
+    [
+     "S",
+     "AH0"
+    ],
+    [
+     "S",
+     "IH2",
+     "N"
+    ]
+   ],
+   "respelling": "MAHK-sif-lahk-suh-sin",
+   "source": "espeak_ng",
+   "kind": "drug",
+   "reviewed": false
+  },
+  "mycophenolate": {
+   "word": "mycophenolate",
+   "ipa": "/mˈIkəfˌɛnəlˌAt/",
+   "arpabet": [
+    "M",
+    "AY1",
+    "K",
+    "AH0",
+    "F",
+    "EH2",
+    "N",
+    "AH0",
+    "L",
+    "EY2",
+    "T"
+   ],
+   "stressless": [
+    "M",
+    "AY",
+    "K",
+    "AH",
+    "F",
+    "EH",
+    "N",
+    "AH",
+    "L",
+    "EY",
+    "T"
+   ],
+   "syllables": [
+    [
+     "M",
+     "AY1"
+    ],
+    [
+     "K",
+     "AH0"
+    ],
+    [
+     "F",
+     "EH2"
+    ],
+    [
+     "N",
+     "AH0"
+    ],
+    [
+     "L",
+     "EY2",
+     "T"
+    ]
+   ],
+   "respelling": "MY-kuh-fe-nuh-layt",
+   "source": "espeak_ng",
+   "kind": "drug",
+   "reviewed": false
+  },
+  "mycophenolic": {
+   "word": "mycophenolic",
+   "ipa": "/mˌIkəfənˈɑlɪk/",
+   "arpabet": [
+    "M",
+    "AY2",
+    "K",
+    "AH0",
+    "F",
+    "AH0",
+    "N",
+    "AA1",
+    "L",
+    "IH0",
+    "K"
+   ],
+   "stressless": [
+    "M",
+    "AY",
+    "K",
+    "AH",
+    "F",
+    "AH",
+    "N",
+    "AA",
+    "L",
+    "IH",
+    "K"
+   ],
+   "syllables": [
+    [
+     "M",
+     "AY2"
+    ],
+    [
+     "K",
+     "AH0"
+    ],
+    [
+     "F",
+     "AH0"
+    ],
+    [
+     "N",
+     "AA1"
+    ],
+    [
+     "L",
+     "IH0",
+     "K"
+    ]
+   ],
+   "respelling": "my-kuh-fuh-NAH-lik",
+   "source": "espeak_ng",
+   "kind": "drug",
+   "reviewed": false
+  },
+  "olanzapine": {
+   "word": "olanzapine",
+   "ipa": "/ɑlˈænzəpˌIn/",
+   "arpabet": [
+    "AA0",
+    "L",
+    "AE1",
+    "N",
+    "Z",
+    "AH0",
+    "P",
+    "AY2",
+    "N"
+   ],
+   "stressless": [
+    "AA",
+    "L",
+    "AE",
+    "N",
+    "Z",
+    "AH",
+    "P",
+    "AY",
+    "N"
+   ],
+   "syllables": [
+    [
+     "AA0"
+    ],
+    [
+     "L",
+     "AE1",
+     "N"
+    ],
+    [
+     "Z",
+     "AH0"
+    ],
+    [
+     "P",
+     "AY2",
+     "N"
+    ]
+   ],
+   "respelling": "ah-LAN-zuh-pyn",
+   "source": "espeak_ng",
+   "kind": "drug",
+   "reviewed": false
+  },
+  "omega": {
+   "word": "omega",
+   "ipa": "/OmˈAɡə/",
+   "arpabet": [
+    "OW0",
+    "M",
+    "EY1",
+    "G",
+    "AH0"
+   ],
+   "stressless": [
+    "OW",
+    "M",
+    "EY",
+    "G",
+    "AH"
+   ],
+   "syllables": [
+    [
+     "OW0"
+    ],
+    [
+     "M",
+     "EY1"
+    ],
+    [
+     "G",
+     "AH0"
+    ]
+   ],
+   "respelling": "oh-MAY-guh",
+   "source": "misaki",
+   "kind": "drug",
+   "reviewed": false
+  },
+  "omeprazole": {
+   "word": "omeprazole",
+   "ipa": "/ˈOmpɹəzˌOl/",
+   "arpabet": [
+    "OW1",
+    "M",
+    "P",
+    "R",
+    "AH0",
+    "Z",
+    "OW2",
+    "L"
+   ],
+   "stressless": [
+    "OW",
+    "M",
+    "P",
+    "R",
+    "AH",
+    "Z",
+    "OW",
+    "L"
+   ],
+   "syllables": [
+    [
+     "OW1",
+     "M",
+     "P"
+    ],
+    [
+     "R",
+     "AH0"
+    ],
+    [
+     "Z",
+     "OW2",
+     "L"
+    ]
+   ],
+   "respelling": "OHMP-ruh-zohl",
+   "source": "espeak_ng",
+   "kind": "drug",
+   "reviewed": false
+  },
+  "oseltamivir": {
+   "word": "oseltamivir",
+   "ipa": "/ˈOsltəmˌɪvɪɹ/",
+   "arpabet": [
+    "OW1",
+    "S",
+    "L",
+    "T",
+    "AH0",
+    "M",
+    "IH2",
+    "V",
+    "IH0",
+    "R"
+   ],
+   "stressless": [
+    "OW",
+    "S",
+    "L",
+    "T",
+    "AH",
+    "M",
+    "IH",
+    "V",
+    "IH",
+    "R"
+   ],
+   "syllables": [
+    [
+     "OW1",
+     "S",
+     "L"
+    ],
+    [
+     "T",
+     "AH0"
+    ],
+    [
+     "M",
+     "IH2"
+    ],
+    [
+     "V",
+     "IH0",
+     "R"
+    ]
+   ],
+   "respelling": "OHSL-tuh-mi-vir",
+   "source": "espeak_ng",
+   "kind": "drug",
+   "reviewed": false
+  },
+  "oxcarbazepine": {
+   "word": "oxcarbazepine",
+   "ipa": "/ˈɑkskɑɹbˌAzpIn/",
+   "arpabet": [
+    "AA1",
+    "K",
+    "S",
+    "K",
+    "AA0",
+    "R",
+    "B",
+    "EY2",
+    "Z",
+    "P",
+    "AY0",
+    "N"
+   ],
+   "stressless": [
+    "AA",
+    "K",
+    "S",
+    "K",
+    "AA",
+    "R",
+    "B",
+    "EY",
+    "Z",
+    "P",
+    "AY",
+    "N"
+   ],
+   "syllables": [
+    [
+     "AA1",
+     "K",
+     "S"
+    ],
+    [
+     "K",
+     "AA0",
+     "R"
+    ],
+    [
+     "B",
+     "EY2",
+     "Z"
+    ],
+    [
+     "P",
+     "AY0",
+     "N"
+    ]
+   ],
+   "respelling": "AHKS-kahr-bayz-pyn",
+   "source": "espeak_ng",
+   "kind": "drug",
+   "reviewed": false
+  },
+  "pantoprazole": {
+   "word": "pantoprazole",
+   "ipa": "/pˈæntəpɹˌæzOl/",
+   "arpabet": [
+    "P",
+    "AE1",
+    "N",
+    "T",
+    "AH0",
+    "P",
+    "R",
+    "AE2",
+    "Z",
+    "OW0",
+    "L"
+   ],
+   "stressless": [
+    "P",
+    "AE",
+    "N",
+    "T",
+    "AH",
+    "P",
+    "R",
+    "AE",
+    "Z",
+    "OW",
+    "L"
+   ],
+   "syllables": [
+    [
+     "P",
+     "AE1",
+     "N"
+    ],
+    [
+     "T",
+     "AH0",
+     "P"
+    ],
+    [
+     "R",
+     "AE2"
+    ],
+    [
+     "Z",
+     "OW0",
+     "L"
+    ]
+   ],
+   "respelling": "PAN-tuhp-ra-zohl",
+   "source": "espeak_ng",
+   "kind": "drug",
+   "reviewed": false
+  },
+  "phenytoin": {
+   "word": "phenytoin",
+   "ipa": "/fˈɛnətˌOən/",
+   "arpabet": [
+    "F",
+    "EH1",
+    "N",
+    "AH0",
+    "T",
+    "OW2",
+    "AH0",
+    "N"
+   ],
+   "stressless": [
+    "F",
+    "EH",
+    "N",
+    "AH",
+    "T",
+    "OW",
+    "AH",
+    "N"
+   ],
+   "syllables": [
+    [
+     "F",
+     "EH1"
+    ],
+    [
+     "N",
+     "AH0"
+    ],
+    [
+     "T",
+     "OW2"
+    ],
+    [
+     "AH0",
+     "N"
+    ]
+   ],
+   "respelling": "FE-nuh-toh-uhn",
+   "source": "misaki",
+   "kind": "drug",
+   "reviewed": false
+  },
+  "pioglitazone": {
+   "word": "pioglitazone",
+   "ipa": "/pɪˈɑɡlɪtˌæzOn/",
+   "arpabet": [
+    "P",
+    "IH0",
+    "AA1",
+    "G",
+    "L",
+    "IH0",
+    "T",
+    "AE2",
+    "Z",
+    "OW0",
+    "N"
+   ],
+   "stressless": [
+    "P",
+    "IH",
+    "AA",
+    "G",
+    "L",
+    "IH",
+    "T",
+    "AE",
+    "Z",
+    "OW",
+    "N"
+   ],
+   "syllables": [
+    [
+     "P",
+     "IH0"
+    ],
+    [
+     "AA1",
+     "G"
+    ],
+    [
+     "L",
+     "IH0"
+    ],
+    [
+     "T",
+     "AE2"
+    ],
+    [
+     "Z",
+     "OW0",
+     "N"
+    ]
+   ],
+   "respelling": "pi-AHG-li-ta-zohn",
+   "source": "espeak_ng",
+   "kind": "drug",
+   "reviewed": false
+  },
+  "pirfenidone": {
+   "word": "pirfenidone",
+   "ipa": "/pˈɜɹfənˌɪdOn/",
+   "arpabet": [
+    "P",
+    "ER1",
+    "F",
+    "AH0",
+    "N",
+    "IH2",
+    "D",
+    "OW0",
+    "N"
+   ],
+   "stressless": [
+    "P",
+    "ER",
+    "F",
+    "AH",
+    "N",
+    "IH",
+    "D",
+    "OW",
+    "N"
+   ],
+   "syllables": [
+    [
+     "P",
+     "ER1"
+    ],
+    [
+     "F",
+     "AH0"
+    ],
+    [
+     "N",
+     "IH2"
+    ],
+    [
+     "D",
+     "OW0",
+     "N"
+    ]
+   ],
+   "respelling": "PER-fuh-ni-dohn",
+   "source": "espeak_ng",
+   "kind": "drug",
+   "reviewed": false
+  },
+  "pramipexole": {
+   "word": "pramipexole",
+   "ipa": "/pɹˈæmIpksˌOl/",
+   "arpabet": [
+    "P",
+    "R",
+    "AE1",
+    "M",
+    "AY0",
+    "P",
+    "K",
+    "S",
+    "OW2",
+    "L"
+   ],
+   "stressless": [
+    "P",
+    "R",
+    "AE",
+    "M",
+    "AY",
+    "P",
+    "K",
+    "S",
+    "OW",
+    "L"
+   ],
+   "syllables": [
+    [
+     "P",
+     "R",
+     "AE1"
+    ],
+    [
+     "M",
+     "AY0",
+     "P",
+     "K"
+    ],
+    [
+     "S",
+     "OW2",
+     "L"
+    ]
+   ],
+   "respelling": "PRA-mypk-sohl",
+   "source": "espeak_ng",
+   "kind": "drug",
+   "reviewed": false
+  },
+  "pregabalin": {
+   "word": "pregabalin",
+   "ipa": "/pɹɪɡˈæbəlˌɪn/",
+   "arpabet": [
+    "P",
+    "R",
+    "IH0",
+    "G",
+    "AE1",
+    "B",
+    "AH0",
+    "L",
+    "IH2",
+    "N"
+   ],
+   "stressless": [
+    "P",
+    "R",
+    "IH",
+    "G",
+    "AE",
+    "B",
+    "AH",
+    "L",
+    "IH",
+    "N"
+   ],
+   "syllables": [
+    [
+     "P",
+     "R",
+     "IH0"
+    ],
+    [
+     "G",
+     "AE1"
+    ],
+    [
+     "B",
+     "AH0"
+    ],
+    [
+     "L",
+     "IH2",
+     "N"
+    ]
+   ],
+   "respelling": "pri-GA-buh-lin",
+   "source": "espeak_ng",
+   "kind": "drug",
+   "reviewed": false
+  },
+  "primidone": {
+   "word": "primidone",
+   "ipa": "/pɹˈɪmɪdˌOn/",
+   "arpabet": [
+    "P",
+    "R",
+    "IH1",
+    "M",
+    "IH0",
+    "D",
+    "OW2",
+    "N"
+   ],
+   "stressless": [
+    "P",
+    "R",
+    "IH",
+    "M",
+    "IH",
+    "D",
+    "OW",
+    "N"
+   ],
+   "syllables": [
+    [
+     "P",
+     "R",
+     "IH1"
+    ],
+    [
+     "M",
+     "IH0"
+    ],
+    [
+     "D",
+     "OW2",
+     "N"
+    ]
+   ],
+   "respelling": "PRI-mi-dohn",
+   "source": "espeak_ng",
+   "kind": "drug",
+   "reviewed": false
+  },
+  "rabeprazole": {
+   "word": "rabeprazole",
+   "ipa": "/ɹˈAbpɹəzˌOl/",
+   "arpabet": [
+    "R",
+    "EY1",
+    "B",
+    "P",
+    "R",
+    "AH0",
+    "Z",
+    "OW2",
+    "L"
+   ],
+   "stressless": [
+    "R",
+    "EY",
+    "B",
+    "P",
+    "R",
+    "AH",
+    "Z",
+    "OW",
+    "L"
+   ],
+   "syllables": [
+    [
+     "R",
+     "EY1",
+     "B",
+     "P"
+    ],
+    [
+     "R",
+     "AH0"
+    ],
+    [
+     "Z",
+     "OW2",
+     "L"
+    ]
+   ],
+   "respelling": "RAYBP-ruh-zohl",
+   "source": "espeak_ng",
+   "kind": "drug",
+   "reviewed": false
+  },
+  "raloxifene": {
+   "word": "raloxifene",
+   "ipa": "/ɹælˈɑksəfˌin/",
+   "arpabet": [
+    "R",
+    "AE0",
+    "L",
+    "AA1",
+    "K",
+    "S",
+    "AH0",
+    "F",
+    "IY2",
+    "N"
+   ],
+   "stressless": [
+    "R",
+    "AE",
+    "L",
+    "AA",
+    "K",
+    "S",
+    "AH",
+    "F",
+    "IY",
+    "N"
+   ],
+   "syllables": [
+    [
+     "R",
+     "AE0"
+    ],
+    [
+     "L",
+     "AA1",
+     "K"
+    ],
+    [
+     "S",
+     "AH0"
+    ],
+    [
+     "F",
+     "IY2",
+     "N"
+    ]
+   ],
+   "respelling": "ra-LAHK-suh-feen",
+   "source": "misaki",
+   "kind": "drug",
+   "reviewed": false
+  },
+  "ramelteon": {
+   "word": "ramelteon",
+   "ipa": "/ɹˈAmltiən/",
+   "arpabet": [
+    "R",
+    "EY1",
+    "M",
+    "L",
+    "T",
+    "IY0",
+    "AH0",
+    "N"
+   ],
+   "stressless": [
+    "R",
+    "EY",
+    "M",
+    "L",
+    "T",
+    "IY",
+    "AH",
+    "N"
+   ],
+   "syllables": [
+    [
+     "R",
+     "EY1",
+     "M",
+     "L"
+    ],
+    [
+     "T",
+     "IY0"
+    ],
+    [
+     "AH0",
+     "N"
+    ]
+   ],
+   "respelling": "RAYML-tee-uhn",
+   "source": "espeak_ng",
+   "kind": "drug",
+   "reviewed": false
+  },
+  "ranolazine": {
+   "word": "ranolazine",
+   "ipa": "/ɹˈænəlˌæzin/",
+   "arpabet": [
+    "R",
+    "AE1",
+    "N",
+    "AH0",
+    "L",
+    "AE2",
+    "Z",
+    "IY0",
+    "N"
+   ],
+   "stressless": [
+    "R",
+    "AE",
+    "N",
+    "AH",
+    "L",
+    "AE",
+    "Z",
+    "IY",
+    "N"
+   ],
+   "syllables": [
+    [
+     "R",
+     "AE1"
+    ],
+    [
+     "N",
+     "AH0"
+    ],
+    [
+     "L",
+     "AE2"
+    ],
+    [
+     "Z",
+     "IY0",
+     "N"
+    ]
+   ],
+   "respelling": "RA-nuh-la-zeen",
+   "source": "espeak_ng",
+   "kind": "drug",
+   "reviewed": false
+  },
+  "rizatriptan": {
+   "word": "rizatriptan",
+   "ipa": "/ɹˈɪzətɹˌɪptən/",
+   "arpabet": [
+    "R",
+    "IH1",
+    "Z",
+    "AH0",
+    "T",
+    "R",
+    "IH2",
+    "P",
+    "T",
+    "AH0",
+    "N"
+   ],
+   "stressless": [
+    "R",
+    "IH",
+    "Z",
+    "AH",
+    "T",
+    "R",
+    "IH",
+    "P",
+    "T",
+    "AH",
+    "N"
+   ],
+   "syllables": [
+    [
+     "R",
+     "IH1"
+    ],
+    [
+     "Z",
+     "AH0",
+     "T"
+    ],
+    [
+     "R",
+     "IH2",
+     "P"
+    ],
+    [
+     "T",
+     "AH0",
+     "N"
+    ]
+   ],
+   "respelling": "RI-zuht-rip-tuhn",
+   "source": "espeak_ng",
+   "kind": "drug",
+   "reviewed": false
+  },
+  "ropinirole": {
+   "word": "ropinirole",
+   "ipa": "/ɹəpˈɪnɪɹˌOl/",
+   "arpabet": [
+    "R",
+    "AH0",
+    "P",
+    "IH1",
+    "N",
+    "IH0",
+    "R",
+    "OW2",
+    "L"
+   ],
+   "stressless": [
+    "R",
+    "AH",
+    "P",
+    "IH",
+    "N",
+    "IH",
+    "R",
+    "OW",
+    "L"
+   ],
+   "syllables": [
+    [
+     "R",
+     "AH0"
+    ],
+    [
+     "P",
+     "IH1"
+    ],
+    [
+     "N",
+     "IH0"
+    ],
+    [
+     "R",
+     "OW2",
+     "L"
+    ]
+   ],
+   "respelling": "ruh-PI-ni-rohl",
+   "source": "espeak_ng",
+   "kind": "drug",
+   "reviewed": false
+  },
+  "rosuvastatin": {
+   "word": "rosuvastatin",
+   "ipa": "/ɹˈɑsuvˌæstətˌɪn/",
+   "arpabet": [
+    "R",
+    "AA1",
+    "S",
+    "UW0",
+    "V",
+    "AE2",
+    "S",
+    "T",
+    "AH0",
+    "T",
+    "IH2",
+    "N"
+   ],
+   "stressless": [
+    "R",
+    "AA",
+    "S",
+    "UW",
+    "V",
+    "AE",
+    "S",
+    "T",
+    "AH",
+    "T",
+    "IH",
+    "N"
+   ],
+   "syllables": [
+    [
+     "R",
+     "AA1"
+    ],
+    [
+     "S",
+     "UW0"
+    ],
+    [
+     "V",
+     "AE2",
+     "S"
+    ],
+    [
+     "T",
+     "AH0"
+    ],
+    [
+     "T",
+     "IH2",
+     "N"
+    ]
+   ],
+   "respelling": "RAH-soo-vas-tuh-tin",
+   "source": "espeak_ng",
+   "kind": "drug",
+   "reviewed": false
+  },
+  "sacubitril": {
+   "word": "sacubitril",
+   "ipa": "/sˈækjubˌɪtɹᵊl/",
+   "arpabet": [
+    "S",
+    "AE1",
+    "K",
+    "Y",
+    "UW0",
+    "B",
+    "IH2",
+    "T",
+    "R",
+    "AH0",
+    "L"
+   ],
+   "stressless": [
+    "S",
+    "AE",
+    "K",
+    "Y",
+    "UW",
+    "B",
+    "IH",
+    "T",
+    "R",
+    "AH",
+    "L"
+   ],
+   "syllables": [
+    [
+     "S",
+     "AE1",
+     "K"
+    ],
+    [
+     "Y",
+     "UW0"
+    ],
+    [
+     "B",
+     "IH2",
+     "T"
+    ],
+    [
+     "R",
+     "AH0",
+     "L"
+    ]
+   ],
+   "respelling": "SAK-yoo-bit-ruhl",
+   "source": "espeak_ng",
+   "kind": "drug",
+   "reviewed": false
+  },
+  "sertraline": {
+   "word": "sertraline",
+   "ipa": "/sˈɜɹtɹəlˌIn/",
+   "arpabet": [
+    "S",
+    "ER1",
+    "T",
+    "R",
+    "AH0",
+    "L",
+    "AY2",
+    "N"
+   ],
+   "stressless": [
+    "S",
+    "ER",
+    "T",
+    "R",
+    "AH",
+    "L",
+    "AY",
+    "N"
+   ],
+   "syllables": [
+    [
+     "S",
+     "ER1",
+     "T"
+    ],
+    [
+     "R",
+     "AH0"
+    ],
+    [
+     "L",
+     "AY2",
+     "N"
+    ]
+   ],
+   "respelling": "SERT-ruh-lyn",
+   "source": "espeak_ng",
+   "kind": "drug",
+   "reviewed": false
+  },
+  "sildenafil": {
+   "word": "sildenafil",
+   "ipa": "/sˌɪldˈɛnəfəl/",
+   "arpabet": [
+    "S",
+    "IH2",
+    "L",
+    "D",
+    "EH1",
+    "N",
+    "AH0",
+    "F",
+    "AH0",
+    "L"
+   ],
+   "stressless": [
+    "S",
+    "IH",
+    "L",
+    "D",
+    "EH",
+    "N",
+    "AH",
+    "F",
+    "AH",
+    "L"
+   ],
+   "syllables": [
+    [
+     "S",
+     "IH2",
+     "L"
+    ],
+    [
+     "D",
+     "EH1"
+    ],
+    [
+     "N",
+     "AH0"
+    ],
+    [
+     "F",
+     "AH0",
+     "L"
+    ]
+   ],
+   "respelling": "sil-DE-nuh-fuhl",
+   "source": "misaki",
+   "kind": "drug",
+   "reviewed": false
+  },
+  "simvastatin": {
+   "word": "simvastatin",
+   "ipa": "/sˈɪmvəstˌætɪn/",
+   "arpabet": [
+    "S",
+    "IH1",
+    "M",
+    "V",
+    "AH0",
+    "S",
+    "T",
+    "AE2",
+    "T",
+    "IH0",
+    "N"
+   ],
+   "stressless": [
+    "S",
+    "IH",
+    "M",
+    "V",
+    "AH",
+    "S",
+    "T",
+    "AE",
+    "T",
+    "IH",
+    "N"
+   ],
+   "syllables": [
+    [
+     "S",
+     "IH1",
+     "M"
+    ],
+    [
+     "V",
+     "AH0",
+     "S"
+    ],
+    [
+     "T",
+     "AE2"
+    ],
+    [
+     "T",
+     "IH0",
+     "N"
+    ]
+   ],
+   "respelling": "SIM-vuhs-ta-tin",
+   "source": "espeak_ng",
+   "kind": "drug",
+   "reviewed": false
+  },
+  "sirolimus": {
+   "word": "sirolimus",
+   "ipa": "/sˈɪɹəlˌɪməs/",
+   "arpabet": [
+    "S",
+    "IH1",
+    "R",
+    "AH0",
+    "L",
+    "IH2",
+    "M",
+    "AH0",
+    "S"
+   ],
+   "stressless": [
+    "S",
+    "IH",
+    "R",
+    "AH",
+    "L",
+    "IH",
+    "M",
+    "AH",
+    "S"
+   ],
+   "syllables": [
+    [
+     "S",
+     "IH1"
+    ],
+    [
+     "R",
+     "AH0"
+    ],
+    [
+     "L",
+     "IH2"
+    ],
+    [
+     "M",
+     "AH0",
+     "S"
+    ]
+   ],
+   "respelling": "SI-ruh-li-muhs",
+   "source": "espeak_ng",
+   "kind": "drug",
+   "reviewed": false
+  },
+  "sumatriptan": {
+   "word": "sumatriptan",
+   "ipa": "/sˌumətɹˈɪptˌæn/",
+   "arpabet": [
+    "S",
+    "UW2",
+    "M",
+    "AH0",
+    "T",
+    "R",
+    "IH1",
+    "P",
+    "T",
+    "AE2",
+    "N"
+   ],
+   "stressless": [
+    "S",
+    "UW",
+    "M",
+    "AH",
+    "T",
+    "R",
+    "IH",
+    "P",
+    "T",
+    "AE",
+    "N"
+   ],
+   "syllables": [
+    [
+     "S",
+     "UW2"
+    ],
+    [
+     "M",
+     "AH0",
+     "T"
+    ],
+    [
+     "R",
+     "IH1",
+     "P"
+    ],
+    [
+     "T",
+     "AE2",
+     "N"
+    ]
+   ],
+   "respelling": "soo-muht-RIP-tan",
+   "source": "misaki",
+   "kind": "drug",
+   "reviewed": false
+  },
+  "tacrolimus": {
+   "word": "tacrolimus",
+   "ipa": "/tˈækɹəlˌɪməs/",
+   "arpabet": [
+    "T",
+    "AE1",
+    "K",
+    "R",
+    "AH0",
+    "L",
+    "IH2",
+    "M",
+    "AH0",
+    "S"
+   ],
+   "stressless": [
+    "T",
+    "AE",
+    "K",
+    "R",
+    "AH",
+    "L",
+    "IH",
+    "M",
+    "AH",
+    "S"
+   ],
+   "syllables": [
+    [
+     "T",
+     "AE1",
+     "K"
+    ],
+    [
+     "R",
+     "AH0"
+    ],
+    [
+     "L",
+     "IH2"
+    ],
+    [
+     "M",
+     "AH0",
+     "S"
+    ]
+   ],
+   "respelling": "TAK-ruh-li-muhs",
+   "source": "espeak_ng",
+   "kind": "drug",
+   "reviewed": false
+  },
+  "tadalafil": {
+   "word": "tadalafil",
+   "ipa": "/tˈædəlˌæfɪl/",
+   "arpabet": [
+    "T",
+    "AE1",
+    "D",
+    "AH0",
+    "L",
+    "AE2",
+    "F",
+    "IH0",
+    "L"
+   ],
+   "stressless": [
+    "T",
+    "AE",
+    "D",
+    "AH",
+    "L",
+    "AE",
+    "F",
+    "IH",
+    "L"
+   ],
+   "syllables": [
+    [
+     "T",
+     "AE1"
+    ],
+    [
+     "D",
+     "AH0"
+    ],
+    [
+     "L",
+     "AE2"
+    ],
+    [
+     "F",
+     "IH0",
+     "L"
+    ]
+   ],
+   "respelling": "TA-duh-la-fil",
+   "source": "espeak_ng",
+   "kind": "drug",
+   "reviewed": false
+  },
+  "telmisartan": {
+   "word": "telmisartan",
+   "ipa": "/tˈɛlmɪsˌɑɹtən/",
+   "arpabet": [
+    "T",
+    "EH1",
+    "L",
+    "M",
+    "IH0",
+    "S",
+    "AA2",
+    "R",
+    "T",
+    "AH0",
+    "N"
+   ],
+   "stressless": [
+    "T",
+    "EH",
+    "L",
+    "M",
+    "IH",
+    "S",
+    "AA",
+    "R",
+    "T",
+    "AH",
+    "N"
+   ],
+   "syllables": [
+    [
+     "T",
+     "EH1",
+     "L"
+    ],
+    [
+     "M",
+     "IH0"
+    ],
+    [
+     "S",
+     "AA2",
+     "R"
+    ],
+    [
+     "T",
+     "AH0",
+     "N"
+    ]
+   ],
+   "respelling": "TEL-mi-sahr-tuhn",
+   "source": "espeak_ng",
+   "kind": "drug",
+   "reviewed": false
+  },
+  "temazepam": {
+   "word": "temazepam",
+   "ipa": "/tˈɛmAzpˌæm/",
+   "arpabet": [
+    "T",
+    "EH1",
+    "M",
+    "EY0",
+    "Z",
+    "P",
+    "AE2",
+    "M"
+   ],
+   "stressless": [
+    "T",
+    "EH",
+    "M",
+    "EY",
+    "Z",
+    "P",
+    "AE",
+    "M"
+   ],
+   "syllables": [
+    [
+     "T",
+     "EH1"
+    ],
+    [
+     "M",
+     "EY0",
+     "Z"
+    ],
+    [
+     "P",
+     "AE2",
+     "M"
+    ]
+   ],
+   "respelling": "TE-mayz-pam",
+   "source": "espeak_ng",
+   "kind": "drug",
+   "reviewed": false
+  },
+  "tenofovir": {
+   "word": "tenofovir",
+   "ipa": "/tˈɛnəfˌɑvɪɹ/",
+   "arpabet": [
+    "T",
+    "EH1",
+    "N",
+    "AH0",
+    "F",
+    "AA2",
+    "V",
+    "IH0",
+    "R"
+   ],
+   "stressless": [
+    "T",
+    "EH",
+    "N",
+    "AH",
+    "F",
+    "AA",
+    "V",
+    "IH",
+    "R"
+   ],
+   "syllables": [
+    [
+     "T",
+     "EH1"
+    ],
+    [
+     "N",
+     "AH0"
+    ],
+    [
+     "F",
+     "AA2"
+    ],
+    [
+     "V",
+     "IH0",
+     "R"
+    ]
+   ],
+   "respelling": "TE-nuh-fah-vir",
+   "source": "espeak_ng",
+   "kind": "drug",
+   "reviewed": false
+  },
+  "terbinafine": {
+   "word": "terbinafine",
+   "ipa": "/tˈɜɹbɪnˌæfIn/",
+   "arpabet": [
+    "T",
+    "ER1",
+    "B",
+    "IH0",
+    "N",
+    "AE2",
+    "F",
+    "AY0",
+    "N"
+   ],
+   "stressless": [
+    "T",
+    "ER",
+    "B",
+    "IH",
+    "N",
+    "AE",
+    "F",
+    "AY",
+    "N"
+   ],
+   "syllables": [
+    [
+     "T",
+     "ER1"
+    ],
+    [
+     "B",
+     "IH0"
+    ],
+    [
+     "N",
+     "AE2"
+    ],
+    [
+     "F",
+     "AY0",
+     "N"
+    ]
+   ],
+   "respelling": "TER-bi-na-fyn",
+   "source": "espeak_ng",
+   "kind": "drug",
+   "reviewed": false
+  },
+  "ticagrelor": {
+   "word": "ticagrelor",
+   "ipa": "/tˈɪkəɡɹˌɛləɹ/",
+   "arpabet": [
+    "T",
+    "IH1",
+    "K",
+    "AH0",
+    "G",
+    "R",
+    "EH2",
+    "L",
+    "AH0",
+    "R"
+   ],
+   "stressless": [
+    "T",
+    "IH",
+    "K",
+    "AH",
+    "G",
+    "R",
+    "EH",
+    "L",
+    "AH",
+    "R"
+   ],
+   "syllables": [
+    [
+     "T",
+     "IH1"
+    ],
+    [
+     "K",
+     "AH0",
+     "G"
+    ],
+    [
+     "R",
+     "EH2"
+    ],
+    [
+     "L",
+     "AH0",
+     "R"
+    ]
+   ],
+   "respelling": "TI-kuhg-re-luhr",
+   "source": "espeak_ng",
+   "kind": "drug",
+   "reviewed": false
+  },
+  "tofacitinib": {
+   "word": "tofacitinib",
+   "ipa": "/tˈɑfəsˌɪtɪnˌɪb/",
+   "arpabet": [
+    "T",
+    "AA1",
+    "F",
+    "AH0",
+    "S",
+    "IH2",
+    "T",
+    "IH0",
+    "N",
+    "IH2",
+    "B"
+   ],
+   "stressless": [
+    "T",
+    "AA",
+    "F",
+    "AH",
+    "S",
+    "IH",
+    "T",
+    "IH",
+    "N",
+    "IH",
+    "B"
+   ],
+   "syllables": [
+    [
+     "T",
+     "AA1"
+    ],
+    [
+     "F",
+     "AH0"
+    ],
+    [
+     "S",
+     "IH2"
+    ],
+    [
+     "T",
+     "IH0"
+    ],
+    [
+     "N",
+     "IH2",
+     "B"
+    ]
+   ],
+   "respelling": "TAH-fuh-si-ti-nib",
+   "source": "espeak_ng",
+   "kind": "drug",
+   "reviewed": false
+  },
+  "topiramate": {
+   "word": "topiramate",
+   "ipa": "/tˈɑpəɹɹˌæmAt/",
+   "arpabet": [
+    "T",
+    "AA1",
+    "P",
+    "AH0",
+    "R",
+    "R",
+    "AE2",
+    "M",
+    "EY0",
+    "T"
+   ],
+   "stressless": [
+    "T",
+    "AA",
+    "P",
+    "AH",
+    "R",
+    "R",
+    "AE",
+    "M",
+    "EY",
+    "T"
+   ],
+   "syllables": [
+    [
+     "T",
+     "AA1"
+    ],
+    [
+     "P",
+     "AH0",
+     "R"
+    ],
+    [
+     "R",
+     "AE2"
+    ],
+    [
+     "M",
+     "EY0",
+     "T"
+    ]
+   ],
+   "respelling": "TAH-puhr-ra-mayt",
+   "source": "espeak_ng",
+   "kind": "drug",
+   "reviewed": false
+  },
+  "trazodone": {
+   "word": "trazodone",
+   "ipa": "/tɹˈæzədˌOn/",
+   "arpabet": [
+    "T",
+    "R",
+    "AE1",
+    "Z",
+    "AH0",
+    "D",
+    "OW2",
+    "N"
+   ],
+   "stressless": [
+    "T",
+    "R",
+    "AE",
+    "Z",
+    "AH",
+    "D",
+    "OW",
+    "N"
+   ],
+   "syllables": [
+    [
+     "T",
+     "R",
+     "AE1"
+    ],
+    [
+     "Z",
+     "AH0"
+    ],
+    [
+     "D",
+     "OW2",
+     "N"
+    ]
+   ],
+   "respelling": "TRA-zuh-dohn",
+   "source": "espeak_ng",
+   "kind": "drug",
+   "reviewed": false
+  },
+  "trospium": {
+   "word": "trospium",
+   "ipa": "/tɹˈɑspiəm/",
+   "arpabet": [
+    "T",
+    "R",
+    "AA1",
+    "S",
+    "P",
+    "IY0",
+    "AH0",
+    "M"
+   ],
+   "stressless": [
+    "T",
+    "R",
+    "AA",
+    "S",
+    "P",
+    "IY",
+    "AH",
+    "M"
+   ],
+   "syllables": [
+    [
+     "T",
+     "R",
+     "AA1",
+     "S"
+    ],
+    [
+     "P",
+     "IY0"
+    ],
+    [
+     "AH0",
+     "M"
+    ]
+   ],
+   "respelling": "TRAHS-pee-uhm",
+   "source": "espeak_ng",
+   "kind": "drug",
+   "reviewed": false
+  },
+  "valacyclovir": {
+   "word": "valacyclovir",
+   "ipa": "/vˈæləsˌIkləvˌɪɹ/",
+   "arpabet": [
+    "V",
+    "AE1",
+    "L",
+    "AH0",
+    "S",
+    "AY2",
+    "K",
+    "L",
+    "AH0",
+    "V",
+    "IH2",
+    "R"
+   ],
+   "stressless": [
+    "V",
+    "AE",
+    "L",
+    "AH",
+    "S",
+    "AY",
+    "K",
+    "L",
+    "AH",
+    "V",
+    "IH",
+    "R"
+   ],
+   "syllables": [
+    [
+     "V",
+     "AE1"
+    ],
+    [
+     "L",
+     "AH0"
+    ],
+    [
+     "S",
+     "AY2",
+     "K"
+    ],
+    [
+     "L",
+     "AH0"
+    ],
+    [
+     "V",
+     "IH2",
+     "R"
+    ]
+   ],
+   "respelling": "VA-luh-syk-luh-vir",
+   "source": "espeak_ng",
+   "kind": "drug",
+   "reviewed": false
+  },
+  "valproic": {
+   "word": "valproic",
+   "ipa": "/vælpɹˈOɪk/",
+   "arpabet": [
+    "V",
+    "AE0",
+    "L",
+    "P",
+    "R",
+    "OW1",
+    "IH0",
+    "K"
+   ],
+   "stressless": [
+    "V",
+    "AE",
+    "L",
+    "P",
+    "R",
+    "OW",
+    "IH",
+    "K"
+   ],
+   "syllables": [
+    [
+     "V",
+     "AE0",
+     "L",
+     "P"
+    ],
+    [
+     "R",
+     "OW1"
+    ],
+    [
+     "IH0",
+     "K"
+    ]
+   ],
+   "respelling": "valp-ROH-ik",
+   "source": "espeak_ng",
+   "kind": "drug",
+   "reviewed": false
+  },
+  "valsartan": {
+   "word": "valsartan",
+   "ipa": "/vˈælsɑɹtən/",
+   "arpabet": [
+    "V",
+    "AE1",
+    "L",
+    "S",
+    "AA0",
+    "R",
+    "T",
+    "AH0",
+    "N"
+   ],
+   "stressless": [
+    "V",
+    "AE",
+    "L",
+    "S",
+    "AA",
+    "R",
+    "T",
+    "AH",
+    "N"
+   ],
+   "syllables": [
+    [
+     "V",
+     "AE1",
+     "L"
+    ],
+    [
+     "S",
+     "AA0",
+     "R"
+    ],
+    [
+     "T",
+     "AH0",
+     "N"
+    ]
+   ],
+   "respelling": "VAL-sahr-tuhn",
+   "source": "espeak_ng",
+   "kind": "drug",
+   "reviewed": false
+  },
+  "varenicline": {
+   "word": "varenicline",
+   "ipa": "/vˈæɹənˌɪklIn/",
+   "arpabet": [
+    "V",
+    "AE1",
+    "R",
+    "AH0",
+    "N",
+    "IH2",
+    "K",
+    "L",
+    "AY0",
+    "N"
+   ],
+   "stressless": [
+    "V",
+    "AE",
+    "R",
+    "AH",
+    "N",
+    "IH",
+    "K",
+    "L",
+    "AY",
+    "N"
+   ],
+   "syllables": [
+    [
+     "V",
+     "AE1"
+    ],
+    [
+     "R",
+     "AH0"
+    ],
+    [
+     "N",
+     "IH2",
+     "K"
+    ],
+    [
+     "L",
+     "AY0",
+     "N"
+    ]
+   ],
+   "respelling": "VA-ruh-nik-lyn",
+   "source": "espeak_ng",
+   "kind": "drug",
+   "reviewed": false
+  },
+  "venlafaxine": {
+   "word": "venlafaxine",
+   "ipa": "/vˈɛnləfˌæksIn/",
+   "arpabet": [
+    "V",
+    "EH1",
+    "N",
+    "L",
+    "AH0",
+    "F",
+    "AE2",
+    "K",
+    "S",
+    "AY0",
+    "N"
+   ],
+   "stressless": [
+    "V",
+    "EH",
+    "N",
+    "L",
+    "AH",
+    "F",
+    "AE",
+    "K",
+    "S",
+    "AY",
+    "N"
+   ],
+   "syllables": [
+    [
+     "V",
+     "EH1",
+     "N"
+    ],
+    [
+     "L",
+     "AH0"
+    ],
+    [
+     "F",
+     "AE2",
+     "K"
+    ],
+    [
+     "S",
+     "AY0",
+     "N"
+    ]
+   ],
+   "respelling": "VEN-luh-fak-syn",
+   "source": "espeak_ng",
+   "kind": "drug",
+   "reviewed": false
+  },
+  "vigabatrin": {
+   "word": "vigabatrin",
+   "ipa": "/vˈɪɡəbˌætɹɪn/",
+   "arpabet": [
+    "V",
+    "IH1",
+    "G",
+    "AH0",
+    "B",
+    "AE2",
+    "T",
+    "R",
+    "IH0",
+    "N"
+   ],
+   "stressless": [
+    "V",
+    "IH",
+    "G",
+    "AH",
+    "B",
+    "AE",
+    "T",
+    "R",
+    "IH",
+    "N"
+   ],
+   "syllables": [
+    [
+     "V",
+     "IH1"
+    ],
+    [
+     "G",
+     "AH0"
+    ],
+    [
+     "B",
+     "AE2",
+     "T"
+    ],
+    [
+     "R",
+     "IH0",
+     "N"
+    ]
+   ],
+   "respelling": "VI-guh-bat-rin",
+   "source": "espeak_ng",
+   "kind": "drug",
+   "reviewed": false
+  },
+  "warfarin": {
+   "word": "warfarin",
+   "ipa": "/wˈɔɹfəɹən/",
+   "arpabet": [
+    "W",
+    "AO1",
+    "R",
+    "F",
+    "AH0",
+    "R",
+    "AH0",
+    "N"
+   ],
+   "stressless": [
+    "W",
+    "AO",
+    "R",
+    "F",
+    "AH",
+    "R",
+    "AH",
+    "N"
+   ],
+   "syllables": [
+    [
+     "W",
+     "AO1",
+     "R"
+    ],
+    [
+     "F",
+     "AH0"
+    ],
+    [
+     "R",
+     "AH0",
+     "N"
+    ]
+   ],
+   "respelling": "WAWR-fuh-ruhn",
+   "source": "misaki",
+   "kind": "drug",
+   "reviewed": false
+  },
+  "zolpidem": {
+   "word": "zolpidem",
+   "ipa": "/zˈɑlpIdəm/",
+   "arpabet": [
+    "Z",
+    "AA1",
+    "L",
+    "P",
+    "AY0",
+    "D",
+    "AH0",
+    "M"
+   ],
+   "stressless": [
+    "Z",
+    "AA",
+    "L",
+    "P",
+    "AY",
+    "D",
+    "AH",
+    "M"
+   ],
+   "syllables": [
+    [
+     "Z",
+     "AA1",
+     "L"
+    ],
+    [
+     "P",
+     "AY0"
+    ],
+    [
+     "D",
+     "AH0",
+     "M"
+    ]
+   ],
+   "respelling": "ZAHL-py-duhm",
+   "source": "espeak_ng",
+   "kind": "drug",
+   "reviewed": false
+  },
+  "zonisamide": {
+   "word": "zonisamide",
+   "ipa": "/zˈɑnɪsˌæmId/",
+   "arpabet": [
+    "Z",
+    "AA1",
+    "N",
+    "IH0",
+    "S",
+    "AE2",
+    "M",
+    "AY0",
+    "D"
+   ],
+   "stressless": [
+    "Z",
+    "AA",
+    "N",
+    "IH",
+    "S",
+    "AE",
+    "M",
+    "AY",
+    "D"
+   ],
+   "syllables": [
+    [
+     "Z",
+     "AA1"
+    ],
+    [
+     "N",
+     "IH0"
+    ],
+    [
+     "S",
+     "AE2"
+    ],
+    [
+     "M",
+     "AY0",
+     "D"
+    ]
+   ],
+   "respelling": "ZAH-ni-sa-myd",
+   "source": "espeak_ng",
+   "kind": "drug",
+   "reviewed": false
+  }
+ }
+}

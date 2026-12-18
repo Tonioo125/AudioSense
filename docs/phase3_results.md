@@ -2,6 +2,8 @@
 
 Measured by `AudioSense.ipynb`, part "Phase 3" (seed 1234). Raw outputs are in the git-ignored `results/phase3_retrieval_eval` folder.
 
+> **Update 2026-12-19: re-run on 300 medicines.** The knowledge base now has **3,877 passages from 300 leaflets** (side effects 1,307; most important 1,051; what it is 761; storage 331; who should not take it 330; missed dose 97). Side-effects headings that PlainPairs files under `what_is` are now labelled `side_effects`. Recall@3 on the held-out half (section n=111 / fact n=991 / fact + topic): bge-small-en-v1.5 (used) 82.9 / 66.9 / 73.1 %; all-MiniLM-L6-v2 80.2 / 71.6 / 80.0 %; BM25 62.2 / 27.9 / 44.9 %. With 300 medicines MiniLM is better on fact questions; the configured model was chosen on 50 and has not been re-chosen. The tables below are the 50-medicine run; full new table in [results_summary.md](results_summary.md).
+
 ## Knowledge base
 
 864 passages from 50 leaflets, at most 80 words each (missed-dose passages are kept whole and may be longer).

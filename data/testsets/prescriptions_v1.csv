@@ -106,243 +106,243 @@ h104,hand,style:eu,Fluconazole 150 mg s.d.d. cap I,fluconazole,150,mg,1,,capsule
 h105,hand,style:eu,Lamotrigine 50 mg q.d.d 1 tab,lamotrigine,50,mg,1,,tablet,tablet,,4,1,day,none,0,,
 h106,hand,style:eu,Aripiprazole 5 mg 1 dd 1 o.m,aripiprazole,5,mg,1,,,,,1,1,day,morning,0,,
 h107,hand,style:eu,Sertraline 50 mg 1 dd,sertraline,50,mg,,,,,,1,1,day,none,0,,
-g001,generated,grammar:us,Mycophenolate Mofetil 500 mg 1/2 tab po tid a.c..,mycophenolate mofetil,500,mg,0.5,,tablet,tablet,oral,3,1,day,before_meal,0,,
-g002,generated,grammar:eu,TEMAZEPAM 10 MG S.D.D. 1 - 2 TAB. H.S S.N.S 7 DAYS,temazepam,10,mg,1,2,tablet,tablet,,1,1,day,bedtime,1,7,day
-g003,generated,grammar:us,Pantoprazole 25 mg ii tab p.o. bid with food,pantoprazole,25,mg,2,,tablet,tablet,oral,2,1,day,with_meal,0,,
-g004,generated,grammar:eu,Citalopram 10 mg 2dd1½ tab p.c. 10 days,citalopram,10,mg,1.5,,tablet,tablet,,2,1,day,after_meal,0,10,day
-g005,generated,grammar:eu,ALPRAZOLAM 500 MG 3 DD II TAB. P.C. 7 DAYS,alprazolam,500,mg,2,,tablet,tablet,,3,1,day,after_meal,0,7,day
-g006,generated,grammar:eu,VALACYCLOVIR 250 MG S. 2DD 1-2 CAPS P.C. S.N.S 10 DAYS,valacyclovir,250,mg,1,2,capsule,capsule,,2,1,day,after_meal,1,10,day
-g007,generated,grammar:eu,Sertraline 25 mg S. 4 dd1½ tabs a.c. prn,sertraline,25,mg,1.5,,tablet,tablet,,4,1,day,before_meal,1,,
-g008,generated,grammar:eu,Lacosamide 250 mg 4 d.d. 1-2 tablet d.c p.r.n.,lacosamide,250,mg,1,2,tablet,tablet,,4,1,day,with_meal,1,,
-g009,generated,grammar:us,Lamotrigine 20 mg take 1/2 tab. PO q 8 h,lamotrigine,20,mg,0.5,,tablet,tablet,oral,1,8,hour,none,0,,
-g010,generated,grammar:us,Topiramate 50 mg take II caps bid after meals for 10 days.,topiramate,50,mg,2,,capsule,capsule,,2,1,day,after_meal,0,10,day
-g011,generated,grammar:us,Oxcarbazepine 250 mg take ii capsule tid pc as needed for 10 days,oxcarbazepine,250,mg,2,,capsule,capsule,,3,1,day,after_meal,1,10,day
-g012,generated,grammar:us,Divalproex  5  mg take 2 cap. by mouth three times a day after meals x 7 days,divalproex,5,mg,2,,capsule,capsule,oral,3,1,day,after_meal,0,7,day
-g013,generated,grammar:eu,escitalopram 100 mg S 1dd II caps o.n p.r.n 7 days.,escitalopram,100,mg,2,,capsule,capsule,,1,1,day,night,1,7,day
-g014,generated,grammar:eu,Escitalopram 20 mg S t.d.d. 1 - 2 capsule pc,escitalopram,20,mg,1,2,capsule,capsule,,3,1,day,after_meal,0,,
-g015,generated,grammar:eu,Fluconazole 100 mg S. 2dd I tabs 10 days,fluconazole,100,mg,1,,tablet,tablet,,2,1,day,none,0,10,day
-g016,generated,grammar:eu,Olanzapine 100 mg S. q.d.d 1 - 2 tab,olanzapine,100,mg,1,2,tablet,tablet,,4,1,day,none,0,,
-g017,generated,grammar:us,finasteride 250 mg 1 capsule p.o. three times a day ac,finasteride,250,mg,1,,capsule,capsule,oral,3,1,day,before_meal,0,,
-g018,generated,grammar:eu,Esomeprazole 5 mg S t.d.d i tab.,esomeprazole,5,mg,1,,tablet,tablet,,3,1,day,none,0,,
-g019,generated,grammar:us,zolpidem 50 mg 1.5 tablet twice a day after meals as needed for 7 days,zolpidem,50,mg,1.5,,tablet,tablet,,2,1,day,after_meal,1,7,day
-g020,generated,grammar:us,Gabapentin 250 mg take I tablet every 8 hours for 10 days,gabapentin,250,mg,1,,tablet,tablet,,1,8,hour,none,0,10,day
-g021,generated,grammar:us,Divalproex 250 mg 0.5 tabs PO every 12 hours as needed for 7 days,divalproex,250,mg,0.5,,tablet,tablet,oral,1,12,hour,none,1,7,day
-g022,generated,grammar:us,Fluconazole  500  mg take ii cap b.i.d. a.c. for 5 days,fluconazole,500,mg,2,,capsule,capsule,,2,1,day,before_meal,0,5,day
-g023,generated,grammar:eu,Lamotrigine 10 mg S iv dd ss tabs a.c,lamotrigine,10,mg,0.5,,tablet,tablet,,4,1,day,before_meal,0,,
-g024,generated,grammar:eu,Lamotrigine 25 mg S iii dd i tabs p.c. 5 days,lamotrigine,25,mg,1,,tablet,tablet,,3,1,day,after_meal,0,5,day
-g025,generated,grammar:us,Azithromycin 250 mg take ½ tablet qid,azithromycin,250,mg,0.5,,tablet,tablet,,4,1,day,none,0,,
-g026,generated,grammar:eu,Valacyclovir 250 mg S. 1 dd 1.5 tablet p.c 7 days,valacyclovir,250,mg,1.5,,tablet,tablet,,1,1,day,after_meal,0,7,day
-g027,generated,grammar:eu,clonazepam 10 mg 4 d.d. 1 - 2 cap. p.c 5 days.,clonazepam,10,mg,1,2,capsule,capsule,,4,1,day,after_meal,0,5,day
-g028,generated,grammar:eu,levetiracetam 50 mg t.d.d. 2 tab. d.c..,levetiracetam,50,mg,2,,tablet,tablet,,3,1,day,with_meal,0,,
-g029,generated,grammar:eu,Carbamazepine  500  mg S 2 d.d. 0.5 tabs d.c,carbamazepine,500,mg,0.5,,tablet,tablet,,2,1,day,with_meal,0,,
-g030,generated,grammar:eu,Eszopiclone 25 mg b.d.d 2 cap ac,eszopiclone,25,mg,2,,capsule,capsule,,2,1,day,before_meal,0,,
-g031,generated,grammar:eu,levofloxacin 250 mg S i dd I tab,levofloxacin,250,mg,1,,tablet,tablet,,1,1,day,none,0,,
-g032,generated,grammar:us,valacyclovir 5 mg I capsule q 8 h prn,valacyclovir,5,mg,1,,capsule,capsule,,1,8,hour,none,1,,
-g033,generated,grammar:us,ropinirole 500 mg take 2 tabs once daily hs for 7 days,ropinirole,500,mg,2,,tablet,tablet,,1,1,day,bedtime,0,7,day
-g034,generated,grammar:eu,finasteride  100  mg S s.d.d. 1-2 tabs o.m s.n.s 10 days,finasteride,100,mg,1,2,tablet,tablet,,1,1,day,morning,1,10,day
-g035,generated,grammar:us,Mycophenolate Mofetil 5 mg i cap. every 6 hours as needed x 10 days,mycophenolate mofetil,5,mg,1,,capsule,capsule,,1,6,hour,none,1,10,day
-g036,generated,grammar:eu,ESCITALOPRAM 10 MG T.D.D SS TAB D.C. S.N.S,escitalopram,10,mg,0.5,,tablet,tablet,,3,1,day,with_meal,1,,
-g037,generated,grammar:us,Citalopram 10 mg 1 tabs qd with meals for 10 days,citalopram,10,mg,1,,tablet,tablet,,1,1,day,with_meal,0,10,day
-g038,generated,grammar:us,carbamazepine 5 mg take 2 cap. p.o. qid a.c. for 7 days,carbamazepine,5,mg,2,,capsule,capsule,oral,4,1,day,before_meal,0,7,day
-g039,generated,grammar:eu,citalopram 20 mg S 4 d.d. 1 - 2 cap.,citalopram,20,mg,1,2,capsule,capsule,,4,1,day,none,0,,
-g040,generated,grammar:eu,Gabapentin 5 mg S t.d.d 1 - 2 tab. p.c. 10 days.,gabapentin,5,mg,1,2,tablet,tablet,,3,1,day,after_meal,0,10,day
-g041,generated,grammar:us,Ropinirole 100 mg take I cap p.o. t.i.d. with food,ropinirole,100,mg,1,,capsule,capsule,oral,3,1,day,with_meal,0,,
-g042,generated,grammar:eu,ROSUVASTATIN 5 MG S 4DD1 - 2 CAP. P.C.,rosuvastatin,5,mg,1,2,capsule,capsule,,4,1,day,after_meal,0,,
-g043,generated,grammar:us,Montelukast 50 mg II tablet p.o. q6h x 5 days.,montelukast,50,mg,2,,tablet,tablet,oral,1,6,hour,none,0,5,day
-g044,generated,grammar:eu,LEVETIRACETAM  50  MG 4 DD 2 CAPSULE D.C,levetiracetam,50,mg,2,,capsule,capsule,,4,1,day,with_meal,0,,
-g045,generated,grammar:eu,Divalproex 5 mg S q.d.d. 1 tablet p.c. 7 days,divalproex,5,mg,1,,tablet,tablet,,4,1,day,after_meal,0,7,day
-g046,generated,grammar:us,OSELTAMIVIR  250  MG TAKE 1 - 2 CAPS PO THREE TIMES A DAY FOR 10 DAYS,oseltamivir,250,mg,1,2,capsule,capsule,oral,3,1,day,none,0,10,day
-g047,generated,grammar:us,Esomeprazole  250  mg 1 1/2 tabs PO qid.,esomeprazole,250,mg,1.5,,tablet,tablet,oral,4,1,day,none,0,,
-g048,generated,grammar:eu,Fluconazole 5 mg S. 2 d.d. 1-2 tabs pc 7 days,fluconazole,5,mg,1,2,tablet,tablet,,2,1,day,after_meal,0,7,day
-g049,generated,grammar:eu,Mirtazapine 250 mg b.d.d. 1-2 capsule a.c.,mirtazapine,250,mg,1,2,capsule,capsule,,2,1,day,before_meal,0,,
-g050,generated,grammar:eu,alprazolam 5 mg 4dd ii cap d.c. 7 days,alprazolam,5,mg,2,,capsule,capsule,,4,1,day,with_meal,0,7,day
-g051,generated,grammar:us,Divalproex  50  mg take i tabs po q8h x 7 days,divalproex,50,mg,1,,tablet,tablet,oral,1,8,hour,none,0,7,day
-g052,generated,grammar:eu,Olanzapine 25 mg S. iv dd 1 - 2 cap ac s.n.s 5 days,olanzapine,25,mg,1,2,capsule,capsule,,4,1,day,before_meal,1,5,day
-g053,generated,grammar:us,eszopiclone 100 mg 2 caps PO once daily at bedtime for 5 days,eszopiclone,100,mg,2,,capsule,capsule,oral,1,1,day,bedtime,0,5,day
-g054,generated,grammar:eu,Pantoprazole 50 mg 1 dd1-2 tabs h.s 5 days,pantoprazole,50,mg,1,2,tablet,tablet,,1,1,day,bedtime,0,5,day
-g055,generated,grammar:eu,Divalproex 50 mg S q.d.d 1-2 tablet 7 days,divalproex,50,mg,1,2,tablet,tablet,,4,1,day,none,0,7,day
-g056,generated,grammar:eu,Sildenafil 250 mg 3 dd 1½ tab d.c.,sildenafil,250,mg,1.5,,tablet,tablet,,3,1,day,with_meal,0,,
-g057,generated,grammar:eu,VENLAFAXINE 250 MG S 3DD SS TAB. AC 5 DAYS.,venlafaxine,250,mg,0.5,,tablet,tablet,,3,1,day,before_meal,0,5,day
-g058,generated,grammar:eu,mycophenolate mofetil 25 mg 2dd1 - 2 tablet ac,mycophenolate mofetil,25,mg,1,2,tablet,tablet,,2,1,day,before_meal,0,,
-g059,generated,grammar:eu,Fluoxetine 50 mg S. 4dd ii capsule d.c.,fluoxetine,50,mg,2,,capsule,capsule,,4,1,day,with_meal,0,,
-g060,generated,grammar:eu,Zolpidem 25 mg S. t.d.d 1.5 tablet a.c. 5 days,zolpidem,25,mg,1.5,,tablet,tablet,,3,1,day,before_meal,0,5,day
-g061,generated,grammar:eu,CITALOPRAM 50 MG IV DD I TAB. P.C.,citalopram,50,mg,1,,tablet,tablet,,4,1,day,after_meal,0,,
-g062,generated,grammar:us,Lansoprazole  5  mg 1/2 tab bid,lansoprazole,5,mg,0.5,,tablet,tablet,,2,1,day,none,0,,
-g063,generated,grammar:eu,DIVALPROEX 250 MG S. 3DD I CAP. 7 DAYS,divalproex,250,mg,1,,capsule,capsule,,3,1,day,none,0,7,day
-g064,generated,grammar:eu,trazodone 5 mg S. 4 dd1 tablet pc 10 days.,trazodone,5,mg,1,,tablet,tablet,,4,1,day,after_meal,0,10,day
-g065,generated,grammar:us,Trazodone 25 mg take 1-2 tab every 8 hours x 10 days,trazodone,25,mg,1,2,tablet,tablet,,1,8,hour,none,0,10,day
-g066,generated,grammar:eu,Desvenlafaxine 20 mg S. q.d.d 1 - 2 tabs d.c prn,desvenlafaxine,20,mg,1,2,tablet,tablet,,4,1,day,with_meal,1,,
-g067,generated,grammar:us,Ropinirole 50 mg I capsule by mouth q.i.d. pc,ropinirole,50,mg,1,,capsule,capsule,oral,4,1,day,after_meal,0,,
-g068,generated,grammar:us,azithromycin 25 mg ii tablet p.o. every 6 hours,azithromycin,25,mg,2,,tablet,tablet,oral,1,6,hour,none,0,,
-g069,generated,grammar:us,diazepam 100 mg take I tablet every 6 hours,diazepam,100,mg,1,,tablet,tablet,,1,6,hour,none,0,,
-g070,generated,grammar:eu,Gabapentin 50 mg S. t.d.d ii caps p.c.,gabapentin,50,mg,2,,capsule,capsule,,3,1,day,after_meal,0,,
-g071,generated,grammar:eu,Azithromycin 10 mg S s.d.d 1/2 tablet pc 7 days,azithromycin,10,mg,0.5,,tablet,tablet,,1,1,day,after_meal,0,7,day
-g072,generated,grammar:eu,fluoxetine 20 mg iii dd ii capsule,fluoxetine,20,mg,2,,capsule,capsule,,3,1,day,none,0,,
-g073,generated,grammar:eu,Lacosamide  500  mg S. b.d.d. 1 1/2 tabs 10 days,lacosamide,500,mg,1.5,,tablet,tablet,,2,1,day,none,0,10,day
-g074,generated,grammar:eu,Mirtazapine 100 mg b.d.d. 1.5 tablet d.c. 5 days,mirtazapine,100,mg,1.5,,tablet,tablet,,2,1,day,with_meal,0,5,day
-g075,generated,grammar:us,Rosuvastatin 5 mg i capsule p.o. t.i.d. a.c.,rosuvastatin,5,mg,1,,capsule,capsule,oral,3,1,day,before_meal,0,,
-g076,generated,grammar:eu,Finasteride  50  mg S t.d.d 1 - 2 cap. 7 days.,finasteride,50,mg,1,2,capsule,capsule,,3,1,day,none,0,7,day
-g077,generated,grammar:us,Citalopram 25 mg 1/2 tabs p.o. three times a day a.c. for 5 days,citalopram,25,mg,0.5,,tablet,tablet,oral,3,1,day,before_meal,0,5,day
-g078,generated,grammar:us,Omeprazole 500 mg take 1 capsule daily with meals for 5 days,omeprazole,500,mg,1,,capsule,capsule,,1,1,day,with_meal,0,5,day
-g079,generated,grammar:eu,levofloxacin 20 mg S. iii dd 1/2 tablet pc,levofloxacin,20,mg,0.5,,tablet,tablet,,3,1,day,after_meal,0,,
-g080,generated,grammar:us,tadalafil 5 mg ii cap po q12h as needed for 10 days,tadalafil,5,mg,2,,capsule,capsule,oral,1,12,hour,none,1,10,day
-g081,generated,grammar:us,Sildenafil 25 mg take 1 tab PO q.i.d. a.c.,sildenafil,25,mg,1,,tablet,tablet,oral,4,1,day,before_meal,0,,
-g082,generated,grammar:eu,Mycophenolate  Mofetil  20 mg s.d.d 2 caps o.m 7 days,mycophenolate mofetil,20,mg,2,,capsule,capsule,,1,1,day,morning,0,7,day
-g083,generated,grammar:eu,Simvastatin 25 mg b.d.d. I cap 10 days.,simvastatin,25,mg,1,,capsule,capsule,,2,1,day,none,0,10,day
-g084,generated,grammar:eu,sertraline 10 mg S 3dd II caps a.c.,sertraline,10,mg,2,,capsule,capsule,,3,1,day,before_meal,0,,
-g085,generated,grammar:us,clopidogrel  100  mg take ss tabs by mouth every 12 hours x 5 days,clopidogrel,100,mg,0.5,,tablet,tablet,oral,1,12,hour,none,0,5,day
-g086,generated,grammar:us,Pregabalin 50 mg take 2 caps p.o. once daily,pregabalin,50,mg,2,,capsule,capsule,oral,1,1,day,none,0,,
-g087,generated,grammar:eu,Clopidogrel 5 mg S b.d.d. i tabs 7 days,clopidogrel,5,mg,1,,tablet,tablet,,2,1,day,none,0,7,day
-g088,generated,grammar:eu,Warfarin 500 mg S. t.d.d. 1 cap d.c prn 10 days.,warfarin,500,mg,1,,capsule,capsule,,3,1,day,with_meal,1,10,day
-g089,generated,grammar:us,sildenafil 20 mg 1-2 caps po q6h as needed,sildenafil,20,mg,1,2,capsule,capsule,oral,1,6,hour,none,1,,
-g090,generated,grammar:eu,SERTRALINE 5 MG 2 DD I CAP. P.C. PRN,sertraline,5,mg,1,,capsule,capsule,,2,1,day,after_meal,1,,
-g091,generated,grammar:us,Pregabalin 500 mg II cap. q8h for 10 days,pregabalin,500,mg,2,,capsule,capsule,,1,8,hour,none,0,10,day
-g092,generated,grammar:us,Levetiracetam 50 mg take 1 - 2 cap. by mouth every 6 hours x 10 days,levetiracetam,50,mg,1,2,capsule,capsule,oral,1,6,hour,none,0,10,day
-g093,generated,grammar:us,Venlafaxine 500 mg ½ tabs twice a day with food as needed x 7 days,venlafaxine,500,mg,0.5,,tablet,tablet,,2,1,day,with_meal,1,7,day
-g094,generated,grammar:eu,Lacosamide  25  mg S. s.d.d II caps d.c,lacosamide,25,mg,2,,capsule,capsule,,1,1,day,with_meal,0,,
-g095,generated,grammar:us,Temazepam  20  mg take II caps every 12 hours,temazepam,20,mg,2,,capsule,capsule,,1,12,hour,none,0,,
-g096,generated,grammar:us,Diazepam 250 mg 2 tab q8h as needed x 10 days,diazepam,250,mg,2,,tablet,tablet,,1,8,hour,none,1,10,day
-g097,generated,grammar:us,Montelukast 50 mg i tabs p.o. every 8 hours,montelukast,50,mg,1,,tablet,tablet,oral,1,8,hour,none,0,,
-g098,generated,grammar:eu,clopidogrel 25 mg S. 3 d.d. ii cap d.c s.n.s 10 days,clopidogrel,25,mg,2,,capsule,capsule,,3,1,day,with_meal,1,10,day
-g099,generated,grammar:eu,LOSARTAN AND HYDROCHLOROTHIAZIDE 500 MG 2 D.D. 1 - 2 TABLET A.C. 10 DAYS,losartan and hydrochlorothiazide,500,mg,1,2,tablet,tablet,,2,1,day,before_meal,0,10,day
-g100,generated,grammar:eu,carbamazepine 250 mg S 1 d.d. 2 capsule a.c 5 days,carbamazepine,250,mg,2,,capsule,capsule,,1,1,day,before_meal,0,5,day
-g101,generated,grammar:us,Losartan  And  Hydrochlorothiazide 20 mg 1-2 cap. by mouth every 12 hours as needed x 10 days,losartan and hydrochlorothiazide,20,mg,1,2,capsule,capsule,oral,1,12,hour,none,1,10,day
-g102,generated,grammar:us,finasteride  100  mg take 1 - 2 tab. b.i.d. pc,finasteride,100,mg,1,2,tablet,tablet,,2,1,day,after_meal,0,,
-g103,generated,grammar:us,rosuvastatin 100 mg take 1 1/2 tablet tid a.c. as needed for 7 days,rosuvastatin,100,mg,1.5,,tablet,tablet,,3,1,day,before_meal,1,7,day
-g104,generated,grammar:us,Warfarin  5  mg take 1 - 2 cap. po daily for 5 days,warfarin,5,mg,1,2,capsule,capsule,oral,1,1,day,none,0,5,day
-g105,generated,grammar:us,Duloxetine 5 mg i caps po bid as needed,duloxetine,5,mg,1,,capsule,capsule,oral,2,1,day,none,1,,
-g106,generated,grammar:eu,oseltamivir  500  mg s.d.d 1 tablet,oseltamivir,500,mg,1,,tablet,tablet,,1,1,day,none,0,,
-g107,generated,grammar:us,Sildenafil 25 mg take 1-2 tab. po qid as needed x 10 days,sildenafil,25,mg,1,2,tablet,tablet,oral,4,1,day,none,1,10,day
-g108,generated,grammar:us,Lamotrigine  25  mg take 0.5 tab. p.o. 2 times daily ac x 10 days,lamotrigine,25,mg,0.5,,tablet,tablet,oral,2,1,day,before_meal,0,10,day
-g109,generated,grammar:eu,Levofloxacin 10 mg S 4 dd I cap. ac 7 days,levofloxacin,10,mg,1,,capsule,capsule,,4,1,day,before_meal,0,7,day
-g110,generated,grammar:eu,ciprofloxacin 5 mg S. 4 dd I caps a.c.,ciprofloxacin,5,mg,1,,capsule,capsule,,4,1,day,before_meal,0,,
-g111,generated,grammar:us,Omeprazole 500 mg take 1-2 cap daily with meals,omeprazole,500,mg,1,2,capsule,capsule,,1,1,day,with_meal,0,,
-g112,generated,grammar:us,Losartan And Hydrochlorothiazide 50 mg 1 - 2 capsule once daily with food prn x 7 days,losartan and hydrochlorothiazide,50,mg,1,2,capsule,capsule,,1,1,day,with_meal,1,7,day
-g113,generated,grammar:us,LEVOFLOXACIN 250 MG TAKE II CAPS PO Q8H,levofloxacin,250,mg,2,,capsule,capsule,oral,1,8,hour,none,0,,
-g114,generated,grammar:eu,Clopidogrel 20 mg S. 1 dd 0.5 tabs 7 days,clopidogrel,20,mg,0.5,,tablet,tablet,,1,1,day,none,0,7,day
-g115,generated,grammar:eu,Rosuvastatin 20 mg 2dd II tabs s.n.s 5 days.,rosuvastatin,20,mg,2,,tablet,tablet,,2,1,day,none,1,5,day
-g116,generated,grammar:eu,Sildenafil  25  mg S. 1dd1.5 tabs o.n,sildenafil,25,mg,1.5,,tablet,tablet,,1,1,day,night,0,,
-g117,generated,grammar:eu,DIAZEPAM  100  MG S 3DD 1 - 2 TABLET D.C,diazepam,100,mg,1,2,tablet,tablet,,3,1,day,with_meal,0,,
-g118,generated,grammar:us,citalopram 10 mg 1-2 cap. bid x 7 days,citalopram,10,mg,1,2,capsule,capsule,,2,1,day,none,0,7,day
-g119,generated,grammar:eu,ESZOPICLONE 500 MG S 4 D.D. 0.5 TABLET P.C 10 DAYS,eszopiclone,500,mg,0.5,,tablet,tablet,,4,1,day,after_meal,0,10,day
-g120,generated,grammar:us,Omeprazole 10 mg take 1 - 2 capsule p.o. q6h,omeprazole,10,mg,1,2,capsule,capsule,oral,1,6,hour,none,0,,
-g121,generated,grammar:us,Ciprofloxacin 25 mg I caps p.o. q 8 h,ciprofloxacin,25,mg,1,,capsule,capsule,oral,1,8,hour,none,0,,
-g122,generated,grammar:us,Diazepam 50 mg I capsule PO qd,diazepam,50,mg,1,,capsule,capsule,oral,1,1,day,none,0,,
-g123,generated,grammar:us,Pantoprazole 50 mg take II caps PO every 6 hours for 5 days,pantoprazole,50,mg,2,,capsule,capsule,oral,1,6,hour,none,0,5,day
-g124,generated,grammar:eu,Lamotrigine 5 mg S iii dd 1.5 tabs p.c,lamotrigine,5,mg,1.5,,tablet,tablet,,3,1,day,after_meal,0,,
-g125,generated,grammar:us,duloxetine 5 mg 1 - 2 capsule PO qd hs for 7 days,duloxetine,5,mg,1,2,capsule,capsule,oral,1,1,day,bedtime,0,7,day
-g126,generated,grammar:us,DIAZEPAM 100 MG 1 - 2 CAP PO T.I.D. PC X 5 DAYS,diazepam,100,mg,1,2,capsule,capsule,oral,3,1,day,after_meal,0,5,day
-g127,generated,grammar:us,Mirtazapine 10 mg I cap. by mouth q12h as needed for 5 days,mirtazapine,10,mg,1,,capsule,capsule,oral,1,12,hour,none,1,5,day
-g128,generated,grammar:eu,venlafaxine 5 mg s.d.d. i capsule a.c 5 days,venlafaxine,5,mg,1,,capsule,capsule,,1,1,day,before_meal,0,5,day
-g129,generated,grammar:us,Losartan  And  Hydrochlorothiazide 25 mg take 1 - 2 tab po 2 times daily prn for 7 days,losartan and hydrochlorothiazide,25,mg,1,2,tablet,tablet,oral,2,1,day,none,1,7,day
-g130,generated,grammar:eu,clonazepam 500 mg 1 d.d. II caps o.m,clonazepam,500,mg,2,,capsule,capsule,,1,1,day,morning,0,,
-g131,generated,grammar:us,topiramate 100 mg take I cap. b.i.d. for 10 days,topiramate,100,mg,1,,capsule,capsule,,2,1,day,none,0,10,day
-g132,generated,grammar:eu,Diazepam 500 mg S 1 dd II tab a.c. 7 days.,diazepam,500,mg,2,,tablet,tablet,,1,1,day,before_meal,0,7,day
-g133,generated,grammar:eu,Oseltamivir  500  mg 3dd1 - 2 tab p.c. 5 days,oseltamivir,500,mg,1,2,tablet,tablet,,3,1,day,after_meal,0,5,day
-g134,generated,grammar:eu,Finasteride 25 mg S. iii dd I tabs a.c 5 days,finasteride,25,mg,1,,tablet,tablet,,3,1,day,before_meal,0,5,day
-g135,generated,grammar:us,Lamotrigine 100 mg 2 cap. every 6 hours x 7 days.,lamotrigine,100,mg,2,,capsule,capsule,,1,6,hour,none,0,7,day
-g136,generated,grammar:us,Ciprofloxacin 500 mg take i capsule po every 12 hours prn x 7 days,ciprofloxacin,500,mg,1,,capsule,capsule,oral,1,12,hour,none,1,7,day
-g137,generated,grammar:eu,Warfarin 50 mg S iv dd ss tablet p.c 7 days,warfarin,50,mg,0.5,,tablet,tablet,,4,1,day,after_meal,0,7,day
-g138,generated,grammar:eu,eszopiclone 10 mg S. s.d.d 2 tab d.c. 5 days,eszopiclone,10,mg,2,,tablet,tablet,,1,1,day,with_meal,0,5,day
-g139,generated,grammar:eu,Omeprazole 5 mg S b.d.d ½ tablet ac 7 days,omeprazole,5,mg,0.5,,tablet,tablet,,2,1,day,before_meal,0,7,day
-g140,generated,grammar:us,duloxetine 5 mg ii tablet p.o. t.i.d. as needed for 10 days,duloxetine,5,mg,2,,tablet,tablet,oral,3,1,day,none,1,10,day
-g141,generated,grammar:eu,Methylphenidate 250 mg S 4 dd ii cap. p.c 5 days,methylphenidate,250,mg,2,,capsule,capsule,,4,1,day,after_meal,0,5,day
-g142,generated,grammar:eu,Ciprofloxacin 250 mg b.d.d 1 1/2 tab. d.c. prn,ciprofloxacin,250,mg,1.5,,tablet,tablet,,2,1,day,with_meal,1,,
-g143,generated,grammar:eu,Sertraline  10  mg 1dd II cap. o.m 10 days,sertraline,10,mg,2,,capsule,capsule,,1,1,day,morning,0,10,day
-g144,generated,grammar:eu,Losartan And Hydrochlorothiazide 10 mg iv dd i cap p.c. s.n.s 5 days.,losartan and hydrochlorothiazide,10,mg,1,,capsule,capsule,,4,1,day,after_meal,1,5,day
-g145,generated,grammar:us,Sildenafil 250 mg take II tabs PO b.i.d. ac x 7 days,sildenafil,250,mg,2,,tablet,tablet,oral,2,1,day,before_meal,0,7,day
-g146,generated,grammar:us,gabapentin 5 mg 1 - 2 tab p.o. q 8 h,gabapentin,5,mg,1,2,tablet,tablet,oral,1,8,hour,none,0,,
-g147,generated,grammar:eu,ALPRAZOLAM 10 MG S. 3 DD II CAPSULE D.C. S.N.S 10 DAYS,alprazolam,10,mg,2,,capsule,capsule,,3,1,day,with_meal,1,10,day
-g148,generated,grammar:eu,CLONAZEPAM 10 MG 3 D.D. II CAP. D.C,clonazepam,10,mg,2,,capsule,capsule,,3,1,day,with_meal,0,,
-g149,generated,grammar:us,Warfarin 50 mg 1-2 tab. by mouth bid pc,warfarin,50,mg,1,2,tablet,tablet,oral,2,1,day,after_meal,0,,
-g150,generated,grammar:eu,Lamotrigine 100 mg 2 d.d. 2 tab 10 days,lamotrigine,100,mg,2,,tablet,tablet,,2,1,day,none,0,10,day
-g151,generated,grammar:eu,Simvastatin 10 mg S 3 dd 1 - 2 cap d.c 5 days,simvastatin,10,mg,1,2,capsule,capsule,,3,1,day,with_meal,0,5,day
-g152,generated,grammar:eu,Aripiprazole  100  mg S. 2 d.d. 1 capsule a.c. p.r.n 5 days,aripiprazole,100,mg,1,,capsule,capsule,,2,1,day,before_meal,1,5,day
-g153,generated,grammar:eu,ARIPIPRAZOLE  20  MG S. S.D.D. II CAPS HS 5 DAYS,aripiprazole,20,mg,2,,capsule,capsule,,1,1,day,bedtime,0,5,day
-g154,generated,grammar:eu,GABAPENTIN  5  MG S I DD 1-2 CAP S.N.S 5 DAYS,gabapentin,5,mg,1,2,capsule,capsule,,1,1,day,none,1,5,day
-g155,generated,grammar:us,Omeprazole  100  mg take 1 - 2 cap. t.i.d.,omeprazole,100,mg,1,2,capsule,capsule,,3,1,day,none,0,,
-g156,generated,grammar:eu,Azithromycin 500 mg S 1dd 1/2 tablet h.s,azithromycin,500,mg,0.5,,tablet,tablet,,1,1,day,bedtime,0,,
-g157,generated,grammar:eu,LAMOTRIGINE 100 MG S. 4 D.D. II CAPS P.R.N 5 DAYS.,lamotrigine,100,mg,2,,capsule,capsule,,4,1,day,none,1,5,day
-g158,generated,grammar:eu,Valacyclovir 500 mg S. iv dd 1 - 2 capsule p.c 5 days,valacyclovir,500,mg,1,2,capsule,capsule,,4,1,day,after_meal,0,5,day
-g159,generated,grammar:eu,Topiramate 10 mg ii dd 1 cap prn.,topiramate,10,mg,1,,capsule,capsule,,2,1,day,none,1,,
-g160,generated,grammar:us,Oseltamivir 10 mg 1 - 2 capsule po every 6 hours,oseltamivir,10,mg,1,2,capsule,capsule,oral,1,6,hour,none,0,,
-g161,generated,grammar:eu,Pantoprazole 20 mg S 2 d.d. 1-2 tablet,pantoprazole,20,mg,1,2,tablet,tablet,,2,1,day,none,0,,
-g162,generated,grammar:us,Trazodone 10 mg II cap. po q 8 h,trazodone,10,mg,2,,capsule,capsule,oral,1,8,hour,none,0,,
-g163,generated,grammar:us,Alprazolam 25 mg take 2 cap. po twice a day pc as needed,alprazolam,25,mg,2,,capsule,capsule,oral,2,1,day,after_meal,1,,
-g164,generated,grammar:eu,Methylphenidate 20 mg iv dd 1 - 2 cap a.c. 7 days,methylphenidate,20,mg,1,2,capsule,capsule,,4,1,day,before_meal,0,7,day
-g165,generated,grammar:eu,ALPRAZOLAM 10 MG S S.D.D. II CAP. A.C,alprazolam,10,mg,2,,capsule,capsule,,1,1,day,before_meal,0,,
-g166,generated,grammar:eu,lorazepam 50 mg S. 1dd 1-2 cap. 5 days,lorazepam,50,mg,1,2,capsule,capsule,,1,1,day,none,0,5,day
-g167,generated,grammar:eu,Aripiprazole 10 mg 4dd i tabs,aripiprazole,10,mg,1,,tablet,tablet,,4,1,day,none,0,,
-g168,generated,grammar:eu,Aripiprazole 25 mg s.d.d ii cap,aripiprazole,25,mg,2,,capsule,capsule,,1,1,day,none,0,,
-g169,generated,grammar:eu,SERTRALINE 250 MG S. S.D.D. 1-2 CAP D.C,sertraline,250,mg,1,2,capsule,capsule,,1,1,day,with_meal,0,,
-g170,generated,grammar:eu,Desvenlafaxine 5 mg S. 1 dd1-2 tab. p.c. prn 10 days,desvenlafaxine,5,mg,1,2,tablet,tablet,,1,1,day,after_meal,1,10,day
-g171,generated,grammar:us,Methylphenidate 50 mg ii tab PO every 6 hours,methylphenidate,50,mg,2,,tablet,tablet,oral,1,6,hour,none,0,,
-g172,generated,grammar:us,levetiracetam 250 mg 1-2 tab. q12h.,levetiracetam,250,mg,1,2,tablet,tablet,,1,12,hour,none,0,,
-g173,generated,grammar:eu,Gabapentin 10 mg S s.d.d 1 - 2 tab. p.c,gabapentin,10,mg,1,2,tablet,tablet,,1,1,day,after_meal,0,,
-g174,generated,grammar:eu,MYCOPHENOLATE MOFETIL 20 MG T.D.D 1 - 2 CAPS AC,mycophenolate mofetil,20,mg,1,2,capsule,capsule,,3,1,day,before_meal,0,,
-g175,generated,grammar:eu,Warfarin 50 mg iv dd 1 - 2 cap. d.c s.n.s,warfarin,50,mg,1,2,capsule,capsule,,4,1,day,with_meal,1,,
-g176,generated,grammar:eu,Mycophenolate Mofetil 250 mg S 4 dd2 cap,mycophenolate mofetil,250,mg,2,,capsule,capsule,,4,1,day,none,0,,
-g177,generated,grammar:eu,Desvenlafaxine 5 mg S q.d.d. 1-2 capsule pc 10 days,desvenlafaxine,5,mg,1,2,capsule,capsule,,4,1,day,after_meal,0,10,day
-g178,generated,grammar:eu,MYCOPHENOLATE MOFETIL 25 MG S. T.D.D. 1 - 2 CAP. P.R.N,mycophenolate mofetil,25,mg,1,2,capsule,capsule,,3,1,day,none,1,,
-g179,generated,grammar:eu,Diazepam 25 mg S. iii dd ½ tab. p.c. 7 days,diazepam,25,mg,0.5,,tablet,tablet,,3,1,day,after_meal,0,7,day
-g180,generated,grammar:eu,FINASTERIDE 25 MG 2 DD I TABS D.C. PRN 7 DAYS,finasteride,25,mg,1,,tablet,tablet,,2,1,day,with_meal,1,7,day
-g181,generated,grammar:us,Ropinirole 5 mg take 0.5 tab. q6h for 5 days,ropinirole,5,mg,0.5,,tablet,tablet,,1,6,hour,none,0,5,day
-g182,generated,grammar:us,Mirtazapine 50 mg 1-2 cap q8h.,mirtazapine,50,mg,1,2,capsule,capsule,,1,8,hour,none,0,,
-g183,generated,grammar:eu,Methylphenidate 5 mg S. 2 d.d. 1 tablet pc p.r.n,methylphenidate,5,mg,1,,tablet,tablet,,2,1,day,after_meal,1,,
-g184,generated,grammar:eu,topiramate  10  mg i dd ii tab. o.m,topiramate,10,mg,2,,tablet,tablet,,1,1,day,morning,0,,
-g185,generated,grammar:us,Duloxetine  10  mg take i cap. by mouth tid,duloxetine,10,mg,1,,capsule,capsule,oral,3,1,day,none,0,,
-g186,generated,grammar:us,Warfarin 5 mg i capsule qid x 7 days,warfarin,5,mg,1,,capsule,capsule,,4,1,day,none,0,7,day
-g187,generated,grammar:eu,OSELTAMIVIR 500 MG S 4 DD 1 - 2 CAP. P.C. 7 DAYS,oseltamivir,500,mg,1,2,capsule,capsule,,4,1,day,after_meal,0,7,day
-g188,generated,grammar:us,Ropinirole 100 mg 2 cap. by mouth every day with meals prn x 7 days,ropinirole,100,mg,2,,capsule,capsule,oral,1,1,day,with_meal,1,7,day
-g189,generated,grammar:eu,olanzapine 25 mg S 1 dd 1 - 2 cap d.c,olanzapine,25,mg,1,2,capsule,capsule,,1,1,day,with_meal,0,,
-g190,generated,grammar:eu,Valacyclovir 50 mg S q.d.d. 1-2 tab a.c 7 days,valacyclovir,50,mg,1,2,tablet,tablet,,4,1,day,before_meal,0,7,day
-g191,generated,grammar:eu,temazepam 25 mg q.d.d. 1-2 cap a.c 10 days,temazepam,25,mg,1,2,capsule,capsule,,4,1,day,before_meal,0,10,day
-g192,generated,grammar:us,methylphenidate 50 mg take 1 - 2 cap. po tid after meals,methylphenidate,50,mg,1,2,capsule,capsule,oral,3,1,day,after_meal,0,,
-g193,generated,grammar:eu,Oxcarbazepine 25 mg S 2 d.d. 1-2 caps,oxcarbazepine,25,mg,1,2,capsule,capsule,,2,1,day,none,0,,
-g194,generated,grammar:us,Alprazolam 5 mg i tab PO q.i.d. for 7 days,alprazolam,5,mg,1,,tablet,tablet,oral,4,1,day,none,0,7,day
-g195,generated,grammar:us,Citalopram 5 mg take 1 - 2 cap by mouth qid,citalopram,5,mg,1,2,capsule,capsule,oral,4,1,day,none,0,,
-g196,generated,grammar:us,Lacosamide 100 mg ii capsule every day at bedtime x 7 days.,lacosamide,100,mg,2,,capsule,capsule,,1,1,day,bedtime,0,7,day
-g197,generated,grammar:us,DIAZEPAM 250 MG II TAB. QD WITH FOOD.,diazepam,250,mg,2,,tablet,tablet,,1,1,day,with_meal,0,,
-g198,generated,grammar:us,simvastatin 500 mg 0.5 tabs po q6h x 10 days.,simvastatin,500,mg,0.5,,tablet,tablet,oral,1,6,hour,none,0,10,day
-g199,generated,grammar:eu,Zolpidem 50 mg 4 d.d. 1 - 2 caps a.c. 7 days,zolpidem,50,mg,1,2,capsule,capsule,,4,1,day,before_meal,0,7,day
-g200,generated,grammar:eu,Methylphenidate 10 mg S b.d.d. 1/2 tablet p.c. s.n.s 5 days,methylphenidate,10,mg,0.5,,tablet,tablet,,2,1,day,after_meal,1,5,day
-g201,generated,grammar:eu,ciprofloxacin 10 mg S. 1 d.d. 1 - 2 cap hs 10 days,ciprofloxacin,10,mg,1,2,capsule,capsule,,1,1,day,bedtime,0,10,day
-g202,generated,grammar:us,eszopiclone 10 mg II cap. q 8 h,eszopiclone,10,mg,2,,capsule,capsule,,1,8,hour,none,0,,
-g203,generated,grammar:us,Sildenafil 25 mg 1-2 cap. bid as needed,sildenafil,25,mg,1,2,capsule,capsule,,2,1,day,none,1,,
-g204,generated,grammar:eu,Mycophenolate Mofetil 10 mg S ii dd 1 - 2 capsule a.c,mycophenolate mofetil,10,mg,1,2,capsule,capsule,,2,1,day,before_meal,0,,
-g205,generated,grammar:eu,Divalproex 5 mg S. 3 dd1 - 2 capsule ac 10 days,divalproex,5,mg,1,2,capsule,capsule,,3,1,day,before_meal,0,10,day
-g206,generated,grammar:eu,OSELTAMIVIR 20 MG S 4DD I TABS AC S.N.S 7 DAYS,oseltamivir,20,mg,1,,tablet,tablet,,4,1,day,before_meal,1,7,day
-g207,generated,grammar:us,LEVETIRACETAM 25 MG TAKE 2 TABS BY MOUTH Q.I.D. BEFORE MEALS AS NEEDED,levetiracetam,25,mg,2,,tablet,tablet,oral,4,1,day,before_meal,1,,
-g208,generated,grammar:eu,ALPRAZOLAM 20 MG S 1DD 1/2 TAB O.M,alprazolam,20,mg,0.5,,tablet,tablet,,1,1,day,morning,0,,
-g209,generated,grammar:eu,mycophenolate mofetil 20 mg S b.d.d ii tablet s.n.s 5 days,mycophenolate mofetil,20,mg,2,,tablet,tablet,,2,1,day,none,1,5,day
-g210,generated,grammar:eu,levetiracetam 10 mg S b.d.d. 2 tablet d.c. s.n.s,levetiracetam,10,mg,2,,tablet,tablet,,2,1,day,with_meal,1,,
-g211,generated,grammar:eu,Omeprazole 10 mg S 4 dd I capsule d.c,omeprazole,10,mg,1,,capsule,capsule,,4,1,day,with_meal,0,,
-g212,generated,grammar:us,Aripiprazole 10 mg 1-2 cap p.o. q6h,aripiprazole,10,mg,1,2,capsule,capsule,oral,1,6,hour,none,0,,
-g213,generated,grammar:us,Duloxetine 100 mg take i cap once daily x 10 days,duloxetine,100,mg,1,,capsule,capsule,,1,1,day,none,0,10,day
-g214,generated,grammar:eu,Simvastatin 5 mg S. q.d.d. 1-2 capsule ac 5 days,simvastatin,5,mg,1,2,capsule,capsule,,4,1,day,before_meal,0,5,day
-g215,generated,grammar:eu,Levetiracetam  250  mg S b.d.d ii tab p.c.,levetiracetam,250,mg,2,,tablet,tablet,,2,1,day,after_meal,0,,
-g216,generated,grammar:us,Citalopram 250 mg take 1-2 tablet every 12 hours prn x 10 days.,citalopram,250,mg,1,2,tablet,tablet,,1,12,hour,none,1,10,day
-g217,generated,grammar:eu,Omeprazole 500 mg i dd 1.5 tab o.m prn.,omeprazole,500,mg,1.5,,tablet,tablet,,1,1,day,morning,1,,
-g218,generated,grammar:eu,VALACYCLOVIR 25 MG B.D.D 1½ TABS A.C. 7 DAYS,valacyclovir,25,mg,1.5,,tablet,tablet,,2,1,day,before_meal,0,7,day
-g219,generated,grammar:us,Montelukast 50 mg take ii caps po every 6 hours,montelukast,50,mg,2,,capsule,capsule,oral,1,6,hour,none,0,,
-g220,generated,grammar:us,rosuvastatin 500 mg take 0.5 tab. p.o. q8h for 10 days,rosuvastatin,500,mg,0.5,,tablet,tablet,oral,1,8,hour,none,0,10,day
-g221,generated,grammar:eu,rosuvastatin 100 mg t.d.d I tabs d.c. 10 days,rosuvastatin,100,mg,1,,tablet,tablet,,3,1,day,with_meal,0,10,day
-g222,generated,grammar:eu,Sildenafil 25 mg S s.d.d ii cap o.m prn 5 days,sildenafil,25,mg,2,,capsule,capsule,,1,1,day,morning,1,5,day
-g223,generated,grammar:us,Pregabalin 100 mg 1 cap. PO q.i.d.,pregabalin,100,mg,1,,capsule,capsule,oral,4,1,day,none,0,,
-g224,generated,grammar:us,montelukast 10 mg 1.5 tabs p.o. q 8 h x 10 days,montelukast,10,mg,1.5,,tablet,tablet,oral,1,8,hour,none,0,10,day
-g225,generated,grammar:eu,Clopidogrel  250  mg S. iv dd 1-2 tabs p.c.,clopidogrel,250,mg,1,2,tablet,tablet,,4,1,day,after_meal,0,,
-g226,generated,grammar:eu,Eszopiclone 10 mg S iv dd 0.5 tab a.c 5 days,eszopiclone,10,mg,0.5,,tablet,tablet,,4,1,day,before_meal,0,5,day
-g227,generated,grammar:us,eszopiclone 500 mg 2 capsule PO every 6 hours x 10 days,eszopiclone,500,mg,2,,capsule,capsule,oral,1,6,hour,none,0,10,day
-g228,generated,grammar:eu,metoclopramide 50 mg 4 dd ii tab d.c.,metoclopramide,50,mg,2,,tablet,tablet,,4,1,day,with_meal,0,,
-g229,generated,grammar:eu,DESVENLAFAXINE 100 MG 1DD2 CAP D.C 7 DAYS,desvenlafaxine,100,mg,2,,capsule,capsule,,1,1,day,with_meal,0,7,day
-g230,generated,grammar:us,montelukast 100 mg take I cap. PO 2 times daily,montelukast,100,mg,1,,capsule,capsule,oral,2,1,day,none,0,,
-g231,generated,grammar:eu,citalopram 100 mg S. ii dd 1 - 2 capsule a.c,citalopram,100,mg,1,2,capsule,capsule,,2,1,day,before_meal,0,,
-g232,generated,grammar:us,Desvenlafaxine 250 mg 1-2 tabs p.o. 2 times daily pc,desvenlafaxine,250,mg,1,2,tablet,tablet,oral,2,1,day,after_meal,0,,
-g233,generated,grammar:eu,finasteride 100 mg t.d.d. i tablet,finasteride,100,mg,1,,tablet,tablet,,3,1,day,none,0,,
-g234,generated,grammar:us,Clonazepam 5 mg take i cap po q 8 h for 10 days,clonazepam,5,mg,1,,capsule,capsule,oral,1,8,hour,none,0,10,day
-g235,generated,grammar:eu,Duloxetine 250 mg S. i dd 1-2 cap. d.c. prn 10 days,duloxetine,250,mg,1,2,capsule,capsule,,1,1,day,with_meal,1,10,day
-g236,generated,grammar:us,MYCOPHENOLATE MOFETIL 5 MG 1 - 2 TAB. PO 2 TIMES DAILY PRN,mycophenolate mofetil,5,mg,1,2,tablet,tablet,oral,2,1,day,none,1,,
-g237,generated,grammar:us,sildenafil  500  mg take 1 cap q.i.d. ac,sildenafil,500,mg,1,,capsule,capsule,,4,1,day,before_meal,0,,
-g238,generated,grammar:us,Sildenafil  10  mg 2 tabs by mouth every 6 hours for 7 days,sildenafil,10,mg,2,,tablet,tablet,oral,1,6,hour,none,0,7,day
-g239,generated,grammar:eu,LORAZEPAM 10 MG Q.D.D II CAP P.C S.N.S,lorazepam,10,mg,2,,capsule,capsule,,4,1,day,after_meal,1,,
-g240,generated,grammar:us,pregabalin  25  mg 1 - 2 cap by mouth three times a day with meals,pregabalin,25,mg,1,2,capsule,capsule,oral,3,1,day,with_meal,0,,
+g001,generated,grammar:us,PRIMIDONE  10  MG TAKE 1/2 TAB BY MOUTH EVERY DAY HS PRN,primidone,10,mg,0.5,,tablet,tablet,oral,1,1,day,bedtime,1,,
+g002,generated,grammar:us,Rimegepant 10 mg take i cap by mouth every 6 hours,rimegepant,10,mg,1,,capsule,capsule,oral,1,6,hour,none,0,,
+g003,generated,grammar:us,Gabapentin  10  mg 1 1/2 tabs PO q6h,gabapentin,10,mg,1.5,,tablet,tablet,oral,1,6,hour,none,0,,
+g004,generated,grammar:us,Oseltamivir 500 mg II tab p.o. every 12 hours as needed,oseltamivir,500,mg,2,,tablet,tablet,oral,1,12,hour,none,1,,
+g005,generated,grammar:us,omega acid ethyl esters 20 mg 1 - 2 caps every 12 hours,omega acid ethyl esters,20,mg,1,2,capsule,capsule,,1,12,hour,none,0,,
+g006,generated,grammar:us,WARFARIN 50 MG 1½ TAB PO THREE TIMES A DAY AS NEEDED.,warfarin,50,mg,1.5,,tablet,tablet,oral,3,1,day,none,1,,
+g007,generated,grammar:eu,Ramelteon 25 mg 2dd 2 tabs d.c.,ramelteon,25,mg,2,,tablet,tablet,,2,1,day,with_meal,0,,
+g008,generated,grammar:eu,BRIVARACETAM  500  MG 1 D.D. 1 CAP O.M,brivaracetam,500,mg,1,,capsule,capsule,,1,1,day,morning,0,,
+g009,generated,grammar:us,DESVENLAFAXINE 5 MG TAKE II CAPS EVERY 12 HOURS X 10 DAYS,desvenlafaxine,5,mg,2,,capsule,capsule,,1,12,hour,none,0,10,day
+g010,generated,grammar:us,Nevirapine 50 mg take II tab. PO tid with meals for 7 days,nevirapine,50,mg,2,,tablet,tablet,oral,3,1,day,with_meal,0,7,day
+g011,generated,grammar:eu,febuxostat  20  mg S. 3dd 1 - 2 cap. a.c.,febuxostat,20,mg,1,2,capsule,capsule,,3,1,day,before_meal,0,,
+g012,generated,grammar:us,Chlordiazepoxide  10  mg take 1½ tab by mouth three times a day after meals x 7 days,chlordiazepoxide,10,mg,1.5,,tablet,tablet,oral,3,1,day,after_meal,0,7,day
+g013,generated,grammar:eu,isosorbide mononitrate 100 mg S 1dd II caps o.n p.r.n 7 days.,isosorbide mononitrate,100,mg,2,,capsule,capsule,,1,1,day,night,1,7,day
+g014,generated,grammar:eu,Levocetirizine 20 mg S t.d.d. 1 - 2 capsule pc,levocetirizine,20,mg,1,2,capsule,capsule,,3,1,day,after_meal,0,,
+g015,generated,grammar:eu,Sapropterin 100 mg S. 2dd I tabs 10 days,sapropterin,100,mg,1,,tablet,tablet,,2,1,day,none,0,10,day
+g016,generated,grammar:eu,Desloratadine 100 mg S. q.d.d 1 - 2 tab,desloratadine,100,mg,1,2,tablet,tablet,,4,1,day,none,0,,
+g017,generated,grammar:us,prucalopride 250 mg 1 capsule p.o. three times a day ac,prucalopride,250,mg,1,,capsule,capsule,oral,3,1,day,before_meal,0,,
+g018,generated,grammar:eu,Gabapentin 25 mg S i dd 1-2 tab. hs,gabapentin,25,mg,1,2,tablet,tablet,,1,1,day,bedtime,0,,
+g019,generated,grammar:us,calcium  carbonate  50 mg take 1-2 tab. by mouth twice a day pc for 7 days,calcium carbonate,50,mg,1,2,tablet,tablet,oral,2,1,day,after_meal,0,7,day
+g020,generated,grammar:eu,dexbrompheniramine 25 mg S. q.d.d II tab. d.c. 10 days,dexbrompheniramine,25,mg,2,,tablet,tablet,,4,1,day,with_meal,0,10,day
+g021,generated,grammar:us,diphenhydramine 10 mg 1-2 cap by mouth q6h for 5 days,diphenhydramine,10,mg,1,2,capsule,capsule,oral,1,6,hour,none,0,5,day
+g022,generated,grammar:us,Sitagliptin  500  mg take II cap b.i.d. a.c. for 5 days,sitagliptin,500,mg,2,,capsule,capsule,,2,1,day,before_meal,0,5,day
+g023,generated,grammar:eu,Bisoprolol 10 mg S iv dd ss tabs a.c,bisoprolol,10,mg,0.5,,tablet,tablet,,4,1,day,before_meal,0,,
+g024,generated,grammar:eu,Solifenacin 25 mg S iii dd i tabs p.c. 5 days,solifenacin,25,mg,1,,tablet,tablet,,3,1,day,after_meal,0,5,day
+g025,generated,grammar:us,Diltiazem 250 mg take ½ tablet qid,diltiazem,250,mg,0.5,,tablet,tablet,,4,1,day,none,0,,
+g026,generated,grammar:eu,Valganciclovir 250 mg S. 1 dd 1.5 tablet p.c 7 days,valganciclovir,250,mg,1.5,,tablet,tablet,,1,1,day,after_meal,0,7,day
+g027,generated,grammar:eu,clindamycin 10 mg 4 d.d. 1 - 2 cap. p.c 5 days.,clindamycin,10,mg,1,2,capsule,capsule,,4,1,day,after_meal,0,5,day
+g028,generated,grammar:eu,valacyclovir 50 mg t.d.d. 2 tab. d.c..,valacyclovir,50,mg,2,,tablet,tablet,,3,1,day,with_meal,0,,
+g029,generated,grammar:eu,Letrozole  500  mg S 2 d.d. 0.5 tabs d.c,letrozole,500,mg,0.5,,tablet,tablet,,2,1,day,with_meal,0,,
+g030,generated,grammar:eu,Fesoterodine 25 mg b.d.d 2 cap ac,fesoterodine,25,mg,2,,capsule,capsule,,2,1,day,before_meal,0,,
+g031,generated,grammar:eu,dofetilide 250 mg S i dd I tab,dofetilide,250,mg,1,,tablet,tablet,,1,1,day,none,0,,
+g032,generated,grammar:us,clobazam 5 mg I capsule q 8 h prn,clobazam,5,mg,1,,capsule,capsule,,1,8,hour,none,1,,
+g033,generated,grammar:eu,Tamoxifen 5 mg S. s.d.d I caps o.n,tamoxifen,5,mg,1,,capsule,capsule,,1,1,day,night,0,,
+g034,generated,grammar:eu,DEXBROMPHENIRAMINE 500 MG II DD 2 TABLET 7 DAYS.,dexbrompheniramine,500,mg,2,,tablet,tablet,,2,1,day,none,0,7,day
+g035,generated,grammar:us,Mirabegron 500 mg take 1 capsule po q6h,mirabegron,500,mg,1,,capsule,capsule,oral,1,6,hour,none,0,,
+g036,generated,grammar:eu,Dexlansoprazole 5 mg S 3 dd1 - 2 cap. prn.,dexlansoprazole,5,mg,1,2,capsule,capsule,,3,1,day,none,1,,
+g037,generated,grammar:eu,TROSPIUM  CHLORIDE  10 MG S 1DD SS TABLET A.C.,trospium chloride,10,mg,0.5,,tablet,tablet,,1,1,day,before_meal,0,,
+g038,generated,grammar:us,Trazodone 100 mg 1-2 capsule three times a day before meals,trazodone,100,mg,1,2,capsule,capsule,,3,1,day,before_meal,0,,
+g039,generated,grammar:us,Dapagliflozin 250 mg take 1 - 2 caps b.i.d. after meals,dapagliflozin,250,mg,1,2,capsule,capsule,,2,1,day,after_meal,0,,
+g040,generated,grammar:eu,Famotidine 50 mg S s.d.d 2 caps a.c 10 days,famotidine,50,mg,2,,capsule,capsule,,1,1,day,before_meal,0,10,day
+g041,generated,grammar:eu,Telmisartan 100 mg S 3dd II capsule p.c,telmisartan,100,mg,2,,capsule,capsule,,3,1,day,after_meal,0,,
+g042,generated,grammar:eu,Dexbrompheniramine 50 mg S. ii dd 1-2 capsule,dexbrompheniramine,50,mg,1,2,capsule,capsule,,2,1,day,none,0,,
+g043,generated,grammar:us,Lithium  250  mg take II caps PO tid for 7 days,lithium,250,mg,2,,capsule,capsule,oral,3,1,day,none,0,7,day
+g044,generated,grammar:eu,Posaconazole 5 mg S 2 d.d. 1 1/2 tabs a.c. p.r.n 7 days,posaconazole,5,mg,1.5,,tablet,tablet,,2,1,day,before_meal,1,7,day
+g045,generated,grammar:eu,sunitinib malate 500 mg 1 d.d. 1 cap d.c p.r.n,sunitinib malate,500,mg,1,,capsule,capsule,,1,1,day,with_meal,1,,
+g046,generated,grammar:eu,doxepin 50 mg S. q.d.d. 2 cap p.c.,doxepin,50,mg,2,,capsule,capsule,,4,1,day,after_meal,0,,
+g047,generated,grammar:eu,PROGESTERONE 100 MG S Q.D.D. SS TABLET 5 DAYS,progesterone,100,mg,0.5,,tablet,tablet,,4,1,day,none,0,5,day
+g048,generated,grammar:us,ciprofloxacin 500 mg 2 tabs every 8 hours for 10 days.,ciprofloxacin,500,mg,2,,tablet,tablet,,1,8,hour,none,0,10,day
+g049,generated,grammar:eu,Gabapentin 25 mg S. s.d.d. II tab.,gabapentin,25,mg,2,,tablet,tablet,,1,1,day,none,0,,
+g050,generated,grammar:eu,Tamsulosin 500 mg S. i dd 1 - 2 cap. o.m,tamsulosin,500,mg,1,2,capsule,capsule,,1,1,day,morning,0,,
+g051,generated,grammar:eu,Sapropterin 5 mg s.d.d. 2 cap a.c.,sapropterin,5,mg,2,,capsule,capsule,,1,1,day,before_meal,0,,
+g052,generated,grammar:eu,Tetrabenazine 5 mg S 1 dd i tab 7 days,tetrabenazine,5,mg,1,,tablet,tablet,,1,1,day,none,0,7,day
+g053,generated,grammar:eu,nitrofurantoin 100 mg S. q.d.d 1 capsule d.c. 5 days,nitrofurantoin,100,mg,1,,capsule,capsule,,4,1,day,with_meal,0,5,day
+g054,generated,grammar:us,nevirapine 50 mg i caps PO once daily at bedtime for 5 days,nevirapine,50,mg,1,,capsule,capsule,oral,1,1,day,bedtime,0,5,day
+g055,generated,grammar:eu,Ciprofloxacin 50 mg 1 dd1-2 tabs h.s 5 days,ciprofloxacin,50,mg,1,2,tablet,tablet,,1,1,day,bedtime,0,5,day
+g056,generated,grammar:eu,Alprazolam 50 mg S q.d.d 1-2 tablet 7 days,alprazolam,50,mg,1,2,tablet,tablet,,4,1,day,none,0,7,day
+g057,generated,grammar:eu,Morphine 250 mg 3 dd 1½ tab d.c.,morphine,250,mg,1.5,,tablet,tablet,,3,1,day,with_meal,0,,
+g058,generated,grammar:eu,CLOPIDOGREL 250 MG S 3DD SS TAB. AC 5 DAYS.,clopidogrel,250,mg,0.5,,tablet,tablet,,3,1,day,before_meal,0,5,day
+g059,generated,grammar:eu,benzonatate 5 mg 2dd2 capsule ac,benzonatate,5,mg,2,,capsule,capsule,,2,1,day,before_meal,0,,
+g060,generated,grammar:eu,Buspirone 50 mg S. 4dd ii capsule d.c.,buspirone,50,mg,2,,capsule,capsule,,4,1,day,with_meal,0,,
+g061,generated,grammar:eu,Prazosin 25 mg S. t.d.d 1.5 tablet a.c. 5 days,prazosin,25,mg,1.5,,tablet,tablet,,3,1,day,before_meal,0,5,day
+g062,generated,grammar:eu,TERBINAFINE 50 MG IV DD I TAB. P.C.,terbinafine,50,mg,1,,tablet,tablet,,4,1,day,after_meal,0,,
+g063,generated,grammar:us,Prednisone  5  mg 1/2 tabs qd,prednisone,5,mg,0.5,,tablet,tablet,,1,1,day,none,0,,
+g064,generated,grammar:eu,PREGABALIN 250 MG S. 3DD I CAP. 7 DAYS,pregabalin,250,mg,1,,capsule,capsule,,3,1,day,none,0,7,day
+g065,generated,grammar:eu,diazepam 5 mg S. 4 dd1 tablet pc 10 days.,diazepam,5,mg,1,,tablet,tablet,,4,1,day,after_meal,0,10,day
+g066,generated,grammar:us,Magnesium Oxide 25 mg take 1-2 tab every 8 hours x 10 days,magnesium oxide,25,mg,1,2,tablet,tablet,,1,8,hour,none,0,10,day
+g067,generated,grammar:eu,Tenofovir Disoproxil 20 mg S. q.d.d 1 - 2 tabs d.c prn,tenofovir disoproxil,20,mg,1,2,tablet,tablet,,4,1,day,with_meal,1,,
+g068,generated,grammar:eu,anastrozole 50 mg t.d.d. 1½ tablet p.c.,anastrozole,50,mg,1.5,,tablet,tablet,,3,1,day,after_meal,0,,
+g069,generated,grammar:eu,Terbinafine 500 mg S. s.d.d i tab p.c.,terbinafine,500,mg,1,,tablet,tablet,,1,1,day,after_meal,0,,
+g070,generated,grammar:us,Montelukast 500 mg take 1 - 2 tab po q.i.d. a.c.,montelukast,500,mg,1,2,tablet,tablet,oral,4,1,day,before_meal,0,,
+g071,generated,grammar:eu,Lacosamide 5 mg S. t.d.d II caps p.c.,lacosamide,5,mg,2,,capsule,capsule,,3,1,day,after_meal,0,,
+g072,generated,grammar:eu,Acetaminophen 10 mg S s.d.d 1/2 tablet pc 7 days,acetaminophen,10,mg,0.5,,tablet,tablet,,1,1,day,after_meal,0,7,day
+g073,generated,grammar:eu,buspirone 20 mg iii dd ii capsule,buspirone,20,mg,2,,capsule,capsule,,3,1,day,none,0,,
+g074,generated,grammar:eu,Brivaracetam  500  mg S. b.d.d. 1 1/2 tabs 10 days,brivaracetam,500,mg,1.5,,tablet,tablet,,2,1,day,none,0,10,day
+g075,generated,grammar:eu,Pramipexole 100 mg b.d.d. 1.5 tablet d.c. 5 days,pramipexole,100,mg,1.5,,tablet,tablet,,2,1,day,with_meal,0,5,day
+g076,generated,grammar:us,Mirtazapine 5 mg i capsule p.o. t.i.d. a.c.,mirtazapine,5,mg,1,,capsule,capsule,oral,3,1,day,before_meal,0,,
+g077,generated,grammar:eu,Prasugrel  50  mg S t.d.d 1 - 2 cap. 7 days.,prasugrel,50,mg,1,2,capsule,capsule,,3,1,day,none,0,7,day
+g078,generated,grammar:us,Fexofenadine 25 mg 1/2 tabs p.o. three times a day a.c. for 5 days,fexofenadine,25,mg,0.5,,tablet,tablet,oral,3,1,day,before_meal,0,5,day
+g079,generated,grammar:us,Celecoxib 500 mg take 1 capsule daily with meals for 5 days,celecoxib,500,mg,1,,capsule,capsule,,1,1,day,with_meal,0,5,day
+g080,generated,grammar:eu,dimethyl fumarate 20 mg S. iii dd 1/2 tablet pc,dimethyl fumarate,20,mg,0.5,,tablet,tablet,,3,1,day,after_meal,0,,
+g081,generated,grammar:us,etodolac 5 mg ii cap po q12h as needed for 10 days,etodolac,5,mg,2,,capsule,capsule,oral,1,12,hour,none,1,10,day
+g082,generated,grammar:us,Divalproex 25 mg take 1 tab PO q.i.d. a.c.,divalproex,25,mg,1,,tablet,tablet,oral,4,1,day,before_meal,0,,
+g083,generated,grammar:eu,Ketoconazole  20  mg s.d.d 2 caps o.m 7 days,ketoconazole,20,mg,2,,capsule,capsule,,1,1,day,morning,0,7,day
+g084,generated,grammar:eu,Fluvoxamine 25 mg b.d.d. I cap 10 days.,fluvoxamine,25,mg,1,,capsule,capsule,,2,1,day,none,0,10,day
+g085,generated,grammar:eu,apixaban 10 mg S 3dd II caps a.c.,apixaban,10,mg,2,,capsule,capsule,,3,1,day,before_meal,0,,
+g086,generated,grammar:us,calcitriol  10  mg take 1 - 2 tabs by mouth every 12 hours x 5 days,calcitriol,10,mg,1,2,tablet,tablet,oral,1,12,hour,none,0,5,day
+g087,generated,grammar:us,Gabapentin 50 mg take 2 caps p.o. once daily,gabapentin,50,mg,2,,capsule,capsule,oral,1,1,day,none,0,,
+g088,generated,grammar:eu,Omeprazole 20 mg S b.d.d. 1 - 2 tablet prn 7 days,omeprazole,20,mg,1,2,tablet,tablet,,2,1,day,none,1,7,day
+g089,generated,grammar:us,sirolimus 500 mg take 1/2 tab po three times a day with food for 7 days.,sirolimus,500,mg,0.5,,tablet,tablet,oral,3,1,day,with_meal,0,7,day
+g090,generated,grammar:us,DIPHENHYDRAMINE 10 MG 0.5 TABLET PO Q.I.D. PC PRN,diphenhydramine,10,mg,0.5,,tablet,tablet,oral,4,1,day,after_meal,1,,
+g091,generated,grammar:us,Naproxen 50 mg take 0.5 tab p.o. every 12 hours prn x 10 days,naproxen,50,mg,0.5,,tablet,tablet,oral,1,12,hour,none,1,10,day
+g092,generated,grammar:us,Ketorolac 500 mg take 1 - 2 caps q6h,ketorolac,500,mg,1,2,capsule,capsule,,1,6,hour,none,0,,
+g093,generated,grammar:eu,Lithium 20 mg 4 dd 2 cap.,lithium,20,mg,2,,capsule,capsule,,4,1,day,none,0,,
+g094,generated,grammar:us,lacosamide 10 mg take I cap PO 2 times daily a.c. as needed,lacosamide,10,mg,1,,capsule,capsule,oral,2,1,day,before_meal,1,,
+g095,generated,grammar:eu,tenofovir disoproxil 10 mg S. 3 d.d. 2 tab d.c. 7 days,tenofovir disoproxil,10,mg,2,,tablet,tablet,,3,1,day,with_meal,0,7,day
+g096,generated,grammar:eu,pravastatin 250 mg 2dd 1 capsule d.c,pravastatin,250,mg,1,,capsule,capsule,,2,1,day,with_meal,0,,
+g097,generated,grammar:us,Dexlansoprazole 5 mg 1 - 2 tabs by mouth tid before meals,dexlansoprazole,5,mg,1,2,tablet,tablet,oral,3,1,day,before_meal,0,,
+g098,generated,grammar:eu,Escitalopram 25 mg S q.d.d. i tab pc,escitalopram,25,mg,1,,tablet,tablet,,4,1,day,after_meal,0,,
+g099,generated,grammar:eu,Levothyroxine 10 mg t.d.d. 1 - 2 capsule d.c. 7 days,levothyroxine,10,mg,1,2,capsule,capsule,,3,1,day,with_meal,0,7,day
+g100,generated,grammar:eu,Loperamide 50 mg S i dd 1 caps o.n 10 days,loperamide,50,mg,1,,capsule,capsule,,1,1,day,night,0,10,day
+g101,generated,grammar:us,ZONISAMIDE 100 MG TAKE II TAB. PO THREE TIMES A DAY WITH FOOD,zonisamide,100,mg,2,,tablet,tablet,oral,3,1,day,with_meal,0,,
+g102,generated,grammar:eu,Methylphenidate 100 mg S. 1dd II tablet o.n 5 days,methylphenidate,100,mg,2,,tablet,tablet,,1,1,day,night,0,5,day
+g103,generated,grammar:eu,INDOMETHACIN  20  MG T.D.D I CAP. AC,indomethacin,20,mg,1,,capsule,capsule,,3,1,day,before_meal,0,,
+g104,generated,grammar:eu,Ropinirole 100 mg S. 2 dd 1 - 2 tab pc,ropinirole,100,mg,1,2,tablet,tablet,,2,1,day,after_meal,0,,
+g105,generated,grammar:eu,nebivolol 250 mg 2 dd 1.5 tablet 7 days,nebivolol,250,mg,1.5,,tablet,tablet,,2,1,day,none,0,7,day
+g106,generated,grammar:us,Clonazepam 25 mg 1 tabs PO bid with food,clonazepam,25,mg,1,,tablet,tablet,oral,2,1,day,with_meal,0,,
+g107,generated,grammar:eu,acitretin  500  mg s.d.d 1 tablet,acitretin,500,mg,1,,tablet,tablet,,1,1,day,none,0,,
+g108,generated,grammar:us,Benazepril 25 mg take 1-2 tab. po qid as needed x 10 days,benazepril,25,mg,1,2,tablet,tablet,oral,4,1,day,none,1,10,day
+g109,generated,grammar:us,Carbamazepine  25  mg take 0.5 tab. p.o. 2 times daily ac x 10 days,carbamazepine,25,mg,0.5,,tablet,tablet,oral,2,1,day,before_meal,0,10,day
+g110,generated,grammar:eu,Minocycline 10 mg S 4 dd I cap. ac 7 days,minocycline,10,mg,1,,capsule,capsule,,4,1,day,before_meal,0,7,day
+g111,generated,grammar:eu,colchicine 5 mg S. 4 dd I caps a.c.,colchicine,5,mg,1,,capsule,capsule,,4,1,day,before_meal,0,,
+g112,generated,grammar:us,Propranolol 500 mg take 1-2 cap daily with meals,propranolol,500,mg,1,2,capsule,capsule,,1,1,day,with_meal,0,,
+g113,generated,grammar:us,Ketoconazole 50 mg 1 - 2 capsule once daily with food prn x 7 days,ketoconazole,50,mg,1,2,capsule,capsule,,1,1,day,with_meal,1,7,day
+g114,generated,grammar:us,TERIFLUNOMIDE 250 MG TAKE II CAPS PO Q8H,teriflunomide,250,mg,2,,capsule,capsule,oral,1,8,hour,none,0,,
+g115,generated,grammar:eu,Norethindrone 25 mg S. 1 dd ii tabs 7 days,norethindrone,25,mg,2,,tablet,tablet,,1,1,day,none,0,7,day
+g116,generated,grammar:eu,Tadalafil 20 mg 2dd II tabs s.n.s 5 days.,tadalafil,20,mg,2,,tablet,tablet,,2,1,day,none,1,5,day
+g117,generated,grammar:eu,Benazepril  25  mg S. 1dd1.5 tabs o.n,benazepril,25,mg,1.5,,tablet,tablet,,1,1,day,night,0,,
+g118,generated,grammar:eu,BICALUTAMIDE  100  MG S 3DD 1 - 2 TABLET D.C,bicalutamide,100,mg,1,2,tablet,tablet,,3,1,day,with_meal,0,,
+g119,generated,grammar:us,terbinafine 10 mg 1-2 cap. bid x 7 days,terbinafine,10,mg,1,2,capsule,capsule,,2,1,day,none,0,7,day
+g120,generated,grammar:eu,ESLICARBAZEPINE 500 MG S 4 D.D. 0.5 TABLET P.C 10 DAYS,eslicarbazepine,500,mg,0.5,,tablet,tablet,,4,1,day,after_meal,0,10,day
+g121,generated,grammar:us,Atenolol 10 mg take 1 - 2 capsule p.o. q6h,atenolol,10,mg,1,2,capsule,capsule,oral,1,6,hour,none,0,,
+g122,generated,grammar:us,Colchicine 25 mg I caps p.o. q 8 h,colchicine,25,mg,1,,capsule,capsule,oral,1,8,hour,none,0,,
+g123,generated,grammar:us,Sapropterin 50 mg I capsule PO qd,sapropterin,50,mg,1,,capsule,capsule,oral,1,1,day,none,0,,
+g124,generated,grammar:us,Liothyronine 50 mg take II caps PO every 6 hours for 5 days,liothyronine,50,mg,2,,capsule,capsule,oral,1,6,hour,none,0,5,day
+g125,generated,grammar:eu,Calcium Carbonate 5 mg S iii dd 1.5 tabs p.c,calcium carbonate,5,mg,1.5,,tablet,tablet,,3,1,day,after_meal,0,,
+g126,generated,grammar:us,tizanidine 5 mg 1 - 2 capsule PO qd hs for 7 days,tizanidine,5,mg,1,2,capsule,capsule,oral,1,1,day,bedtime,0,7,day
+g127,generated,grammar:us,BICALUTAMIDE 100 MG 1 - 2 CAP PO T.I.D. PC X 5 DAYS,bicalutamide,100,mg,1,2,capsule,capsule,oral,3,1,day,after_meal,0,5,day
+g128,generated,grammar:us,Calcitriol 10 mg I cap. by mouth q12h as needed for 5 days,calcitriol,10,mg,1,,capsule,capsule,oral,1,12,hour,none,1,5,day
+g129,generated,grammar:eu,potassium chloride 5 mg s.d.d. i capsule a.c 5 days,potassium chloride,5,mg,1,,capsule,capsule,,1,1,day,before_meal,0,5,day
+g130,generated,grammar:us,Fluvastatin  25  mg take 1 - 2 tab po 2 times daily prn for 7 days,fluvastatin,25,mg,1,2,tablet,tablet,oral,2,1,day,none,1,7,day
+g131,generated,grammar:eu,clindamycin 500 mg 1 d.d. II caps o.m,clindamycin,500,mg,2,,capsule,capsule,,1,1,day,morning,0,,
+g132,generated,grammar:us,glipizide 100 mg take I cap. b.i.d. for 10 days,glipizide,100,mg,1,,capsule,capsule,,2,1,day,none,0,10,day
+g133,generated,grammar:eu,Bicalutamide 500 mg S 1 dd II tab a.c. 7 days.,bicalutamide,500,mg,2,,tablet,tablet,,1,1,day,before_meal,0,7,day
+g134,generated,grammar:eu,omega acid ethyl esters 25 mg S 3 d.d. 1-2 capsule a.c 7 days.,omega acid ethyl esters,25,mg,1,2,capsule,capsule,,3,1,day,before_meal,0,7,day
+g135,generated,grammar:eu,Dutasteride 25 mg S. iii dd I tabs a.c 5 days,dutasteride,25,mg,1,,tablet,tablet,,3,1,day,before_meal,0,5,day
+g136,generated,grammar:us,Tacrolimus 100 mg 2 cap. every 6 hours x 7 days.,tacrolimus,100,mg,2,,capsule,capsule,,1,6,hour,none,0,7,day
+g137,generated,grammar:us,Colchicine 500 mg take i capsule po every 12 hours prn x 7 days,colchicine,500,mg,1,,capsule,capsule,oral,1,12,hour,none,1,7,day
+g138,generated,grammar:eu,Eszopiclone 50 mg S iv dd ss tablet p.c 7 days,eszopiclone,50,mg,0.5,,tablet,tablet,,4,1,day,after_meal,0,7,day
+g139,generated,grammar:eu,pazopanib 10 mg S. s.d.d 2 tab d.c. 5 days,pazopanib,10,mg,2,,tablet,tablet,,1,1,day,with_meal,0,5,day
+g140,generated,grammar:eu,Lisdexamfetamine 5 mg S b.d.d ½ tablet ac 7 days,lisdexamfetamine,5,mg,0.5,,tablet,tablet,,2,1,day,before_meal,0,7,day
+g141,generated,grammar:us,clonidine 5 mg ii tablet p.o. t.i.d. as needed for 10 days,clonidine,5,mg,2,,tablet,tablet,oral,3,1,day,none,1,10,day
+g142,generated,grammar:eu,lacosamide 250 mg 1dd 1-2 capsule d.c 5 days,lacosamide,250,mg,1,2,capsule,capsule,,1,1,day,with_meal,0,5,day
+g143,generated,grammar:us,prazosin 5 mg take i tab. p.o. q12h x 10 days,prazosin,5,mg,1,,tablet,tablet,oral,1,12,hour,none,0,10,day
+g144,generated,grammar:eu,Zaleplon 10 mg S. 2 dd 1-2 cap. prn 10 days.,zaleplon,10,mg,1,2,capsule,capsule,,2,1,day,none,1,10,day
+g145,generated,grammar:us,Phenylephrine 250 mg take II cap. po q.i.d. with meals x 7 days,phenylephrine,250,mg,2,,capsule,capsule,oral,4,1,day,with_meal,0,7,day
+g146,generated,grammar:eu,MECLIZINE 25 MG II DD 1.5 TAB. A.C,meclizine,25,mg,1.5,,tablet,tablet,,2,1,day,before_meal,0,,
+g147,generated,grammar:eu,Hydroxyzine 25 mg S. s.d.d. ii cap d.c 7 days,hydroxyzine,25,mg,2,,capsule,capsule,,1,1,day,with_meal,0,7,day
+g148,generated,grammar:us,eslicarbazepine 50 mg i capsule by mouth t.i.d. after meals,eslicarbazepine,50,mg,1,,capsule,capsule,oral,3,1,day,after_meal,0,,
+g149,generated,grammar:eu,Diphenhydramine 250 mg S. 4 dd 1 cap p.c,diphenhydramine,250,mg,1,,capsule,capsule,,4,1,day,after_meal,0,,
+g150,generated,grammar:eu,Benazepril  50  mg S. 2 d.d. 1-2 tab. p.c 7 days,benazepril,50,mg,1,2,tablet,tablet,,2,1,day,after_meal,0,7,day
+g151,generated,grammar:us,Cyproheptadine 25 mg 1 1/2 tabs p.o. q.i.d. before meals for 7 days,cyproheptadine,25,mg,1.5,,tablet,tablet,oral,4,1,day,before_meal,0,7,day
+g152,generated,grammar:eu,DASATINIB 5 MG 2 D.D. I CAP P.C,dasatinib,5,mg,1,,capsule,capsule,,2,1,day,after_meal,0,,
+g153,generated,grammar:us,nitrofurantoin 20 mg take 1 - 2 cap PO twice a day before meals,nitrofurantoin,20,mg,1,2,capsule,capsule,oral,2,1,day,before_meal,0,,
+g154,generated,grammar:us,Azithromycin 100 mg 1-2 cap by mouth q6h as needed x 7 days,azithromycin,100,mg,1,2,capsule,capsule,oral,1,6,hour,none,1,7,day
+g155,generated,grammar:us,Eszopiclone 5 mg i cap tid ac as needed for 10 days,eszopiclone,5,mg,1,,capsule,capsule,,3,1,day,before_meal,1,10,day
+g156,generated,grammar:eu,Sodium Chloride 250 mg 2dd I tablet d.c 7 days,sodium chloride,250,mg,1,,tablet,tablet,,2,1,day,with_meal,0,7,day
+g157,generated,grammar:eu,KETOCONAZOLE 20 MG S 3 D.D. 2 TABLET P.C. 7 DAYS,ketoconazole,20,mg,2,,tablet,tablet,,3,1,day,after_meal,0,7,day
+g158,generated,grammar:us,fluvoxamine 10 mg take 1 - 2 cap. every day at bedtime,fluvoxamine,10,mg,1,2,capsule,capsule,,1,1,day,bedtime,0,,
+g159,generated,grammar:us,PIROXICAM 50 MG 1-2 CAP BY MOUTH DAILY HS,piroxicam,50,mg,1,2,capsule,capsule,oral,1,1,day,bedtime,0,,
+g160,generated,grammar:eu,Sertraline 250 mg S. s.d.d. 1-2 tablet p.c prn,sertraline,250,mg,1,2,tablet,tablet,,1,1,day,after_meal,1,,
+g161,generated,grammar:us,METHYLPHENIDATE 500 MG 1/2 TABLET PO ONCE DAILY,methylphenidate,500,mg,0.5,,tablet,tablet,oral,1,1,day,none,0,,
+g162,generated,grammar:us,Primidone  500  mg ½ tab PO qid with meals,primidone,500,mg,0.5,,tablet,tablet,oral,4,1,day,with_meal,0,,
+g163,generated,grammar:eu,Baclofen 250 mg S. 4 d.d. i cap 7 days,baclofen,250,mg,1,,capsule,capsule,,4,1,day,none,0,7,day
+g164,generated,grammar:eu,irbesartan 10 mg iii dd 1 cap.,irbesartan,10,mg,1,,capsule,capsule,,3,1,day,none,0,,
+g165,generated,grammar:us,naproxen 100 mg take 1 cap p.o. q.i.d.,naproxen,100,mg,1,,capsule,capsule,oral,4,1,day,none,0,,
+g166,generated,grammar:eu,Ciprofloxacin 5 mg S 2 d.d. 1 1/2 tab. d.c,ciprofloxacin,5,mg,1.5,,tablet,tablet,,2,1,day,with_meal,0,,
+g167,generated,grammar:eu,Valsartan  5  mg S. s.d.d I tabs h.s p.r.n,valsartan,5,mg,1,,tablet,tablet,,1,1,day,bedtime,1,,
+g168,generated,grammar:us,glipizide  20  mg 1 tablet by mouth every 6 hours,glipizide,20,mg,1,,tablet,tablet,oral,1,6,hour,none,0,,
+g169,generated,grammar:eu,Fexofenadine 20 mg S. 1 dd1 - 2 cap. s.n.s 5 days,fexofenadine,20,mg,1,2,capsule,capsule,,1,1,day,none,1,5,day
+g170,generated,grammar:us,Famotidine 10 mg II tab once daily prn for 7 days,famotidine,10,mg,2,,tablet,tablet,,1,1,day,none,1,7,day
+g171,generated,grammar:eu,doxazosin 10 mg 2dd 1-2 caps a.c. 10 days,doxazosin,10,mg,1,2,capsule,capsule,,2,1,day,before_meal,0,10,day
+g172,generated,grammar:us,carbinoxamine  5  mg I tab. PO q6h prn x 10 days,carbinoxamine,5,mg,1,,tablet,tablet,oral,1,6,hour,none,1,10,day
+g173,generated,grammar:us,omega acid ethyl esters 20 mg take 1 1/2 tablet twice a day a.c.,omega acid ethyl esters,20,mg,1.5,,tablet,tablet,,2,1,day,before_meal,0,,
+g174,generated,grammar:us,Sapropterin 10 mg take 2 capsule tid pc,sapropterin,10,mg,2,,capsule,capsule,,3,1,day,after_meal,0,,
+g175,generated,grammar:us,abiraterone  10  mg II tab. by mouth qid with meals as needed,abiraterone,10,mg,2,,tablet,tablet,oral,4,1,day,with_meal,1,,
+g176,generated,grammar:eu,Flecainide 20 mg S s.d.d. I cap o.n 10 days,flecainide,20,mg,1,,capsule,capsule,,1,1,day,night,0,10,day
+g177,generated,grammar:eu,bicalutamide 100 mg S. 3 d.d. ii capsule d.c,bicalutamide,100,mg,2,,capsule,capsule,,3,1,day,with_meal,0,,
+g178,generated,grammar:us,Spironolactone  10  mg take 1 - 2 cap by mouth once daily at bedtime,spironolactone,10,mg,1,2,capsule,capsule,oral,1,1,day,bedtime,0,,
+g179,generated,grammar:eu,PROGESTERONE 25 MG 2DD II CAPS A.C.,progesterone,25,mg,2,,capsule,capsule,,2,1,day,before_meal,0,,
+g180,generated,grammar:us,Raloxifene  10  mg ii tab po every 6 hours,raloxifene,10,mg,2,,tablet,tablet,oral,1,6,hour,none,0,,
+g181,generated,grammar:eu,CLONIDINE  500  MG S B.D.D I TAB. P.C. 7 DAYS,clonidine,500,mg,1,,tablet,tablet,,2,1,day,after_meal,0,7,day
+g182,generated,grammar:eu,Doxycycline 10 mg 1dd ½ tabs o.m prn 10 days,doxycycline,10,mg,0.5,,tablet,tablet,,1,1,day,morning,1,10,day
+g183,generated,grammar:us,Diphenhydramine 10 mg 1 - 2 tab p.o. every day hs,diphenhydramine,10,mg,1,2,tablet,tablet,oral,1,1,day,bedtime,0,,
+g184,generated,grammar:eu,Dapagliflozin 500 mg t.d.d. 1 caps,dapagliflozin,500,mg,1,,capsule,capsule,,3,1,day,none,0,,
+g185,generated,grammar:eu,rabeprazole  5  mg S. 1dd ii tab p.c. 5 days,rabeprazole,5,mg,2,,tablet,tablet,,1,1,day,after_meal,0,5,day
+g186,generated,grammar:us,Pregabalin 25 mg take 1 1/2 tab by mouth q8h,pregabalin,25,mg,1.5,,tablet,tablet,oral,1,8,hour,none,0,,
+g187,generated,grammar:us,Clopidogrel 50 mg II cap. po every 12 hours x 10 days,clopidogrel,50,mg,2,,capsule,capsule,oral,1,12,hour,none,0,10,day
+g188,generated,grammar:eu,DEFERASIROX 10 MG S. 3 DD II TAB D.C 5 DAYS.,deferasirox,10,mg,2,,tablet,tablet,,3,1,day,with_meal,0,5,day
+g189,generated,grammar:eu,Tamsulosin 500 mg S i dd ii cap. d.c.,tamsulosin,500,mg,2,,capsule,capsule,,1,1,day,with_meal,0,,
+g190,generated,grammar:us,Tamsulosin 10 mg 1 - 2 tab. po q12h,tamsulosin,10,mg,1,2,tablet,tablet,oral,1,12,hour,none,0,,
+g191,generated,grammar:eu,flecainide 500 mg S t.d.d. ½ tab pc 10 days,flecainide,500,mg,0.5,,tablet,tablet,,3,1,day,after_meal,0,10,day
+g192,generated,grammar:eu,Mesalamine 5 mg iv dd ii cap.,mesalamine,5,mg,2,,capsule,capsule,,4,1,day,none,0,,
+g193,generated,grammar:us,MEMANTINE 5 MG II CAPS P.O. TID BEFORE MEALS X 7 DAYS,memantine,5,mg,2,,capsule,capsule,oral,3,1,day,before_meal,0,7,day
+g194,generated,grammar:eu,Fingolimod 10 mg 2 dd 0.5 tablet ac 5 days,fingolimod,10,mg,0.5,,tablet,tablet,,2,1,day,before_meal,0,5,day
+g195,generated,grammar:us,docusate 10 mg take 2 tablet PO b.i.d.,docusate,10,mg,2,,tablet,tablet,oral,2,1,day,none,0,,
+g196,generated,grammar:us,valganciclovir 100 mg ½ tab po daily at bedtime x 5 days,valganciclovir,100,mg,0.5,,tablet,tablet,oral,1,1,day,bedtime,0,5,day
+g197,generated,grammar:eu,FOLIC ACID 20 MG I DD II TAB. HS PRN,folic acid,20,mg,2,,tablet,tablet,,1,1,day,bedtime,1,,
+g198,generated,grammar:eu,Colchicine 50 mg S. 3 dd 1-2 tab d.c.,colchicine,50,mg,1,2,tablet,tablet,,3,1,day,with_meal,0,,
+g199,generated,grammar:eu,BUDESONIDE  50  MG T.D.D. II CAP. A.C,budesonide,50,mg,2,,capsule,capsule,,3,1,day,before_meal,0,,
+g200,generated,grammar:us,losartan 500 mg take 1-2 caps q.i.d. with meals x 10 days.,losartan,500,mg,1,2,capsule,capsule,,4,1,day,with_meal,0,10,day
+g201,generated,grammar:eu,Fesoterodine 10 mg S 1 d.d. 1 - 2 cap d.c prn 5 days.,fesoterodine,10,mg,1,2,capsule,capsule,,1,1,day,with_meal,1,5,day
+g202,generated,grammar:eu,Lansoprazole  100  mg S 2dd ii tab. a.c,lansoprazole,100,mg,2,,tablet,tablet,,2,1,day,before_meal,0,,
+g203,generated,grammar:eu,TAMSULOSIN 5 MG S. IV DD 1-2 CAP D.C,tamsulosin,5,mg,1,2,capsule,capsule,,4,1,day,with_meal,0,,
+g204,generated,grammar:us,Pravastatin 500 mg ss tablet by mouth q8h for 5 days,pravastatin,500,mg,0.5,,tablet,tablet,oral,1,8,hour,none,0,5,day
+g205,generated,grammar:us,esomeprazole 20 mg 2 tabs PO q12h,esomeprazole,20,mg,2,,tablet,tablet,oral,1,12,hour,none,0,,
+g206,generated,grammar:eu,Dapagliflozin 250 mg S b.d.d. 2 tab pc 5 days,dapagliflozin,250,mg,2,,tablet,tablet,,2,1,day,after_meal,0,5,day
+g207,generated,grammar:eu,Potassium Chloride 20 mg b.d.d. 1½ tablet.,potassium chloride,20,mg,1.5,,tablet,tablet,,2,1,day,none,0,,
+g208,generated,grammar:eu,Levocetirizine  250  mg S. ii dd 2 cap,levocetirizine,250,mg,2,,capsule,capsule,,2,1,day,none,0,,
+g209,generated,grammar:eu,Pravastatin 100 mg S 2dd 2 cap.,pravastatin,100,mg,2,,capsule,capsule,,2,1,day,none,0,,
+g210,generated,grammar:us,dasatinib 250 mg II capsule p.o. once daily at bedtime,dasatinib,250,mg,2,,capsule,capsule,oral,1,1,day,bedtime,0,,
+g211,generated,grammar:eu,zaleplon 250 mg S. 4dd1 1/2 tablet p.r.n 5 days,zaleplon,250,mg,1.5,,tablet,tablet,,4,1,day,none,1,5,day
+g212,generated,grammar:us,Piroxicam 5 mg take I tab. by mouth daily hs prn x 5 days,piroxicam,5,mg,1,,tablet,tablet,oral,1,1,day,bedtime,1,5,day
+g213,generated,grammar:us,posaconazole 5 mg ii capsule p.o. every 12 hours as needed x 10 days,posaconazole,5,mg,2,,capsule,capsule,oral,1,12,hour,none,1,10,day
+g214,generated,grammar:eu,TENOFOVIR DISOPROXIL 25 MG S. 1 DD2 TABS PC 7 DAYS,tenofovir disoproxil,25,mg,2,,tablet,tablet,,1,1,day,after_meal,0,7,day
+g215,generated,grammar:eu,Pomalidomide 10 mg t.d.d. 1.5 tabs,pomalidomide,10,mg,1.5,,tablet,tablet,,3,1,day,none,0,,
+g216,generated,grammar:us,Nabumetone 50 mg take I tab. PO qd with food prn x 5 days,nabumetone,50,mg,1,,tablet,tablet,oral,1,1,day,with_meal,1,5,day
+g217,generated,grammar:eu,Pazopanib 100 mg q.d.d I cap. ac p.r.n 5 days,pazopanib,100,mg,1,,capsule,capsule,,4,1,day,before_meal,1,5,day
+g218,generated,grammar:us,Tetrabenazine 50 mg take ii caps po every 6 hours,tetrabenazine,50,mg,2,,capsule,capsule,oral,1,6,hour,none,0,,
+g219,generated,grammar:us,hydralazine 500 mg take 0.5 tab. p.o. q8h for 10 days,hydralazine,500,mg,0.5,,tablet,tablet,oral,1,8,hour,none,0,10,day
+g220,generated,grammar:eu,nifedipine 100 mg t.d.d I tabs d.c. 10 days,nifedipine,100,mg,1,,tablet,tablet,,3,1,day,with_meal,0,10,day
+g221,generated,grammar:eu,Lovastatin 25 mg S s.d.d ii cap o.m prn 5 days,lovastatin,25,mg,2,,capsule,capsule,,1,1,day,morning,1,5,day
+g222,generated,grammar:us,Fluoxetine 100 mg 1 cap. PO q.i.d.,fluoxetine,100,mg,1,,capsule,capsule,oral,4,1,day,none,0,,
+g223,generated,grammar:us,dalfampridine 10 mg 1.5 tabs p.o. q 8 h x 10 days,dalfampridine,10,mg,1.5,,tablet,tablet,oral,1,8,hour,none,0,10,day
+g224,generated,grammar:eu,Doxepin  10  mg S. iv dd 1 - 2 tabs p.c.,doxepin,10,mg,1,2,tablet,tablet,,4,1,day,after_meal,0,,
+g225,generated,grammar:eu,Temozolomide 10 mg S iv dd 0.5 tab a.c 5 days,temozolomide,10,mg,0.5,,tablet,tablet,,4,1,day,before_meal,0,5,day
+g226,generated,grammar:us,fesoterodine 500 mg 2 capsule PO every 6 hours x 10 days,fesoterodine,500,mg,2,,capsule,capsule,oral,1,6,hour,none,0,10,day
+g227,generated,grammar:us,Oseltamivir 10 mg 1-2 cap. p.o. 2 times daily after meals for 5 days,oseltamivir,10,mg,1,2,capsule,capsule,oral,2,1,day,after_meal,0,5,day
+g228,generated,grammar:eu,APIXABAN 5 MG 2 D.D. 1 CAPS P.C. P.R.N,apixaban,5,mg,1,,capsule,capsule,,2,1,day,after_meal,1,,
+g229,generated,grammar:us,rivaroxaban 250 mg take II cap p.o. t.i.d. after meals,rivaroxaban,250,mg,2,,capsule,capsule,oral,3,1,day,after_meal,0,,
+g230,generated,grammar:us,magnesium oxide 500 mg take 1 tabs p.o. b.i.d. for 10 days,magnesium oxide,500,mg,1,,tablet,tablet,oral,2,1,day,none,0,10,day
+g231,generated,grammar:eu,PRASUGREL 500 MG S B.D.D I TAB. AC 7 DAYS,prasugrel,500,mg,1,,tablet,tablet,,2,1,day,before_meal,0,7,day
+g232,generated,grammar:eu,nebivolol 10 mg iii dd i tab 7 days,nebivolol,10,mg,1,,tablet,tablet,,3,1,day,none,0,7,day
+g233,generated,grammar:eu,metoprolol  100  mg 3 dd i capsule d.c. s.n.s 5 days,metoprolol,100,mg,1,,capsule,capsule,,3,1,day,with_meal,1,5,day
+g234,generated,grammar:eu,Valsartan 100 mg 3 dd II tablet p.c,valsartan,100,mg,2,,tablet,tablet,,3,1,day,after_meal,0,,
+g235,generated,grammar:eu,Estradiol 5 mg 2 dd1/2 tab. pc 5 days,estradiol,5,mg,0.5,,tablet,tablet,,2,1,day,after_meal,0,5,day
+g236,generated,grammar:eu,Phenazopyridine 250 mg b.d.d. 0.5 tab. p.c,phenazopyridine,250,mg,0.5,,tablet,tablet,,2,1,day,after_meal,0,,
+g237,generated,grammar:eu,Guaifenesin 25 mg S. iii dd 1 - 2 capsule 7 days,guaifenesin,25,mg,1,2,capsule,capsule,,3,1,day,none,0,7,day
+g238,generated,grammar:eu,SIROLIMUS 250 MG Q.D.D II TAB P.C S.N.S,sirolimus,250,mg,2,,tablet,tablet,,4,1,day,after_meal,1,,
+g239,generated,grammar:us,pantoprazole  25  mg 1 - 2 cap by mouth three times a day with meals,pantoprazole,25,mg,1,2,capsule,capsule,oral,3,1,day,with_meal,0,,
+g240,generated,grammar:us,Hydrochlorothiazide 10 mg 1 - 2 tablet by mouth q6h.,hydrochlorothiazide,10,mg,1,2,tablet,tablet,oral,1,6,hour,none,0,,

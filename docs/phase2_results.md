@@ -2,6 +2,8 @@
 
 Measured by `AudioSense.ipynb` parts 2 to 5 (seed 1234). Raw outputs are in the git-ignored `results/phase2_*` folders.
 
+> **Update 2026-12-19: re-run on 300 medicines.** The supported list is now 300 medicines and the generated test prescriptions were rebuilt with it. In the full run of 2026-12-19 the parser with final rules still has 0 critical and 0 silent critical errors on all 347 lines, with every field correct; ParseRx alone has 49.5 % (hand) and 76.3 % (generated) critical errors. The router numbers are unchanged (high-risk recall 100 %, precision 71.4 %, topic 75.0 %). Sections below that mention 50 medicines describe the original run.
+
 ## Prescription parser
 
 347 lines (107 hand-written, 240 generated). A *critical error* is a wrong dose, frequency or timing. A *silent* one is a critical error the parser did not flag, so the wrong dose would have been spoken.
@@ -37,6 +39,21 @@ The rules were not adjusted to the held-out misroutes.
 ## Medicine matching
 
 50 medicines are supported. With the spelling tolerance alone (ratio 0.90), other real names in PlainPairs were accepted as supported medicines, among them dexmethylphenidate as methylphenidate, and valsartan with hydrochlorothiazide as losartan with hydrochlorothiazide. `data/known_drug_names.csv` now blocks them. Medicines that do not occur in PlainPairs are not covered by this check.
+
+## Follow-up: prescriptions without a tablet count (2026-12-18)
+
+Most real prescriptions say "Omeprazole 20 mg once daily" and give no tablet or capsule count. Before this change,
+every one of them got "I could not read the dose … check the label". Now a tablet or capsule prescription with no
+count speaks the prescribed strength: "Take twenty milligrams once a day before breakfast." Every spoken number
+still comes from the prescription (`strength_as_dose`; the source of the dose words is `strength`).
+
+- **Liquids:** they never qualify. Without a written volume ("5 mL", "1 tsp"), a liquid prescription still gets
+  the check-the-label message, because a patient cannot measure milligrams of a liquid.
+- **Named meals:** they are kept as written ("before breakfast" instead of "before meals").
+- **Re-run on 347 test prescriptions (100 medicines):** the parser still has 0 critical and 0 silent critical
+  errors. Only 2 of the 347 use the new path, and both are spoken correctly. The spoken-dose test now also checks
+  that strength is spoken only when the gold record has no count. Coverage of this path is thin, and more hand
+  cases are needed.
 
 ## Line coverage of the unit tests
 

@@ -1,0 +1,80 @@
+{
+  "python": "3.12.13",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "packages": {
+    "huggingface_hub": "2.7.0",
+    "pandas": "3.1.2",
+    "pyarrow": "26.0.1",
+    "numpy": "2.5.5",
+    "pydantic": "2.14.4",
+    "scikit-learn": "1.10.0",
+    "onnxruntime": "1.32.0",
+    "tokenizers": "0.23.3"
+  },
+  "extra": {
+    "study": "AudioSense human evaluation",
+    "version": "1.1",
+    "lite": true,
+    "recall_format": "multiple_choice",
+    "items": 4,
+    "trials": 17,
+    "pairs": 4,
+    "conditions": [
+      "flat_reading",
+      "flat_listening",
+      "planned_reading",
+      "planned_listening"
+    ],
+    "model": {
+      "kind": "controllable",
+      "id": "speechbrain/tts-fastspeech2-ljspeech",
+      "revision": "c50d854a2b3f6be0e08b694c67a92ca56228de18",
+      "license": "apache-2.0",
+      "dir": "models/speechbrain/tts-fastspeech2-ljspeech",
+      "voice": "",
+      "speed": 1.0,
+      "sample_rate": 22050
+    },
+    "utmos": {
+      "kind": "mos",
+      "id": "tarepan/SpeechMOS:v1.2.0",
+      "revision": "ed25eacbfa42b99156c36ebec67a733b5dbb9b79",
+      "license": "mit",
+      "method": "utmos22_strong",
+      "sample_rate": 16000
+    },
+    "verification": {
+      "ctc_margin_candidates": [
+        -15.0,
+        -10.0,
+        -5.0,
+        -2.0,
+        0.0,
+        1.0,
+        2.0,
+        4.0
+      ],
+      "drug_match_threshold": 0.65,
+      "drug_threshold_candidates": [
+        0.6,
+        0.65,
+        0.7,
+        0.72,
+        0.75,
+        0.8
+      ],
+      "combine_rules": [
+        "whisper_and_ctc",
+        "majority",
+        "all",
+        "whisper_or_ctc",
+        "whisper_or_w2v2"
+      ],
+      "ctc_region_pad_frames": 4,
+      "dev_fraction": 0.3,
+      "active_rule": "whisper_and_ctc",
+      "active_ctc_margin": -5.0,
+      "active_drug_match_threshold": 0.6
+    }
+  }
+}

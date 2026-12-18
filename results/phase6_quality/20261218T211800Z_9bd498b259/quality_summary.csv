@@ -1,0 +1,5 @@
+engine_condition,whisper_wer,whisper_cer,whisper_drug_wer,whisper_drug_cer,whisper_number_wer,whisper_number_cer,wav2vec2_wer,wav2vec2_cer,wav2vec2_drug_wer,wav2vec2_drug_cer,wav2vec2_number_wer,wav2vec2_number_cer,clips,utmos_mean,utmos_std,synth_seconds_mean,rtf_mean,duration_s_mean,load_seconds,time_to_first_audio_s
+fastspeech2_flat,0.0865,0.0206,0.5,0.2128,0.0,0.0,0.3949,0.1192,1.0,0.7095,0.3125,0.1905,8,3.56,0.31,0.099,0.017,5.728,6.78,0.089
+fastspeech2_planned,0.0865,0.0205,0.375,0.2014,0.0,0.0,0.3956,0.1263,1.0,0.6641,0.1875,0.1212,8,2.898,0.206,0.098,0.014,6.906,6.78,0.081
+kokoro_apothecary,0.0096,0.0072,0.125,0.0417,0.0,0.0,0.2555,0.0819,1.0,0.4514,0.0,0.0,8,4.529,0.012,1.81,0.302,6.003,1.6,1.02
+kokoro_planned,0.0096,0.0072,0.125,0.0417,0.0,0.0,0.217,0.0841,1.0,0.3302,0.0,0.0,8,4.507,0.032,1.771,0.248,7.137,1.43,1.006

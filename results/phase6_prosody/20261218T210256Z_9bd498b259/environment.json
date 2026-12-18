@@ -1,0 +1,29 @@
+{
+  "python": "3.12.13",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "packages": {
+    "huggingface_hub": "2.7.0",
+    "pandas": "3.1.2",
+    "pyarrow": "26.0.1",
+    "numpy": "2.5.5",
+    "pydantic": "2.14.4",
+    "scikit-learn": "1.10.0",
+    "onnxruntime": "1.32.0",
+    "tokenizers": "0.23.3"
+  },
+  "extra": {
+    "reference": "kokoro_planned",
+    "aligned_with": {
+      "kind": "ctc",
+      "id": "facebook/wav2vec2-base-960h",
+      "revision": "22aad52d435eb6dbaf354bdad9b0da84ce7d6156",
+      "license": "apache-2.0",
+      "method": "",
+      "sample_rate": 16000
+    },
+    "f0_reference_hz": 100.0,
+    "energy_frame_ms": 25,
+    "energy_hop_ms": 10,
+    "dtw": "mean absolute semitone (F0) / dB (energy) cost along optimal DTW path; energy downsampled 20 ms"
+  }
+}

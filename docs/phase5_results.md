@@ -11,6 +11,8 @@ non-CI notebook run passed 99/99 tests (including Phase 6) with no skips. **No l
 the lexicon pronunciations are machine generated and unreviewed (`reviewed: false`), and there is no SSML-capable
 engine configured.
 
+> **Update 2026-12-19: re-run on 300 medicines.** In the full run of 2026-12-19 (RTX 4070 Laptop GPU, torch 2.11.0+cu126) calibration is unchanged in shape (all axes monotone; FastSpeech 2 pitch max error 0.318 st, within the 0.40 tolerance). Since 2026-12-18 the app speaks with Kokoro in the `apothecary` delivery (`af_heart`, speed 0.9, whole-sentence rendering, smooth joins) and the lexicon is `data/lexicon_v3.json` (MedlinePlus). **Kokoro speed floor:** below its base speed Kokoro adds a vowel before the first word ("a levocetirizine"), so delivery never renders slower than `min_speed_ratio` × base speed (1.0); the slowing that is skipped becomes a pause of up to `max_hold_ms` (400 ms). New raw outputs: `results/phase5_speech/20261218T210154Z_9bd498b259/`. The notebook now runs 132 tests.
+
 **Environment of this run.** Windows 11 (`Windows-11-10.0.26300-SP0`), Python 3.12.10, CUDA device
 `NVIDIA GeForce RTX 3050 6GB Laptop GPU`, torch 2.11.0+cu130, torchaudio 2.11.0+cu130, speechbrain 1.1.2,
 kokoro 0.9.4, misaki 0.9.4, soundfile 0.14.0, pyloudnorm 0.1.1, praat-parselmouth 0.4.7, HyperPyYAML 1.2.3,
@@ -221,3 +223,37 @@ are above 80 %, and the SSML serializer (`render_ssml`, tested by `test_ssml_ren
   and calibration cell 12.8 s total; demo synthesis 0.81 s (FastSpeech 2 flat, RTF 0.08), 0.47 s
   (FastSpeech 2 planned, RTF 0.04) and 4.69 s (Kokoro, RTF 0.38). The local run folder is under 2 MB;
   model weights sit in the git-ignored `models/` and Hugging Face cache.
+
+## Delivery voice (follow-up, 2026-12-18)
+
+Listeners found the app voice robotic. The app spoke through FastSpeech 2 + HiFi-GAN (LJSpeech) with
+per-word phase-vocoder pitch shifts, which puts artefacts and steps at word boundaries. The app now speaks
+through a separate delivery engine, `apothecary` (`models.tts_delivery`). FastSpeech 2 stays the
+controllable engine for the Phase 5-6 experiments, and Kokoro `af_heart` stays the unchanged quality reference.
+
+- **Same pinned Kokoro-82M weights, voice `af_heart`, base speed 0.90.** The planner's duration scales still
+  slow sentences that carry drug names, doses and warnings.
+- **Whole-sentence rendering.** Commas stay inside one Kokoro call, so Kokoro phrases them itself. The
+  reference engine instead cuts at every clause and restarts.
+- **Smooth joins.** Each sentence is trimmed of leading and trailing silence, raised-cosine faded (12 ms),
+  then followed by the planner's sentence pause and a 250 ms tail.
+- **Softer highs.** A -2 dB high shelf above 4.5 kHz softens sibilants (`speech.delivery`).
+- **Voice blends.** The `voice` field accepts weighted blends such as `af_heart:0.8+af_bella:0.2`.
+
+Scratch measurements were taken on CPU with UTMOS22-strong (16 kHz) and Whisper base.en. These are not the
+held-out Phase 6 set.
+
+| Comparison | UTMOS | WER |
+|---|---|---|
+| Three app-style scripts: FastSpeech 2 planned (old app voice) | 3.263 | 0.078 |
+| Three app-style scripts: Kokoro reference, clause rendering | 4.514 | 0.039 |
+| Three app-style scripts: apothecary delivery (speed 0.92) | 4.497 | 0.039 |
+| Three app-style scripts: apothecary delivery (final, speed 0.90) | 4.534 | 0.039 |
+| Four sentences, plain Kokoro: af_heart at 1.00 / 0.92 / 0.88 | 4.533 / 4.540 / 4.546 | 0.031 each |
+| Four sentences, plain Kokoro: af_bella / af_sarah / bf_emma / af_nicole at 0.92 | 4.425 / 4.524 / 4.425 / 3.313 | 0.062 / 0.062 / 0.094 / 0.031 |
+| Four sentences, plain Kokoro: af_heart blends with bella / nicole / emma at 0.92 | 4.519 / 4.505 / 4.522 | 0.031 each |
+
+The apothecary voice spends about the same time speaking as the reference (5.5 s against 5.2 s on the first
+script), but about 2-3 s less in silence per script, because clause restarts no longer add Kokoro's own
+leading and trailing silence. No other voice or blend beat `af_heart`, so it stays. A listener test of the
+gentler delivery is still open.

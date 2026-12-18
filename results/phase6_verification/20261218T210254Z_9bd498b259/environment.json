@@ -1,0 +1,1993 @@
+{
+  "python": "3.12.13",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "packages": {
+    "huggingface_hub": "2.7.0",
+    "pandas": "3.1.2",
+    "pyarrow": "26.0.1",
+    "numpy": "2.5.5",
+    "pydantic": "2.14.4",
+    "scikit-learn": "1.10.0",
+    "onnxruntime": "1.32.0",
+    "tokenizers": "0.23.3"
+  },
+  "extra": {
+    "decision": {
+      "rule": "whisper_and_ctc",
+      "ctc_margin": -15.0,
+      "drug_match_threshold": 0.6,
+      "dev_bases": [
+        "b01",
+        "b02",
+        "b03",
+        "b04"
+      ],
+      "test_bases": [
+        "b05",
+        "b06",
+        "b07",
+        "b08",
+        "b09",
+        "b10",
+        "b11",
+        "b12"
+      ]
+    },
+    "asr_models": {
+      "wav2vec2": {
+        "kind": "ctc",
+        "id": "facebook/wav2vec2-base-960h",
+        "revision": "22aad52d435eb6dbaf354bdad9b0da84ce7d6156",
+        "license": "apache-2.0",
+        "method": "",
+        "sample_rate": 16000
+      },
+      "whisper": {
+        "kind": "seq2seq",
+        "id": "openai/whisper-large-v3-turbo",
+        "revision": "41f01f3fe87f28c78e2fbf8b568835947dd65ed9",
+        "license": "mit",
+        "method": "",
+        "sample_rate": 16000
+      },
+      "utmos": {
+        "kind": "mos",
+        "id": "tarepan/SpeechMOS:v1.2.0",
+        "revision": "ed25eacbfa42b99156c36ebec67a733b5dbb9b79",
+        "license": "mit",
+        "method": "utmos22_strong",
+        "sample_rate": 16000
+      }
+    },
+    "dev_bases": [
+      "b01",
+      "b02",
+      "b03",
+      "b04"
+    ],
+    "test_bases": [
+      "b05",
+      "b06",
+      "b07",
+      "b08",
+      "b09",
+      "b10",
+      "b11",
+      "b12"
+    ],
+    "base_texts": {
+      "b01": "Sertraline 50 mg take 1 capsule by mouth once a day after meals",
+      "b02": "Metoclopramide 60 mg take 2 tablets by mouth four times a day with meals",
+      "b03": "Gabapentin 15 mg take 1 capsule by mouth twice a day before meals",
+      "b04": "Pregabalin 90 mg take half a tablet by mouth once a day after meals",
+      "b05": "Omeprazole 30 mg take 1 capsule by mouth three times a day before meals",
+      "b06": "Fluoxetine 40 mg take 1 capsule by mouth once a day after meals",
+      "b07": "Simvastatin 70 mg take 2 tablets by mouth twice a day after meals",
+      "b08": "Azithromycin 90 mg take 2 tablets by mouth once a day before meals",
+      "b09": "Lorazepam 13 mg take 1 capsule by mouth twice a day with meals",
+      "b10": "Escitalopram 18 mg take 1 capsule by mouth once a day before meals",
+      "b11": "Venlafaxine 60 mg take 1 capsule by mouth twice a day after meals",
+      "b12": "Diazepam 15 mg take 1 capsule by mouth three times a day before meals"
+    },
+    "confusion_sets": {
+      "drugs": {
+        "abacavir": [
+          "entecavir",
+          "celecoxib",
+          "gabapentin",
+          "acyclovir"
+        ],
+        "abiraterone": [
+          "amiodarone",
+          "mirabegron",
+          "acitretin",
+          "sapropterin"
+        ],
+        "acetaminophen": [
+          "amphetamine",
+          "mesalamine",
+          "labetalol",
+          "sitagliptin"
+        ],
+        "acitretin": [
+          "isotretinoin",
+          "macitentan",
+          "amitriptyline",
+          "nystatin"
+        ],
+        "acyclovir": [
+          "valacyclovir",
+          "dicyclomine",
+          "valganciclovir",
+          "baclofen"
+        ],
+        "alendronate": [
+          "risedronate",
+          "benzonatate",
+          "atenolol",
+          "norethindrone"
+        ],
+        "alfuzosin": [
+          "tamsulosin",
+          "terazosin",
+          "prazosin",
+          "ibuprofen"
+        ],
+        "allopurinol": [
+          "isotretinoin",
+          "aspirin",
+          "lansoprazole",
+          "pantoprazole"
+        ],
+        "alprazolam": [
+          "triazolam",
+          "rabeprazole",
+          "eltrombopag",
+          "aripiprazole"
+        ],
+        "ambrisentan": [
+          "macitentan",
+          "gabapentin",
+          "telmisartan",
+          "irbesartan"
+        ],
+        "amiodarone": [
+          "amlodipine",
+          "abiraterone",
+          "buspirone",
+          "eszopiclone"
+        ],
+        "amitriptyline": [
+          "nortriptyline",
+          "amoxicillin",
+          "acitretin",
+          "lamotrigine"
+        ],
+        "amlodipine": [
+          "clonidine",
+          "clozapine",
+          "famotidine",
+          "lamotrigine"
+        ],
+        "amoxicillin": [
+          "ampicillin",
+          "tamoxifen",
+          "doxycycline",
+          "amitriptyline"
+        ],
+        "amphetamine": [
+          "dextroamphetamine",
+          "phentermine",
+          "lisdexamfetamine",
+          "ampicillin"
+        ],
+        "ampicillin": [
+          "amoxicillin",
+          "aspirin",
+          "penicillin v",
+          "amitriptyline"
+        ],
+        "anastrozole": [
+          "letrozole",
+          "lansoprazole",
+          "pantoprazole",
+          "calcitriol"
+        ],
+        "apixaban": [
+          "rivaroxaban",
+          "paroxetine",
+          "tamoxifen",
+          "capecitabine"
+        ],
+        "aripiprazole": [
+          "rabeprazole",
+          "lansoprazole",
+          "pantoprazole",
+          "esomeprazole"
+        ],
+        "armodafinil": [
+          "modafinil",
+          "oseltamivir",
+          "vardenafil",
+          "amlodipine"
+        ],
+        "aspirin": [
+          "ampicillin",
+          "acitretin",
+          "allopurinol",
+          "gabapentin"
+        ],
+        "atenolol": [
+          "metoprolol",
+          "nebivolol",
+          "alendronate",
+          "labetalol"
+        ],
+        "atomoxetine": [
+          "duloxetine",
+          "fluoxetine",
+          "fluvoxamine",
+          "paroxetine"
+        ],
+        "atorvastatin": [
+          "lovastatin",
+          "fluvastatin",
+          "pravastatin",
+          "simvastatin"
+        ],
+        "azithromycin": [
+          "clindamycin",
+          "indomethacin",
+          "ciprofloxacin",
+          "atomoxetine"
+        ],
+        "baclofen": [
+          "diclofenac",
+          "sapropterin",
+          "ibuprofen",
+          "tamsulosin"
+        ],
+        "benazepril": [
+          "enalapril",
+          "ramipril",
+          "entecavir",
+          "phenazopyridine"
+        ],
+        "benzonatate": [
+          "fenofibrate",
+          "alendronate",
+          "ranolazine",
+          "methotrexate"
+        ],
+        "bicalutamide": [
+          "lacosamide",
+          "bumetanide",
+          "teriflunomide",
+          "furosemide"
+        ],
+        "bisacodyl": [
+          "minoxidil",
+          "vilazodone",
+          "bisoprolol",
+          "baclofen"
+        ],
+        "bisoprolol": [
+          "metoprolol",
+          "ketorolac",
+          "bupropion",
+          "esomeprazole"
+        ],
+        "brivaracetam": [
+          "rivaroxaban",
+          "levetiracetam",
+          "lorazepam",
+          "temazepam"
+        ],
+        "budesonide": [
+          "bumetanide",
+          "prucalopride",
+          "dutasteride",
+          "dofetilide"
+        ],
+        "bumetanide": [
+          "budesonide",
+          "furosemide",
+          "flecainide",
+          "dofetilide"
+        ],
+        "bupropion": [
+          "ibuprofen",
+          "buspirone",
+          "bisoprolol",
+          "liothyronine"
+        ],
+        "buspirone": [
+          "bupropion",
+          "ibuprofen",
+          "nabumetone",
+          "amiodarone"
+        ],
+        "calcitriol": [
+          "lansoprazole",
+          "ergocalciferol",
+          "anastrozole",
+          "estradiol"
+        ],
+        "calcium carbonate": [
+          "potassium bicarbonate",
+          "sodium bicarbonate",
+          "polycarbophil",
+          "eslicarbazepine"
+        ],
+        "candesartan cilexetil": [
+          "calcium carbonate",
+          "carbinoxamine",
+          "polycarbophil",
+          "tenofovir disoproxil"
+        ],
+        "capecitabine": [
+          "mesalamine",
+          "amphetamine",
+          "lovastatin",
+          "paroxetine"
+        ],
+        "carbamazepine": [
+          "oxcarbazepine",
+          "eslicarbazepine",
+          "mirtazapine",
+          "quetiapine"
+        ],
+        "carbinoxamine": [
+          "moxifloxacin",
+          "paroxetine",
+          "fluvoxamine",
+          "terbinafine"
+        ],
+        "carvedilol": [
+          "vardenafil",
+          "varenicline",
+          "nebivolol",
+          "tadalafil"
+        ],
+        "cefdinir": [
+          "sulindac",
+          "cephalexin",
+          "metformin",
+          "meclizine"
+        ],
+        "celecoxib": [
+          "cephalexin",
+          "venlafaxine",
+          "rivaroxaban",
+          "meloxicam"
+        ],
+        "cephalexin": [
+          "celecoxib",
+          "phenylephrine",
+          "tetrabenazine",
+          "venlafaxine"
+        ],
+        "cetirizine": [
+          "levocetirizine",
+          "sertraline",
+          "nevirapine",
+          "ranolazine"
+        ],
+        "chlordiazepoxide": [
+          "clorazepate",
+          "lorazepam",
+          "carbamazepine",
+          "clonazepam"
+        ],
+        "chlorthalidone": [
+          "lurasidone",
+          "loratadine",
+          "clorazepate",
+          "norethindrone"
+        ],
+        "ciprofloxacin": [
+          "levofloxacin",
+          "moxifloxacin",
+          "cyproheptadine",
+          "duloxetine"
+        ],
+        "citalopram": [
+          "escitalopram",
+          "diazepam",
+          "prucalopride",
+          "temazepam"
+        ],
+        "clindamycin": [
+          "azithromycin",
+          "indomethacin",
+          "venlafaxine",
+          "solifenacin"
+        ],
+        "clobazam": [
+          "clonazepam",
+          "clozapine",
+          "lorazepam",
+          "diclofenac"
+        ],
+        "clonazepam": [
+          "lorazepam",
+          "clorazepate",
+          "clobazam",
+          "temazepam"
+        ],
+        "clonidine": [
+          "clozapine",
+          "amlodipine",
+          "famotidine",
+          "tizanidine"
+        ],
+        "clopidogrel": [
+          "clonidine",
+          "allopurinol",
+          "prasugrel",
+          "prucalopride"
+        ],
+        "clorazepate": [
+          "lorazepam",
+          "clonazepam",
+          "loratadine",
+          "clozapine"
+        ],
+        "clozapine": [
+          "clonidine",
+          "amlodipine",
+          "olanzapine",
+          "cyclobenzaprine"
+        ],
+        "colchicine": [
+          "guanfacine",
+          "varenicline",
+          "clonidine",
+          "nifedipine"
+        ],
+        "cyclobenzaprine": [
+          "clozapine",
+          "fexofenadine",
+          "solifenacin",
+          "olanzapine"
+        ],
+        "cyproheptadine": [
+          "promethazine",
+          "fexofenadine",
+          "ciprofloxacin",
+          "capecitabine"
+        ],
+        "dabigatran etexilate": [
+          "tetrabenazine",
+          "darifenacin",
+          "carbinoxamine",
+          "brivaracetam"
+        ],
+        "dalfampridine": [
+          "famotidine",
+          "lamivudine",
+          "raloxifene",
+          "lamotrigine"
+        ],
+        "dapagliflozin": [
+          "empagliflozin",
+          "sitagliptin",
+          "lenalidomide",
+          "solifenacin"
+        ],
+        "darifenacin": [
+          "solifenacin",
+          "guaifenesin",
+          "vardenafil",
+          "moxifloxacin"
+        ],
+        "dasatinib": [
+          "tofacitinib",
+          "nystatin",
+          "ezetimibe",
+          "famotidine"
+        ],
+        "deferasirox": [
+          "dofetilide",
+          "pancrelipase",
+          "ezetimibe",
+          "darifenacin"
+        ],
+        "desloratadine": [
+          "loratadine",
+          "eslicarbazepine",
+          "oxcarbazepine",
+          "venlafaxine"
+        ],
+        "desvenlafaxine": [
+          "venlafaxine",
+          "desloratadine",
+          "fexofenadine",
+          "celecoxib"
+        ],
+        "dexamethasone": [
+          "exemestane",
+          "lisdexamfetamine",
+          "fexofenadine",
+          "labetalol"
+        ],
+        "dexbrompheniramine": [
+          "dextroamphetamine",
+          "lisdexamfetamine",
+          "diphenhydramine",
+          "desloratadine"
+        ],
+        "dexlansoprazole": [
+          "lansoprazole",
+          "pantoprazole",
+          "esomeprazole",
+          "omeprazole"
+        ],
+        "dexmethylphenidate": [
+          "methylphenidate",
+          "fexofenadine",
+          "dexamethasone",
+          "dexbrompheniramine"
+        ],
+        "dextroamphetamine": [
+          "dexbrompheniramine",
+          "lisdexamfetamine",
+          "amphetamine",
+          "fexofenadine"
+        ],
+        "diazepam": [
+          "lorazepam",
+          "temazepam",
+          "clonazepam",
+          "citalopram"
+        ],
+        "diclofenac": [
+          "baclofen",
+          "cyclobenzaprine",
+          "clobazam",
+          "darifenacin"
+        ],
+        "dicyclomine": [
+          "acyclovir",
+          "valacyclovir",
+          "doxycycline",
+          "mesalamine"
+        ],
+        "diltiazem": [
+          "diazepam",
+          "clobazam",
+          "multivitamin",
+          "mirtazapine"
+        ],
+        "dimethyl fumarate": [
+          "citalopram",
+          "dicyclomine",
+          "diphenhydramine",
+          "liothyronine"
+        ],
+        "diphenhydramine": [
+          "phentermine",
+          "darifenacin",
+          "dexbrompheniramine",
+          "dicyclomine"
+        ],
+        "divalproex": [
+          "valproic acid",
+          "lenalidomide",
+          "bisoprolol",
+          "oxaprozin"
+        ],
+        "docusate": [
+          "dimethyl fumarate",
+          "baclofen",
+          "doxycycline",
+          "febuxostat"
+        ],
+        "dofetilide": [
+          "dutasteride",
+          "bumetanide",
+          "ezetimibe",
+          "isotretinoin"
+        ],
+        "donepezil": [
+          "promethazine",
+          "indomethacin",
+          "guaifenesin",
+          "dofetilide"
+        ],
+        "doxazosin": [
+          "terazosin",
+          "oxaprozin",
+          "tamsulosin",
+          "doxepin"
+        ],
+        "doxepin": [
+          "duloxetine",
+          "oxaprozin",
+          "doxazosin",
+          "fluoxetine"
+        ],
+        "doxycycline": [
+          "amoxicillin",
+          "dicyclomine",
+          "minocycline",
+          "varenicline"
+        ],
+        "duloxetine": [
+          "fluoxetine",
+          "fluvoxamine",
+          "paroxetine",
+          "atomoxetine"
+        ],
+        "dutasteride": [
+          "finasteride",
+          "dofetilide",
+          "prucalopride",
+          "budesonide"
+        ],
+        "eltrombopag": [
+          "alprazolam",
+          "triazolam",
+          "escitalopram",
+          "meloxicam"
+        ],
+        "empagliflozin": [
+          "dapagliflozin",
+          "sitagliptin",
+          "lenalidomide",
+          "cephalexin"
+        ],
+        "enalapril": [
+          "benazepril",
+          "tadalafil",
+          "vigabatrin",
+          "ramipril"
+        ],
+        "entecavir": [
+          "abacavir",
+          "amphetamine",
+          "donepezil",
+          "indomethacin"
+        ],
+        "ergocalciferol": [
+          "calcitriol",
+          "ethosuximide",
+          "ondansetron",
+          "prucalopride"
+        ],
+        "escitalopram": [
+          "citalopram",
+          "prucalopride",
+          "metoclopramide",
+          "diazepam"
+        ],
+        "eslicarbazepine": [
+          "oxcarbazepine",
+          "carbamazepine",
+          "desloratadine",
+          "mirtazapine"
+        ],
+        "esomeprazole": [
+          "omeprazole",
+          "lansoprazole",
+          "dexlansoprazole",
+          "rabeprazole"
+        ],
+        "estradiol": [
+          "tramadol",
+          "calcitriol",
+          "fesoterodine",
+          "letrozole"
+        ],
+        "eszopiclone": [
+          "amiodarone",
+          "phenazopyridine",
+          "metoprolol",
+          "risperidone"
+        ],
+        "ethosuximide": [
+          "lacosamide",
+          "methotrexate",
+          "pomalidomide",
+          "ergocalciferol"
+        ],
+        "etodolac": [
+          "ketorolac",
+          "bisoprolol",
+          "citalopram",
+          "diclofenac"
+        ],
+        "everolimus": [
+          "tacrolimus",
+          "sirolimus",
+          "metronidazole",
+          "eszopiclone"
+        ],
+        "exemestane": [
+          "dexamethasone",
+          "macitentan",
+          "fexofenadine",
+          "tetrabenazine"
+        ],
+        "ezetimibe": [
+          "amphetamine",
+          "dasatinib",
+          "dofetilide",
+          "finasteride"
+        ],
+        "famotidine": [
+          "lamotrigine",
+          "clonidine",
+          "amlodipine",
+          "ranolazine"
+        ],
+        "febuxostat": [
+          "irbesartan",
+          "meloxicam",
+          "telmisartan",
+          "lenalidomide"
+        ],
+        "felbamate": [
+          "phentermine",
+          "benzonatate",
+          "fenofibrate",
+          "sucralfate"
+        ],
+        "fenofibrate": [
+          "benzonatate",
+          "minocycline",
+          "felbamate",
+          "topiramate"
+        ],
+        "ferrous sulfate": [
+          "paroxetine",
+          "penicillin v",
+          "tetrabenazine",
+          "capecitabine"
+        ],
+        "fesoterodine": [
+          "fexofenadine",
+          "phentermine",
+          "famotidine",
+          "lamotrigine"
+        ],
+        "fexofenadine": [
+          "dextroamphetamine",
+          "fesoterodine",
+          "desloratadine",
+          "tetrabenazine"
+        ],
+        "finasteride": [
+          "dutasteride",
+          "fingolimod",
+          "rufinamide",
+          "ezetimibe"
+        ],
+        "fingolimod": [
+          "finasteride",
+          "lenalidomide",
+          "folic acid",
+          "rufinamide"
+        ],
+        "flecainide": [
+          "bumetanide",
+          "glipizide",
+          "lacosamide",
+          "budesonide"
+        ],
+        "fluconazole": [
+          "ketoconazole",
+          "posaconazole",
+          "voriconazole",
+          "fluvoxamine"
+        ],
+        "fluoxetine": [
+          "fluvoxamine",
+          "duloxetine",
+          "paroxetine",
+          "atomoxetine"
+        ],
+        "fluvastatin": [
+          "lovastatin",
+          "rosuvastatin",
+          "fluvoxamine",
+          "pravastatin"
+        ],
+        "fluvoxamine": [
+          "fluoxetine",
+          "duloxetine",
+          "fluvastatin",
+          "atomoxetine"
+        ],
+        "folic acid": [
+          "valproic acid",
+          "mycophenolic acid",
+          "flecainide",
+          "polycarbophil"
+        ],
+        "furosemide": [
+          "lacosamide",
+          "bumetanide",
+          "torsemide",
+          "rufinamide"
+        ],
+        "gabapentin": [
+          "cephalexin",
+          "macitentan",
+          "ambrisentan",
+          "pravastatin"
+        ],
+        "glimepiride": [
+          "glipizide",
+          "chlordiazepoxide",
+          "bicalutamide",
+          "flecainide"
+        ],
+        "glipizide": [
+          "glimepiride",
+          "flecainide",
+          "rufinamide",
+          "zonisamide"
+        ],
+        "guaifenesin": [
+          "darifenacin",
+          "solifenacin",
+          "guanfacine",
+          "niacin"
+        ],
+        "guanfacine": [
+          "duloxetine",
+          "fluoxetine",
+          "guaifenesin",
+          "olanzapine"
+        ],
+        "hydralazine": [
+          "hydroxyzine",
+          "ranolazine",
+          "loratadine",
+          "mesalamine"
+        ],
+        "hydrochlorothiazide": [
+          "hydroxychloroquine",
+          "chlorthalidone",
+          "chlordiazepoxide",
+          "hydralazine"
+        ],
+        "hydroxychloroquine": [
+          "hydrochlorothiazide",
+          "hydroxyzine",
+          "valganciclovir",
+          "medroxyprogesterone"
+        ],
+        "hydroxyzine": [
+          "hydralazine",
+          "paroxetine",
+          "raloxifene",
+          "fluvoxamine"
+        ],
+        "ibuprofen": [
+          "bupropion",
+          "buspirone",
+          "alfuzosin",
+          "oxaprozin"
+        ],
+        "icosapent ethyl": [
+          "mycophenolic acid",
+          "bicalutamide",
+          "gabapentin",
+          "lisdexamfetamine"
+        ],
+        "indomethacin": [
+          "promethazine",
+          "dexamethasone",
+          "donepezil",
+          "clindamycin"
+        ],
+        "irbesartan": [
+          "telmisartan",
+          "valsartan",
+          "losartan",
+          "febuxostat"
+        ],
+        "isosorbide mononitrate": [
+          "fenofibrate",
+          "acetaminophen",
+          "spironolactone",
+          "alendronate"
+        ],
+        "isotretinoin": [
+          "acitretin",
+          "norethindrone",
+          "pioglitazone",
+          "nystatin"
+        ],
+        "ketoconazole": [
+          "fluconazole",
+          "posaconazole",
+          "methocarbamol",
+          "voriconazole"
+        ],
+        "ketorolac": [
+          "etodolac",
+          "bisoprolol",
+          "metoprolol",
+          "ketoconazole"
+        ],
+        "labetalol": [
+          "atenolol",
+          "rabeprazole",
+          "dexamethasone",
+          "letrozole"
+        ],
+        "lacosamide": [
+          "furosemide",
+          "torsemide",
+          "loperamide",
+          "tacrolimus"
+        ],
+        "lamivudine": [
+          "famotidine",
+          "dalfampridine",
+          "cetirizine",
+          "doxycycline"
+        ],
+        "lamotrigine": [
+          "famotidine",
+          "amitriptyline",
+          "amlodipine",
+          "fesoterodine"
+        ],
+        "lansoprazole": [
+          "pantoprazole",
+          "dexlansoprazole",
+          "esomeprazole",
+          "omeprazole"
+        ],
+        "lenalidomide": [
+          "pomalidomide",
+          "fingolimod",
+          "nebivolol",
+          "finasteride"
+        ],
+        "letrozole": [
+          "anastrozole",
+          "metoprolol",
+          "metronidazole",
+          "rabeprazole"
+        ],
+        "levetiracetam": [
+          "brivaracetam",
+          "rivaroxaban",
+          "lorazepam",
+          "levothyroxine"
+        ],
+        "levocetirizine": [
+          "cetirizine",
+          "levothyroxine",
+          "lamotrigine",
+          "promethazine"
+        ],
+        "levofloxacin": [
+          "ciprofloxacin",
+          "moxifloxacin",
+          "levothyroxine",
+          "duloxetine"
+        ],
+        "levothyroxine": [
+          "liothyronine",
+          "levofloxacin",
+          "levocetirizine",
+          "hydroxyzine"
+        ],
+        "liothyronine": [
+          "levothyroxine",
+          "dicyclomine",
+          "fesoterodine",
+          "lamotrigine"
+        ],
+        "lisdexamfetamine": [
+          "dextroamphetamine",
+          "dexbrompheniramine",
+          "dexamethasone",
+          "amphetamine"
+        ],
+        "lisinopril": [
+          "ramipril",
+          "lansoprazole",
+          "citalopram",
+          "lamotrigine"
+        ],
+        "lithium": [
+          "diltiazem",
+          "acitretin",
+          "folic acid",
+          "lacosamide"
+        ],
+        "loperamide": [
+          "topiramate",
+          "torsemide",
+          "lacosamide",
+          "metoclopramide"
+        ],
+        "loratadine": [
+          "desloratadine",
+          "clorazepate",
+          "lorazepam",
+          "mesalamine"
+        ],
+        "lorazepam": [
+          "clonazepam",
+          "clorazepate",
+          "temazepam",
+          "diazepam"
+        ],
+        "losartan": [
+          "valsartan",
+          "telmisartan",
+          "irbesartan",
+          "lovastatin"
+        ],
+        "lovastatin": [
+          "fluvastatin",
+          "atorvastatin",
+          "rosuvastatin",
+          "pravastatin"
+        ],
+        "lurasidone": [
+          "chlorthalidone",
+          "pirfenidone",
+          "primidone",
+          "tramadol"
+        ],
+        "macitentan": [
+          "ambrisentan",
+          "gabapentin",
+          "acitretin",
+          "valsartan"
+        ],
+        "magnesium oxide": [
+          "multivitamin",
+          "venlafaxine",
+          "calcium carbonate",
+          "chlordiazepoxide"
+        ],
+        "meclizine": [
+          "memantine",
+          "mesalamine",
+          "ranolazine",
+          "phenytoin"
+        ],
+        "medroxyprogesterone": [
+          "progesterone",
+          "cyproheptadine",
+          "hydroxychloroquine",
+          "dextroamphetamine"
+        ],
+        "meloxicam": [
+          "piroxicam",
+          "minoxidil",
+          "raloxifene",
+          "tamoxifen"
+        ],
+        "memantine": [
+          "meclizine",
+          "mesalamine",
+          "mirtazapine",
+          "amphetamine"
+        ],
+        "mesalamine": [
+          "nevirapine",
+          "ranolazine",
+          "hydralazine",
+          "dicyclomine"
+        ],
+        "metformin": [
+          "phentermine",
+          "warfarin",
+          "amphetamine",
+          "morphine"
+        ],
+        "methocarbamol": [
+          "ketoconazole",
+          "pantoprazole",
+          "metronidazole",
+          "fluconazole"
+        ],
+        "methotrexate": [
+          "methylphenidate",
+          "ethosuximide",
+          "methocarbamol",
+          "benzonatate"
+        ],
+        "methylphenidate": [
+          "dexmethylphenidate",
+          "methotrexate",
+          "methylprednisolone",
+          "fexofenadine"
+        ],
+        "methylprednisolone": [
+          "methylphenidate",
+          "prednisone",
+          "dexmethylphenidate",
+          "metoprolol"
+        ],
+        "metoclopramide": [
+          "loperamide",
+          "prucalopride",
+          "citalopram",
+          "escitalopram"
+        ],
+        "metoprolol": [
+          "bisoprolol",
+          "atenolol",
+          "pantoprazole",
+          "propranolol"
+        ],
+        "metronidazole": [
+          "letrozole",
+          "ketoconazole",
+          "lansoprazole",
+          "pantoprazole"
+        ],
+        "minocycline": [
+          "dicyclomine",
+          "doxycycline",
+          "ranolazine",
+          "fenofibrate"
+        ],
+        "minoxidil": [
+          "meloxicam",
+          "piroxicam",
+          "tamoxifen",
+          "amoxicillin"
+        ],
+        "mirabegron": [
+          "abiraterone",
+          "tetrabenazine",
+          "ramelteon",
+          "sitagliptin"
+        ],
+        "mirtazapine": [
+          "mesalamine",
+          "eslicarbazepine",
+          "carbamazepine",
+          "nevirapine"
+        ],
+        "modafinil": [
+          "armodafinil",
+          "dasatinib",
+          "tofacitinib",
+          "ropinirole"
+        ],
+        "montelukast": [
+          "pancrelipase",
+          "bicalutamide",
+          "citalopram",
+          "folic acid"
+        ],
+        "morphine": [
+          "amlodipine",
+          "metformin",
+          "loratadine",
+          "memantine"
+        ],
+        "moxifloxacin": [
+          "ciprofloxacin",
+          "carbinoxamine",
+          "levofloxacin",
+          "solifenacin"
+        ],
+        "multivitamin": [
+          "capecitabine",
+          "diltiazem",
+          "mesalamine",
+          "nevirapine"
+        ],
+        "mycophenolate mofetil": [
+          "mycophenolic acid",
+          "solifenacin",
+          "phenylephrine",
+          "vardenafil"
+        ],
+        "mycophenolic acid": [
+          "folic acid",
+          "tranexamic acid",
+          "fingolimod",
+          "icosapent ethyl"
+        ],
+        "nabumetone": [
+          "bumetanide",
+          "buspirone",
+          "labetalol",
+          "nevirapine"
+        ],
+        "naproxen": [
+          "paroxetine",
+          "tamoxifen",
+          "hydroxyzine",
+          "rivaroxaban"
+        ],
+        "nebivolol": [
+          "atenolol",
+          "bisoprolol",
+          "lenalidomide",
+          "pomalidomide"
+        ],
+        "nevirapine": [
+          "quetiapine",
+          "cetirizine",
+          "mesalamine",
+          "paroxetine"
+        ],
+        "niacin": [
+          "nystatin",
+          "guaifenesin",
+          "doxepin",
+          "nevirapine"
+        ],
+        "nifedipine": [
+          "varenicline",
+          "amlodipine",
+          "amphetamine",
+          "phenytoin"
+        ],
+        "nitrofurantoin": [
+          "nabumetone",
+          "metoclopramide",
+          "spironolactone",
+          "propranolol"
+        ],
+        "norethindrone": [
+          "pirfenidone",
+          "chlorthalidone",
+          "isotretinoin",
+          "lurasidone"
+        ],
+        "nortriptyline": [
+          "amitriptyline",
+          "varenicline",
+          "isotretinoin",
+          "lamotrigine"
+        ],
+        "nystatin": [
+          "pravastatin",
+          "simvastatin",
+          "lovastatin",
+          "acitretin"
+        ],
+        "olanzapine": [
+          "clozapine",
+          "guanfacine",
+          "duloxetine",
+          "mirtazapine"
+        ],
+        "omega acid ethyl esters": [
+          "dexamethasone",
+          "mycophenolate mofetil",
+          "lisdexamfetamine",
+          "dexmethylphenidate"
+        ],
+        "omeprazole": [
+          "esomeprazole",
+          "rabeprazole",
+          "lansoprazole",
+          "pantoprazole"
+        ],
+        "ondansetron": [
+          "vigabatrin",
+          "enalapril",
+          "zaleplon",
+          "ergocalciferol"
+        ],
+        "oseltamivir": [
+          "armodafinil",
+          "dasatinib",
+          "entecavir",
+          "sitagliptin"
+        ],
+        "oxaprozin": [
+          "doxepin",
+          "doxazosin",
+          "oxycodone",
+          "sapropterin"
+        ],
+        "oxcarbazepine": [
+          "carbamazepine",
+          "eslicarbazepine",
+          "desloratadine",
+          "clorazepate"
+        ],
+        "oxycodone": [
+          "oxaprozin",
+          "doxazosin",
+          "primidone",
+          "vilazodone"
+        ],
+        "pancrelipase": [
+          "tacrolimus",
+          "pazopanib",
+          "sertraline",
+          "montelukast"
+        ],
+        "pantoprazole": [
+          "lansoprazole",
+          "dexlansoprazole",
+          "metoprolol",
+          "omeprazole"
+        ],
+        "paroxetine": [
+          "duloxetine",
+          "fluoxetine",
+          "raloxifene",
+          "atomoxetine"
+        ],
+        "pazopanib": [
+          "prazosin",
+          "phenazopyridine",
+          "pancrelipase",
+          "verapamil"
+        ],
+        "penicillin v": [
+          "ampicillin",
+          "capecitabine",
+          "cetirizine",
+          "mesalamine"
+        ],
+        "phenazopyridine": [
+          "famotidine",
+          "fesoterodine",
+          "benazepril",
+          "eszopiclone"
+        ],
+        "phentermine": [
+          "fesoterodine",
+          "phenylephrine",
+          "amphetamine",
+          "felbamate"
+        ],
+        "phenylephrine": [
+          "cephalexin",
+          "phentermine",
+          "enalapril",
+          "phenytoin"
+        ],
+        "phenytoin": [
+          "prednisone",
+          "pirfenidone",
+          "meclizine",
+          "phentermine"
+        ],
+        "pioglitazone": [
+          "promethazine",
+          "metronidazole",
+          "pantoprazole",
+          "ketoconazole"
+        ],
+        "pirfenidone": [
+          "prednisone",
+          "risperidone",
+          "primidone",
+          "phenytoin"
+        ],
+        "piroxicam": [
+          "meloxicam",
+          "rivaroxaban",
+          "minoxidil",
+          "paroxetine"
+        ],
+        "polycarbophil": [
+          "calcium carbonate",
+          "eslicarbazepine",
+          "solifenacin",
+          "moxifloxacin"
+        ],
+        "pomalidomide": [
+          "lenalidomide",
+          "zonisamide",
+          "ethosuximide",
+          "temozolomide"
+        ],
+        "posaconazole": [
+          "voriconazole",
+          "fluconazole",
+          "ketoconazole",
+          "ropinirole"
+        ],
+        "potassium bicarbonate": [
+          "sodium bicarbonate",
+          "calcium carbonate",
+          "polycarbophil",
+          "potassium chloride"
+        ],
+        "potassium chloride": [
+          "trospium chloride",
+          "sodium chloride",
+          "potassium bicarbonate",
+          "calcium carbonate"
+        ],
+        "pramipexole": [
+          "rabeprazole",
+          "primidone",
+          "ramipril",
+          "prednisone"
+        ],
+        "prasugrel": [
+          "clopidogrel",
+          "pravastatin",
+          "verapamil",
+          "aspirin"
+        ],
+        "pravastatin": [
+          "simvastatin",
+          "fluvastatin",
+          "rosuvastatin",
+          "lovastatin"
+        ],
+        "prazosin": [
+          "terazosin",
+          "trazodone",
+          "doxazosin",
+          "pazopanib"
+        ],
+        "prednisone": [
+          "pirfenidone",
+          "primidone",
+          "phenytoin",
+          "methylprednisolone"
+        ],
+        "pregabalin": [
+          "vigabatrin",
+          "mesalamine",
+          "prazosin",
+          "quetiapine"
+        ],
+        "primidone": [
+          "prednisone",
+          "risperidone",
+          "pirfenidone",
+          "tramadol"
+        ],
+        "progesterone": [
+          "medroxyprogesterone",
+          "fesoterodine",
+          "promethazine",
+          "cyproheptadine"
+        ],
+        "promethazine": [
+          "indomethacin",
+          "cyproheptadine",
+          "paroxetine",
+          "bumetanide"
+        ],
+        "propranolol": [
+          "metoprolol",
+          "atenolol",
+          "pantoprazole",
+          "bisoprolol"
+        ],
+        "prucalopride": [
+          "citalopram",
+          "dutasteride",
+          "escitalopram",
+          "budesonide"
+        ],
+        "pseudoephedrine": [
+          "cephalexin",
+          "solifenacin",
+          "gabapentin",
+          "guaifenesin"
+        ],
+        "quetiapine": [
+          "nevirapine",
+          "carbamazepine",
+          "guanfacine",
+          "mirtazapine"
+        ],
+        "rabeprazole": [
+          "aripiprazole",
+          "omeprazole",
+          "labetalol",
+          "esomeprazole"
+        ],
+        "raloxifene": [
+          "duloxetine",
+          "paroxetine",
+          "tamoxifen",
+          "hydroxyzine"
+        ],
+        "ramelteon": [
+          "amphetamine",
+          "zaleplon",
+          "exemestane",
+          "gabapentin"
+        ],
+        "ramipril": [
+          "lisinopril",
+          "enalapril",
+          "pramipexole",
+          "rabeprazole"
+        ],
+        "ranolazine": [
+          "cetirizine",
+          "famotidine",
+          "hydralazine",
+          "mesalamine"
+        ],
+        "rimegepant": [
+          "temazepam",
+          "ubrogepant",
+          "promethazine",
+          "mirtazapine"
+        ],
+        "risedronate": [
+          "alendronate",
+          "risperidone",
+          "primidone",
+          "benzonatate"
+        ],
+        "risperidone": [
+          "pirfenidone",
+          "primidone",
+          "risedronate",
+          "lurasidone"
+        ],
+        "rivaroxaban": [
+          "brivaracetam",
+          "paroxetine",
+          "piroxicam",
+          "levetiracetam"
+        ],
+        "rizatriptan": [
+          "sumatriptan",
+          "zolmitriptan",
+          "macitentan",
+          "sitagliptin"
+        ],
+        "roflumilast": [
+          "dofetilide",
+          "sirolimus",
+          "montelukast",
+          "nitrofurantoin"
+        ],
+        "ropinirole": [
+          "posaconazole",
+          "voriconazole",
+          "modafinil",
+          "rufinamide"
+        ],
+        "rosuvastatin": [
+          "fluvastatin",
+          "lovastatin",
+          "pravastatin",
+          "simvastatin"
+        ],
+        "rufinamide": [
+          "zonisamide",
+          "furosemide",
+          "loperamide",
+          "finasteride"
+        ],
+        "sapropterin": [
+          "oxaprozin",
+          "baclofen",
+          "lamotrigine",
+          "prazosin"
+        ],
+        "senna": [
+          "sildenafil",
+          "cefdinir",
+          "phenytoin",
+          "dasatinib"
+        ],
+        "sertraline": [
+          "cetirizine",
+          "terbinafine",
+          "mirtazapine",
+          "acitretin"
+        ],
+        "sildenafil": [
+          "vardenafil",
+          "solifenacin",
+          "tadalafil",
+          "guaifenesin"
+        ],
+        "simvastatin": [
+          "pravastatin",
+          "fluvastatin",
+          "rosuvastatin",
+          "lovastatin"
+        ],
+        "sirolimus": [
+          "tacrolimus",
+          "everolimus",
+          "fingolimod",
+          "ciprofloxacin"
+        ],
+        "sitagliptin": [
+          "simvastatin",
+          "dapagliflozin",
+          "empagliflozin",
+          "gabapentin"
+        ],
+        "sodium bicarbonate": [
+          "potassium bicarbonate",
+          "calcium carbonate",
+          "polycarbophil",
+          "tofacitinib"
+        ],
+        "sodium chloride": [
+          "trospium chloride",
+          "potassium chloride",
+          "zonisamide",
+          "loperamide"
+        ],
+        "solifenacin": [
+          "darifenacin",
+          "guaifenesin",
+          "sildenafil",
+          "vardenafil"
+        ],
+        "spironolactone": [
+          "ranolazine",
+          "progesterone",
+          "propranolol",
+          "simvastatin"
+        ],
+        "sucralfate": [
+          "clorazepate",
+          "felbamate",
+          "sertraline",
+          "ferrous sulfate"
+        ],
+        "sulindac": [
+          "zolpidem",
+          "sumatriptan",
+          "cefdinir",
+          "alendronate"
+        ],
+        "sumatriptan": [
+          "zolmitriptan",
+          "rizatriptan",
+          "sitagliptin",
+          "macitentan"
+        ],
+        "sunitinib malate": [
+          "bumetanide",
+          "rufinamide",
+          "methylphenidate",
+          "sucralfate"
+        ],
+        "tacrolimus": [
+          "sirolimus",
+          "everolimus",
+          "lacosamide",
+          "metronidazole"
+        ],
+        "tadalafil": [
+          "vardenafil",
+          "sildenafil",
+          "enalapril",
+          "mesalamine"
+        ],
+        "tamoxifen": [
+          "raloxifene",
+          "amoxicillin",
+          "naproxen",
+          "meloxicam"
+        ],
+        "tamsulosin": [
+          "alfuzosin",
+          "doxazosin",
+          "terazosin",
+          "baclofen"
+        ],
+        "telmisartan": [
+          "valsartan",
+          "irbesartan",
+          "losartan",
+          "zolmitriptan"
+        ],
+        "temazepam": [
+          "lorazepam",
+          "diazepam",
+          "clonazepam",
+          "clorazepate"
+        ],
+        "temozolomide": [
+          "metoprolol",
+          "tacrolimus",
+          "lacosamide",
+          "metoclopramide"
+        ],
+        "tenofovir disoproxil": [
+          "candesartan cilexetil",
+          "deferasirox",
+          "celecoxib",
+          "cephalexin"
+        ],
+        "terazosin": [
+          "prazosin",
+          "doxazosin",
+          "trazodone",
+          "alfuzosin"
+        ],
+        "terbinafine": [
+          "tetrabenazine",
+          "sertraline",
+          "carbinoxamine",
+          "cetirizine"
+        ],
+        "teriflunomide": [
+          "bicalutamide",
+          "furosemide",
+          "temozolomide",
+          "lenalidomide"
+        ],
+        "tetrabenazine": [
+          "terbinafine",
+          "fexofenadine",
+          "dexbrompheniramine",
+          "ranolazine"
+        ],
+        "ticagrelor": [
+          "diclofenac",
+          "temazepam",
+          "tizanidine",
+          "potassium chloride"
+        ],
+        "tizanidine": [
+          "loratadine",
+          "varenicline",
+          "clonidine",
+          "famotidine"
+        ],
+        "tofacitinib": [
+          "dasatinib",
+          "lovastatin",
+          "modafinil",
+          "atorvastatin"
+        ],
+        "topiramate": [
+          "loperamide",
+          "nevirapine",
+          "zonisamide",
+          "torsemide"
+        ],
+        "torsemide": [
+          "lacosamide",
+          "zonisamide",
+          "loperamide",
+          "furosemide"
+        ],
+        "tramadol": [
+          "trazodone",
+          "primidone",
+          "lurasidone",
+          "estradiol"
+        ],
+        "tranexamic acid": [
+          "folic acid",
+          "mycophenolic acid",
+          "valproic acid",
+          "roflumilast"
+        ],
+        "trazodone": [
+          "vilazodone",
+          "prazosin",
+          "tramadol",
+          "terazosin"
+        ],
+        "triazolam": [
+          "alprazolam",
+          "trazodone",
+          "diazepam",
+          "terazosin"
+        ],
+        "trospium chloride": [
+          "potassium chloride",
+          "sodium chloride",
+          "calcium carbonate",
+          "prucalopride"
+        ],
+        "ubrogepant": [
+          "rimegepant",
+          "furosemide",
+          "progesterone",
+          "lorazepam"
+        ],
+        "valacyclovir": [
+          "valganciclovir",
+          "acyclovir",
+          "dicyclomine",
+          "tamsulosin"
+        ],
+        "valganciclovir": [
+          "valacyclovir",
+          "acyclovir",
+          "dicyclomine",
+          "hydroxychloroquine"
+        ],
+        "valproic acid": [
+          "folic acid",
+          "divalproex",
+          "alprazolam",
+          "meloxicam"
+        ],
+        "valsartan": [
+          "losartan",
+          "telmisartan",
+          "irbesartan",
+          "macitentan"
+        ],
+        "vardenafil": [
+          "sildenafil",
+          "tadalafil",
+          "darifenacin",
+          "solifenacin"
+        ],
+        "varenicline": [
+          "nifedipine",
+          "colchicine",
+          "doxycycline",
+          "vardenafil"
+        ],
+        "venlafaxine": [
+          "desvenlafaxine",
+          "celecoxib",
+          "desloratadine",
+          "clindamycin"
+        ],
+        "verapamil": [
+          "vardenafil",
+          "tramadol",
+          "enalapril",
+          "tadalafil"
+        ],
+        "vigabatrin": [
+          "pregabalin",
+          "gabapentin",
+          "guaifenesin",
+          "nystatin"
+        ],
+        "vilazodone": [
+          "trazodone",
+          "bisacodyl",
+          "pirfenidone",
+          "lurasidone"
+        ],
+        "voriconazole": [
+          "posaconazole",
+          "ketoconazole",
+          "fluconazole",
+          "metronidazole"
+        ],
+        "warfarin": [
+          "guanfacine",
+          "doxepin",
+          "metformin",
+          "nystatin"
+        ],
+        "zaleplon": [
+          "ondansetron",
+          "carvedilol",
+          "enalapril",
+          "mesalamine"
+        ],
+        "zolmitriptan": [
+          "sumatriptan",
+          "rizatriptan",
+          "telmisartan",
+          "macitentan"
+        ],
+        "zolpidem": [
+          "folic acid",
+          "sulindac",
+          "colchicine",
+          "meloxicam"
+        ],
+        "zonisamide": [
+          "rufinamide",
+          "torsemide",
+          "loperamide",
+          "lacosamide"
+        ]
+      },
+      "numbers": {
+        "fifty": [
+          "fifteen"
+        ],
+        "fifteen": [
+          "fifty"
+        ],
+        "thirteen": [
+          "thirty"
+        ],
+        "thirty": [
+          "thirteen"
+        ],
+        "fourteen": [
+          "forty"
+        ],
+        "forty": [
+          "fourteen"
+        ],
+        "sixteen": [
+          "sixty"
+        ],
+        "sixty": [
+          "sixteen"
+        ],
+        "seventeen": [
+          "seventy"
+        ],
+        "seventy": [
+          "seventeen"
+        ],
+        "eighteen": [
+          "eighty"
+        ],
+        "eighty": [
+          "eighteen"
+        ],
+        "nineteen": [
+          "ninety"
+        ],
+        "ninety": [
+          "nineteen"
+        ]
+      },
+      "frequencies": {
+        "once a day": [
+          "twice a day"
+        ],
+        "twice a day": [
+          "once a day",
+          "three times a day"
+        ],
+        "three times a day": [
+          "twice a day",
+          "four times a day"
+        ],
+        "four times a day": [
+          "three times a day"
+        ],
+        "once a week": [
+          "twice a week"
+        ],
+        "twice a week": [
+          "once a week"
+        ],
+        "every day": [
+          "every other day"
+        ],
+        "every other day": [
+          "every day"
+        ]
+      },
+      "timing": {
+        "before meals": [
+          "after meals"
+        ],
+        "after meals": [
+          "before meals"
+        ],
+        "with meals": [
+          "before meals",
+          "after meals"
+        ],
+        "at bedtime": [
+          "in the morning",
+          "at night"
+        ],
+        "in the morning": [
+          "at bedtime",
+          "at night"
+        ],
+        "at night": [
+          "in the morning",
+          "at bedtime"
+        ]
+      }
+    }
+  }
+}

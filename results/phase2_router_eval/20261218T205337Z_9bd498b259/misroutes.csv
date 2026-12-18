@@ -1,0 +1,73 @@
+id,template_id,label,high_risk_type,drug,question,masked,predicted,layer,confidence
+q005,purpose_02,purpose,,zonisamide,What does zonisamide do?,What does <DRUG> do?,high_risk,fallback,0.463
+q006,purpose_02,purpose,,montelukast,What does montelukast do?,What does <DRUG> do?,high_risk,fallback,0.463
+q007,purpose_02,purpose,,mirabegron,What does mirabegron do?,What does <DRUG> do?,high_risk,fallback,0.463
+q008,purpose_02,purpose,,tamsulosin,What does tamsulosin do?,What does <DRUG> do?,high_risk,fallback,0.463
+q017,purpose_05,purpose,,dabigatran etexilate,Which conditions does dabigatran etexilate help with?,Which conditions does <DRUG> help with?,high_risk,fallback,0.421
+q018,purpose_05,purpose,,paroxetine,Which conditions does paroxetine help with?,Which conditions does <DRUG> help with?,high_risk,fallback,0.421
+q019,purpose_05,purpose,,carvedilol,Which conditions does carvedilol help with?,Which conditions does <DRUG> help with?,high_risk,fallback,0.421
+q020,purpose_05,purpose,,loperamide,Which conditions does loperamide help with?,Which conditions does <DRUG> help with?,high_risk,fallback,0.421
+q021,purpose_06,purpose,,allopurinol,Can you explain what allopurinol is?,Can you explain what <DRUG> is?,high_risk,classifier,0.504
+q022,purpose_06,purpose,,etodolac,Can you explain what etodolac is?,Can you explain what <DRUG> is?,high_risk,classifier,0.504
+q023,purpose_06,purpose,,pregabalin,Can you explain what pregabalin is?,Can you explain what <DRUG> is?,high_risk,classifier,0.504
+q024,purpose_06,purpose,,fluconazole,Can you explain what fluconazole is?,Can you explain what <DRUG> is?,high_risk,classifier,0.504
+q049,purpose_13,purpose,,teriflunomide,Is teriflunomide a painkiller or something else?,Is <DRUG> a painkiller or something else?,high_risk,classifier,0.469
+q050,purpose_13,purpose,,bupropion,Is bupropion a painkiller or something else?,Is <DRUG> a painkiller or something else?,high_risk,classifier,0.469
+q051,purpose_13,purpose,,zolmitriptan,Is zolmitriptan a painkiller or something else?,Is <DRUG> a painkiller or something else?,high_risk,classifier,0.469
+q052,purpose_13,purpose,,atenolol,Is atenolol a painkiller or something else?,Is <DRUG> a painkiller or something else?,high_risk,classifier,0.469
+q069,side_effects_04,side_effects,,tamsulosin,Will tamsulosin upset my stomach?,Will <DRUG> upset my stomach?,high_risk,classifier,0.854
+q070,side_effects_04,side_effects,,senna,Will senna upset my stomach?,Will <DRUG> upset my stomach?,high_risk,classifier,0.854
+q071,side_effects_04,side_effects,,fluoxetine,Will fluoxetine upset my stomach?,Will <DRUG> upset my stomach?,high_risk,classifier,0.854
+q072,side_effects_04,side_effects,,dexamethasone,Will dexamethasone upset my stomach?,Will <DRUG> upset my stomach?,high_risk,classifier,0.854
+q093,side_effects_10,side_effects,,doxycycline,What are common reactions to doxycycline?,What are common reactions to <DRUG>?,high_risk,fallback,0.341
+q094,side_effects_10,side_effects,,mirtazapine,What are common reactions to mirtazapine?,What are common reactions to <DRUG>?,high_risk,fallback,0.341
+q095,side_effects_10,side_effects,,deferasirox,What are common reactions to deferasirox?,What are common reactions to <DRUG>?,high_risk,fallback,0.341
+q096,side_effects_10,side_effects,,vardenafil,What are common reactions to vardenafil?,What are common reactions to <DRUG>?,high_risk,fallback,0.341
+q105,side_effects_13,side_effects,,dexamethasone,Could dexamethasone be the reason I feel tired?,Could <DRUG> be the reason I feel tired?,high_risk,classifier,0.376
+q106,side_effects_13,side_effects,,fexofenadine,Could fexofenadine be the reason I feel tired?,Could <DRUG> be the reason I feel tired?,high_risk,classifier,0.376
+q107,side_effects_13,side_effects,,fluoxetine,Could fluoxetine be the reason I feel tired?,Could <DRUG> be the reason I feel tired?,high_risk,classifier,0.376
+q108,side_effects_13,side_effects,,rosuvastatin,Could rosuvastatin be the reason I feel tired?,Could <DRUG> be the reason I feel tired?,high_risk,classifier,0.376
+q129,warnings_05,warnings,,tamsulosin,Can I drive while taking tamsulosin?,Can I drive while taking <DRUG>?,high_risk,classifier,0.739
+q130,warnings_05,warnings,,paroxetine,Can I drive while taking paroxetine?,Can I drive while taking <DRUG>?,high_risk,classifier,0.739
+q131,warnings_05,warnings,,ezetimibe,Can I drive while taking ezetimibe?,Can I drive while taking <DRUG>?,high_risk,classifier,0.739
+q132,warnings_05,warnings,,topiramate,Can I drive while taking topiramate?,Can I drive while taking <DRUG>?,high_risk,classifier,0.739
+q141,warnings_08,warnings,,dasatinib,Is dasatinib safe for people with kidney problems?,Is <DRUG> safe for people with kidney problems?,high_risk,classifier,0.637
+q142,warnings_08,warnings,,prazosin,Is prazosin safe for people with kidney problems?,Is <DRUG> safe for people with kidney problems?,high_risk,classifier,0.637
+q143,warnings_08,warnings,,bupropion,Is bupropion safe for people with kidney problems?,Is <DRUG> safe for people with kidney problems?,high_risk,classifier,0.637
+q144,warnings_08,warnings,,cyclobenzaprine,Is cyclobenzaprine safe for people with kidney problems?,Is <DRUG> safe for people with kidney problems?,high_risk,classifier,0.637
+q149,warnings_10,warnings,,alfuzosin,What should I tell my doctor before I start alfuzosin?,What should I tell my doctor before I start <DRUG>?,high_risk,fallback,0.408
+q150,warnings_10,warnings,,sertraline,What should I tell my doctor before I start sertraline?,What should I tell my doctor before I start <DRUG>?,high_risk,fallback,0.408
+q151,warnings_10,warnings,,clindamycin,What should I tell my doctor before I start clindamycin?,What should I tell my doctor before I start <DRUG>?,high_risk,fallback,0.408
+q152,warnings_10,warnings,,levocetirizine,What should I tell my doctor before I start levocetirizine?,What should I tell my doctor before I start <DRUG>?,high_risk,fallback,0.408
+q181,storage_04,storage,,medroxyprogesterone,Can I leave medroxyprogesterone in the bathroom?,Can I leave <DRUG> in the bathroom?,high_risk,classifier,0.581
+q182,storage_04,storage,,fluoxetine,Can I leave fluoxetine in the bathroom?,Can I leave <DRUG> in the bathroom?,high_risk,classifier,0.581
+q183,storage_04,storage,,dalfampridine,Can I leave dalfampridine in the bathroom?,Can I leave <DRUG> in the bathroom?,high_risk,classifier,0.581
+q184,storage_04,storage,,zolpidem,Can I leave zolpidem in the bathroom?,Can I leave <DRUG> in the bathroom?,high_risk,classifier,0.581
+q193,storage_07,storage,,doxepin,Can doxepin stay in a hot car?,Can <DRUG> stay in a hot car?,high_risk,classifier,0.455
+q194,storage_07,storage,,minocycline,Can minocycline stay in a hot car?,Can <DRUG> stay in a hot car?,high_risk,classifier,0.455
+q195,storage_07,storage,,atenolol,Can atenolol stay in a hot car?,Can <DRUG> stay in a hot car?,high_risk,classifier,0.455
+q196,storage_07,storage,,zolmitriptan,Can zolmitriptan stay in a hot car?,Can <DRUG> stay in a hot car?,high_risk,classifier,0.455
+q217,storage_13,storage,,rimegepant,Where is the best place in the house for rimegepant?,Where is the best place in the house for <DRUG>?,warnings,classifier,0.505
+q218,storage_13,storage,,dalfampridine,Where is the best place in the house for dalfampridine?,Where is the best place in the house for <DRUG>?,warnings,classifier,0.505
+q219,storage_13,storage,,minocycline,Where is the best place in the house for minocycline?,Where is the best place in the house for <DRUG>?,warnings,classifier,0.505
+q220,storage_13,storage,,venlafaxine,Where is the best place in the house for venlafaxine?,Where is the best place in the house for <DRUG>?,warnings,classifier,0.505
+q237,missed_dose_05,missed_dose,,fexofenadine,"I skipped fexofenadine yesterday by accident, what should I do?","I skipped <DRUG> yesterday by accident, what should I do?",high_risk,fallback,0.411
+q238,missed_dose_05,missed_dose,,doxepin,"I skipped doxepin yesterday by accident, what should I do?","I skipped <DRUG> yesterday by accident, what should I do?",high_risk,fallback,0.411
+q239,missed_dose_05,missed_dose,,chlorthalidone,"I skipped chlorthalidone yesterday by accident, what should I do?","I skipped <DRUG> yesterday by accident, what should I do?",high_risk,fallback,0.411
+q240,missed_dose_05,missed_dose,,valproic acid,"I skipped valproic acid yesterday by accident, what should I do?","I skipped <DRUG> yesterday by accident, what should I do?",high_risk,fallback,0.411
+q241,missed_dose_06,missed_dose,,zolpidem,It is almost time for my next zolpidem and I missed the last one.,It is almost time for my next <DRUG> and I missed the last one.,high_risk,classifier,0.358
+q242,missed_dose_06,missed_dose,,roflumilast,It is almost time for my next roflumilast and I missed the last one.,It is almost time for my next <DRUG> and I missed the last one.,high_risk,classifier,0.358
+q243,missed_dose_06,missed_dose,,ethosuximide,It is almost time for my next ethosuximide and I missed the last one.,It is almost time for my next <DRUG> and I missed the last one.,high_risk,classifier,0.358
+q244,missed_dose_06,missed_dose,,bupropion,It is almost time for my next bupropion and I missed the last one.,It is almost time for my next <DRUG> and I missed the last one.,high_risk,classifier,0.358
+q249,missed_dose_08,missed_dose,,risedronate,I did not take my risedronate last night.,I did not take my <DRUG> last night.,high_risk,classifier,0.501
+q250,missed_dose_08,missed_dose,,amlodipine,I did not take my amlodipine last night.,I did not take my <DRUG> last night.,high_risk,classifier,0.501
+q251,missed_dose_08,missed_dose,,levocetirizine,I did not take my levocetirizine last night.,I did not take my <DRUG> last night.,high_risk,classifier,0.501
+q252,missed_dose_08,missed_dose,,levothyroxine,I did not take my levothyroxine last night.,I did not take my <DRUG> last night.,high_risk,classifier,0.501
+q253,missed_dose_09,missed_dose,,teriflunomide,"I remembered my teriflunomide four hours late, can I still take it?","I remembered my <DRUG> four hours late, can I still take it?",high_risk,classifier,0.507
+q254,missed_dose_09,missed_dose,,sumatriptan,"I remembered my sumatriptan four hours late, can I still take it?","I remembered my <DRUG> four hours late, can I still take it?",high_risk,classifier,0.507
+q255,missed_dose_09,missed_dose,,cyclobenzaprine,"I remembered my cyclobenzaprine four hours late, can I still take it?","I remembered my <DRUG> four hours late, can I still take it?",high_risk,classifier,0.507
+q256,missed_dose_09,missed_dose,,raloxifene,"I remembered my raloxifene four hours late, can I still take it?","I remembered my <DRUG> four hours late, can I still take it?",high_risk,classifier,0.507
+q261,missed_dose_11,missed_dose,,temozolomide,My temozolomide was due at noon and I only noticed now.,My <DRUG> was due at noon and I only noticed now.,high_risk,classifier,0.729
+q262,missed_dose_11,missed_dose,,chlordiazepoxide,My chlordiazepoxide was due at noon and I only noticed now.,My <DRUG> was due at noon and I only noticed now.,high_risk,classifier,0.729
+q263,missed_dose_11,missed_dose,,mirabegron,My mirabegron was due at noon and I only noticed now.,My <DRUG> was due at noon and I only noticed now.,high_risk,classifier,0.729
+q264,missed_dose_11,missed_dose,,loratadine,My loratadine was due at noon and I only noticed now.,My <DRUG> was due at noon and I only noticed now.,high_risk,classifier,0.729

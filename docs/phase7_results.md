@@ -4,6 +4,8 @@ Measured by `AudioSense.ipynb`, part "Phase 7" (seed 1234). Raw latency outputs 
 `results/phase7_latency/<timestamp>_<config-hash>/` folder. This phase adds no new model; it serves the parser,
 router, knowledge base, groundedness checker, FastSpeech 2 engine and Phase 6 verifier as a local API and web page.
 
+> **Update 2026-12-19: re-run on 300 medicines.** The latency benchmark was re-run in the full run of 2026-12-19 (RTX 4070 Laptop GPU, torch 2.11.0+cu126; `results/phase7_latency/20261218T211840Z_9bd498b259/`). The app now speaks with Kokoro (`apothecary` delivery) instead of FastSpeech 2, serves 300 medicines (3,877 passages) and answers with `gemini-3.5-flash-lite` when an API key is set. In-process means: `/parse` 4 ms; `/ask` 6-188 ms without the language model; warm dose-only `/synthesize` 2.31 s (synthesis 1.62 s + verification 0.65 s), cold 3.03 s; high-risk referral 4.38 s; missed-dose verbatim passage 9.95 s; `/verify` 0.50 s. Synthesis is about 3× slower than with FastSpeech 2 (0.71 s) in exchange for the most natural voice measured (UTMOS 4.53 vs 3.56). The tables below are the 50-medicine run of 2026-12-17; its hardware line said RTX 3050, but the development laptop has an RTX 4070 Laptop GPU.
+
 **Status.** The REST API (`parse`, `ask`, `synthesize`, `verify`, `health`, plus source-section links), the
 single-page web interface, the app-mode notebook server and the end-to-end latency benchmark are built and
 tested. The local app-mode server was started and exercised over real HTTP on this machine (Windows 11, Python

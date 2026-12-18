@@ -7,6 +7,14 @@ Measured by `AudioSense.ipynb`, part "Phase 6" (seed 1234). Raw outputs are in t
 - `results/phase6_pronunciation/20261217T040447Z_f49a665dd0/`
 - `results/phase6_quality/20261217T040540Z_f49a665dd0/`
 
+> **Update 2026-12-19: re-run on 300 medicines.** All four Phase 6 evaluations were re-run in the full run of
+> 2026-12-19 (RTX 4070 Laptop GPU, torch 2.11.0+cu126, Python 3.12.13), with the 300-medicine list, the MedlinePlus
+> lexicon (`data/lexicon_v3.json`) and the app's Kokoro `apothecary` voice added to the quality comparison. The
+> new numbers are in [results_summary.md](results_summary.md) and in section 7.3b below (RQ3 on 300 names).
+> The tables in the other sections are the 50-medicine run of 2026-12-17 and are kept for comparison. New raw
+> outputs: `results/phase6_verification/20261218T210254Z_9bd498b259/`, `results/phase6_prosody/20261218T210256Z_9bd498b259/`,
+> `results/phase6_pronunciation/20261218T211705Z_9bd498b259/`, `results/phase6_quality/20261218T211800Z_9bd498b259/`.
+
 **Status.** The round-trip verification layer (Whisper transcription, wav2vec 2.0 transcription, targeted CTC
 scoring against confusion sets, forced alignment, combined decision rule and regenerate-then-fallback policy),
 the prosody-plan evaluation, the pronunciation comparison and the engine quality comparison are built and run
@@ -137,6 +145,38 @@ Respelling substitution made both engines worse under these ASR metrics (for exa
 "sit-uh-lop-ram", `gabapentin` and `citalopram` were frequent ASR misses), so clinical/phonetic review of the
 lexicon is still needed before claiming a pronunciation benefit. Per-drug transcripts are in
 `pronunciation_clips.csv`.
+
+## 7.3b Pronunciation on all 300 medicines (RQ3, 2026-12-19)
+
+The comparison was re-run on all 300 supported names (1,800 clips) after the lexicon was rebuilt from MedlinePlus
+pronunciation guides (`data/lexicon_v3.json`: MedlinePlus for 270 names, G2P for 30). Kokoro now also has a
+lexicon condition: the lexicon pronunciation is passed to Kokoro's phonemizer with misaki markup
+(`[word](/phonemes/)`).
+
+| Engine | Condition | Clips | Whisper WER | Whisper CER | Whisper drug WER | Whisper drug CER | wav2vec2 CER | wav2vec2 drug CER |
+|---|---|---:|---:|---:|---:|---:|---:|---:|
+| fastspeech2 | no_intervention | 300 | 0.8971 | 0.2094 | 0.7283 | 0.4038 | 0.2676 | 0.5700 |
+| fastspeech2 | lexicon | 300 | 0.8571 | 0.1780 | 0.6917 | 0.3581 | 0.2474 | 0.5520 |
+| fastspeech2 | respelling | 300 | 1.1210 | 0.2507 | 0.8408 | 0.4686 | 0.2979 | 0.6252 |
+| kokoro | no_intervention | 300 | 0.3367 | 0.0920 | 0.5150 | 0.1557 | 0.2119 | 0.3893 |
+| kokoro | **lexicon** | 300 | **0.2544** | **0.0560** | **0.4167** | **0.0911** | **0.1892** | **0.3338** |
+| kokoro | respelling | 300 | 1.4256 | 0.2801 | 0.9758 | 0.6299 | 0.3578 | 0.6433 |
+
+![Pronunciation by engine and condition](figures/pronunciation_rq3.png)
+
+- **The lexicon now helps.** Kokoro's Whisper drug CER falls from 0.156 to 0.091 (-41 %); the name is heard
+  exactly in 173 of 300 clips instead of 143. Per name, the lexicon is better for 103, worse for 49 and the same
+  for 148. FastSpeech 2 improves less (0.404 -> 0.358; better for 99 names, worse for 72). On 50 names the old
+  espeak-built lexicon gave no gain at all, because it came from the same G2P the engine already used.
+- **Only the MedlinePlus entries help.** For the 30 names whose entry came from G2P, Kokoro's drug CER rose from
+  0.047 to 0.077; for the 270 MedlinePlus names it fell from 0.168 to 0.093. A next step is to use the lexicon
+  only where MedlinePlus has an entry.
+- **Respelling hurts both engines**, Kokoro most (drug CER 0.630).
+- **Remaining misses** with the lexicon include alprazolam ("all praise Olem"), ubrogepant, chlordiazepoxide,
+  cefdinir and capecitabine. Some misses are scoring artifacts: "dimethyl fumarate" scores CER 1.0 only because
+  Whisper wrote it as one word.
+- An ASR error rate is a proxy: a name Whisper recognizes is not necessarily pronounced the way a pharmacist
+  would say it. No pharmacist has reviewed the lexicon.
 
 ## 7.4 Speech quality per engine and condition
 

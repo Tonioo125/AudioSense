@@ -1,0 +1,1258 @@
+{
+  "study": "AudioSense human evaluation",
+  "version": "1.1",
+  "lite": true,
+  "recall_format": "multiple_choice",
+  "created_at": "2026-12-18T21:19:20+00:00",
+  "seed": 1234,
+  "conditions": [
+    "flat_reading",
+    "flat_listening",
+    "planned_reading",
+    "planned_listening"
+  ],
+  "mos_anchors": {
+    "1": "Very unnatural: robotic, garbled, or hard to understand.",
+    "2": "Mostly unnatural: understand some words, but many are unclear or the voice is very synthetic.",
+    "3": "Understandable: clear enough with some effort, clearly synthetic.",
+    "4": "Natural: easy to understand, only mildly synthetic.",
+    "5": "Very natural: sounds close to a natural human voice."
+  },
+  "disclaimer": "This is a research listening study about synthetic speech for medicine instructions. The audio is not medical advice. Your answers are collected only for this study.",
+  "instructions": "Use headphones or speakers in a quiet place. You will hear short medicine recordings. Choose the answer you heard for each question, then rate how natural the voice sounds. You can replay each recording. There are no right or wrong naturalness ratings.",
+  "n_items": 4,
+  "n_trials": 17,
+  "n_preference_pairs": 4,
+  "items": [
+    {
+      "item_id": "item_01",
+      "source_base_id": "b03",
+      "drug": "gabapentin",
+      "generic_name": "gabapentin",
+      "prescription": "Gabapentin 15 mg take 1 capsule by mouth twice a day before meals",
+      "label_sentence": "gabapentin fifteen milligrams.",
+      "dose_sentence": "Take one capsule by mouth twice a day before meals.",
+      "parsed": {
+        "drug": "gabapentin",
+        "generic_name": "gabapentin",
+        "supported": true,
+        "match_method": "exact",
+        "match_score": 1.0,
+        "strength": 15.0,
+        "strength_unit": "mg",
+        "dose_amount": 1.0,
+        "dose_amount_max": null,
+        "dose_unit": "capsule",
+        "form": "capsule",
+        "route": "oral",
+        "frequency": 2,
+        "period": 1.0,
+        "period_unit": "day",
+        "timing": "before_meal",
+        "as_needed": false,
+        "duration": null,
+        "duration_unit": null,
+        "confidence": 0.9,
+        "issues": [],
+        "speakable": true,
+        "dose_sentence": "Take one capsule by mouth twice a day before meals."
+      },
+      "warning": {
+        "chunk_id": "gabapentin/most_important/2",
+        "section": "most_important",
+        "heading": "What is the most important information I should know about gabapentin?",
+        "sentence": "Do not stop taking gabapentin without first talking to a healthcare provider.",
+        "extra_sentence": "Stopping gabapentin suddenly can cause serious problems.",
+        "concept": "stopping",
+        "keywords": [
+          "do not stop",
+          "stop taking",
+          "stopping"
+        ]
+      },
+      "style_explanations": {
+        "reading": "Do not stop taking gabapentin without first talking to a healthcare provider. Stopping gabapentin suddenly can cause serious problems.",
+        "listening": "Do not stop taking gabapentin without first talking to a healthcare provider. Stopping gabapentin suddenly can cause serious problems."
+      },
+      "scripts": {
+        "reading": "gabapentin fifteen milligrams. Take one capsule by mouth twice a day before meals. Do not stop taking gabapentin without first talking to a healthcare provider. Stopping gabapentin suddenly can cause serious problems.",
+        "listening": "gabapentin fifteen milligrams. Take one capsule by mouth twice a day before meals. Do not stop taking gabapentin without first talking to a healthcare provider. Stopping gabapentin suddenly can cause serious problems. Take one capsule by mouth twice a day before meals."
+      },
+      "style_metrics": {
+        "reading": {
+          "words_per_answer": 32.0,
+          "words_per_sentence": 8.0,
+          "answers_with_brackets": 0.0
+        },
+        "listening": {
+          "words_per_answer": 42.0,
+          "words_per_sentence": 8.4,
+          "answers_with_brackets": 0.0
+        }
+      },
+      "recall": {
+        "dose_groups": [
+          {
+            "concept": "strength_number",
+            "alternatives": [
+              [
+                "fifteen"
+              ]
+            ]
+          },
+          {
+            "concept": "strength_unit",
+            "alternatives": [
+              [
+                "milligram"
+              ]
+            ]
+          },
+          {
+            "concept": "dose",
+            "alternatives": [
+              [
+                "one",
+                "capsule"
+              ]
+            ]
+          }
+        ],
+        "timing_groups": [
+          {
+            "concept": "timing_0",
+            "alternatives": [
+              [
+                "before"
+              ]
+            ]
+          },
+          {
+            "concept": "timing_1",
+            "alternatives": [
+              [
+                "meal"
+              ],
+              [
+                "food"
+              ],
+              [
+                "eating"
+              ],
+              [
+                "breakfast"
+              ]
+            ]
+          }
+        ],
+        "warning_groups": [
+          {
+            "concept": "stopping",
+            "alternatives": [
+              [
+                "do",
+                "not",
+                "stop"
+              ],
+              [
+                "stop",
+                "taking"
+              ],
+              [
+                "stopping"
+              ]
+            ]
+          }
+        ]
+      },
+      "questions": {
+        "dose": "What dose (strength and number of tablets or capsules) were you told to take each time?",
+        "timing": "When were you told to take it?",
+        "warning": "What is one warning from the leaflet that you heard?"
+      },
+      "stimuli": [
+        {
+          "stimulus_id": "item_01_flat_reading",
+          "item_id": "item_01",
+          "condition": "flat_reading",
+          "realization": "flat",
+          "style": "reading",
+          "audio_file": "audio/item_01_flat_reading.wav",
+          "duration_s": 13.781,
+          "transcript": "gabapentin fifteen milligrams. Take one capsule by mouth twice a day before meals. Do not stop taking gabapentin without first talking to a healthcare provider. Stopping gabapentin suddenly can cause serious problems.",
+          "verification_passed": true,
+          "verification_failing_slot": null,
+          "utmos": 3.205
+        },
+        {
+          "stimulus_id": "item_01_flat_listening",
+          "item_id": "item_01",
+          "condition": "flat_listening",
+          "realization": "flat",
+          "style": "listening",
+          "audio_file": "audio/item_01_flat_listening.wav",
+          "duration_s": 17.218,
+          "transcript": "gabapentin fifteen milligrams. Take one capsule by mouth twice a day before meals. Do not stop taking gabapentin without first talking to a healthcare provider. Stopping gabapentin suddenly can cause serious problems. Take one capsule by mouth twice a day before meals.",
+          "verification_passed": true,
+          "verification_failing_slot": null,
+          "utmos": 2.933
+        },
+        {
+          "stimulus_id": "item_01_planned_reading",
+          "item_id": "item_01",
+          "condition": "planned_reading",
+          "realization": "planned",
+          "style": "reading",
+          "audio_file": "audio/item_01_planned_reading.wav",
+          "duration_s": 16.1,
+          "transcript": "gabapentin fifteen milligrams. Take one capsule by mouth twice a day before meals. Do not stop taking gabapentin without first talking to a healthcare provider. Stopping gabapentin suddenly can cause serious problems.",
+          "verification_passed": true,
+          "verification_failing_slot": null,
+          "utmos": 2.13
+        },
+        {
+          "stimulus_id": "item_01_planned_listening",
+          "item_id": "item_01",
+          "condition": "planned_listening",
+          "realization": "planned",
+          "style": "listening",
+          "audio_file": "audio/item_01_planned_listening.wav",
+          "duration_s": 19.945,
+          "transcript": "gabapentin fifteen milligrams. Take one capsule by mouth twice a day before meals. Do not stop taking gabapentin without first talking to a healthcare provider. Stopping gabapentin suddenly can cause serious problems. Take one capsule by mouth twice a day before meals.",
+          "verification_passed": true,
+          "verification_failing_slot": null,
+          "utmos": 2.316
+        }
+      ],
+      "recall_choices": {
+        "dose": {
+          "question": "What dose (strength and number of tablets or capsules) were you told to take each time?",
+          "choices": [
+            {
+              "value": "dose_1",
+              "label": "90 mg, half a tablet"
+            },
+            {
+              "value": "dose_2",
+              "label": "30 mg, one capsule"
+            },
+            {
+              "value": "dose_0",
+              "label": "15 mg, one capsule"
+            },
+            {
+              "value": "dose_3",
+              "label": "40 mg, one capsule"
+            }
+          ],
+          "correct_value": "dose_0"
+        },
+        "timing": {
+          "question": "When were you told to take it?",
+          "choices": [
+            {
+              "value": "after_meal",
+              "label": "After meals"
+            },
+            {
+              "value": "bedtime",
+              "label": "At bedtime"
+            },
+            {
+              "value": "with_meal",
+              "label": "With meals"
+            },
+            {
+              "value": "before_meal",
+              "label": "Before meals"
+            }
+          ],
+          "correct_value": "before_meal"
+        },
+        "warning": {
+          "question": "What is one warning from the leaflet that you heard?",
+          "choices": [
+            {
+              "value": "alcohol",
+              "label": "Avoid alcohol"
+            },
+            {
+              "value": "drowsiness",
+              "label": "Makes you drowsy or sleepy"
+            },
+            {
+              "value": "pregnancy",
+              "label": "Do not use if pregnant"
+            },
+            {
+              "value": "stopping",
+              "label": "Do not stop suddenly"
+            }
+          ],
+          "correct_value": "stopping"
+        }
+      }
+    },
+    {
+      "item_id": "item_02",
+      "source_base_id": "b04",
+      "drug": "pregabalin",
+      "generic_name": "pregabalin",
+      "prescription": "Pregabalin 90 mg take half a tablet by mouth once a day after meals",
+      "label_sentence": "pregabalin ninety milligrams.",
+      "dose_sentence": "Take half a tablet by mouth once a day after meals.",
+      "parsed": {
+        "drug": "pregabalin",
+        "generic_name": "pregabalin",
+        "supported": true,
+        "match_method": "exact",
+        "match_score": 1.0,
+        "strength": 90.0,
+        "strength_unit": "mg",
+        "dose_amount": 0.5,
+        "dose_amount_max": null,
+        "dose_unit": "tablet",
+        "form": "tablet",
+        "route": "oral",
+        "frequency": 1,
+        "period": 1.0,
+        "period_unit": "day",
+        "timing": "after_meal",
+        "as_needed": false,
+        "duration": null,
+        "duration_unit": null,
+        "confidence": 0.9,
+        "issues": [],
+        "speakable": true,
+        "dose_sentence": "Take half a tablet by mouth once a day after meals."
+      },
+      "warning": {
+        "chunk_id": "pregabalin/who_should_not/0",
+        "section": "who_should_not",
+        "heading": "Who should not take pregabalin capsules ?",
+        "sentence": "Do not take pregabalin capsules if you are allergic to pregabalin capsules or any of the ingredients in pregabalin capsules.",
+        "extra_sentence": "",
+        "concept": "allergy",
+        "keywords": [
+          "allergic",
+          "allergy",
+          "allergies"
+        ]
+      },
+      "style_explanations": {
+        "reading": "Do not take pregabalin capsules if you are allergic to pregabalin capsules or any of the ingredients in pregabalin capsules.",
+        "listening": "Do not take pregabalin capsules if you are allergic to pregabalin capsules or any of the ingredients in pregabalin capsules."
+      },
+      "scripts": {
+        "reading": "pregabalin ninety milligrams. Take half a tablet by mouth once a day after meals. Do not take pregabalin capsules if you are allergic to pregabalin capsules or any of the ingredients in pregabalin capsules.",
+        "listening": "pregabalin ninety milligrams. Take half a tablet by mouth once a day after meals. Do not take pregabalin capsules if you are allergic to pregabalin capsules or any of the ingredients in pregabalin capsules. Take half a tablet by mouth once a day after meals."
+      },
+      "style_metrics": {
+        "reading": {
+          "words_per_answer": 34.0,
+          "words_per_sentence": 11.3,
+          "answers_with_brackets": 0.0
+        },
+        "listening": {
+          "words_per_answer": 45.0,
+          "words_per_sentence": 11.2,
+          "answers_with_brackets": 0.0
+        }
+      },
+      "recall": {
+        "dose_groups": [
+          {
+            "concept": "strength_number",
+            "alternatives": [
+              [
+                "ninety"
+              ]
+            ]
+          },
+          {
+            "concept": "strength_unit",
+            "alternatives": [
+              [
+                "milligram"
+              ]
+            ]
+          },
+          {
+            "concept": "dose",
+            "alternatives": [
+              [
+                "half",
+                "a",
+                "tablet"
+              ]
+            ]
+          }
+        ],
+        "timing_groups": [
+          {
+            "concept": "timing_0",
+            "alternatives": [
+              [
+                "after"
+              ]
+            ]
+          },
+          {
+            "concept": "timing_1",
+            "alternatives": [
+              [
+                "meal"
+              ],
+              [
+                "food"
+              ],
+              [
+                "eating"
+              ]
+            ]
+          }
+        ],
+        "warning_groups": [
+          {
+            "concept": "allergy",
+            "alternatives": [
+              [
+                "allergic"
+              ],
+              [
+                "allergy"
+              ],
+              [
+                "allergies"
+              ]
+            ]
+          }
+        ]
+      },
+      "questions": {
+        "dose": "What dose (strength and number of tablets or capsules) were you told to take each time?",
+        "timing": "When were you told to take it?",
+        "warning": "What is one warning from the leaflet that you heard?"
+      },
+      "stimuli": [
+        {
+          "stimulus_id": "item_02_flat_reading",
+          "item_id": "item_02",
+          "condition": "flat_reading",
+          "realization": "flat",
+          "style": "reading",
+          "audio_file": "audio/item_02_flat_reading.wav",
+          "duration_s": 12.55,
+          "transcript": "pregabalin ninety milligrams. Take half a tablet by mouth once a day after meals. Do not take pregabalin capsules if you are allergic to pregabalin capsules or any of the ingredients in pregabalin capsules.",
+          "verification_passed": true,
+          "verification_failing_slot": null,
+          "utmos": 3.453
+        },
+        {
+          "stimulus_id": "item_02_flat_listening",
+          "item_id": "item_02",
+          "condition": "flat_listening",
+          "realization": "flat",
+          "style": "listening",
+          "audio_file": "audio/item_02_flat_listening.wav",
+          "duration_s": 15.743,
+          "transcript": "pregabalin ninety milligrams. Take half a tablet by mouth once a day after meals. Do not take pregabalin capsules if you are allergic to pregabalin capsules or any of the ingredients in pregabalin capsules. Take half a tablet by mouth once a day after meals.",
+          "verification_passed": true,
+          "verification_failing_slot": null,
+          "utmos": 3.057
+        },
+        {
+          "stimulus_id": "item_02_planned_reading",
+          "item_id": "item_02",
+          "condition": "planned_reading",
+          "realization": "planned",
+          "style": "reading",
+          "audio_file": "audio/item_02_planned_reading.wav",
+          "duration_s": 14.414,
+          "transcript": "pregabalin ninety milligrams. Take half a tablet by mouth once a day after meals. Do not take pregabalin capsules if you are allergic to pregabalin capsules or any of the ingredients in pregabalin capsules.",
+          "verification_passed": true,
+          "verification_failing_slot": null,
+          "utmos": 2.288
+        },
+        {
+          "stimulus_id": "item_02_planned_listening",
+          "item_id": "item_02",
+          "condition": "planned_listening",
+          "realization": "planned",
+          "style": "listening",
+          "audio_file": "audio/item_02_planned_listening.wav",
+          "duration_s": 18.015,
+          "transcript": "pregabalin ninety milligrams. Take half a tablet by mouth once a day after meals. Do not take pregabalin capsules if you are allergic to pregabalin capsules or any of the ingredients in pregabalin capsules. Take half a tablet by mouth once a day after meals.",
+          "verification_passed": true,
+          "verification_failing_slot": null,
+          "utmos": 2.118
+        }
+      ],
+      "recall_choices": {
+        "dose": {
+          "question": "What dose (strength and number of tablets or capsules) were you told to take each time?",
+          "choices": [
+            {
+              "value": "dose_2",
+              "label": "30 mg, one capsule"
+            },
+            {
+              "value": "dose_0",
+              "label": "90 mg, half a tablet"
+            },
+            {
+              "value": "dose_1",
+              "label": "15 mg, one capsule"
+            },
+            {
+              "value": "dose_3",
+              "label": "40 mg, one capsule"
+            }
+          ],
+          "correct_value": "dose_0"
+        },
+        "timing": {
+          "question": "When were you told to take it?",
+          "choices": [
+            {
+              "value": "after_meal",
+              "label": "After meals"
+            },
+            {
+              "value": "bedtime",
+              "label": "At bedtime"
+            },
+            {
+              "value": "before_meal",
+              "label": "Before meals"
+            },
+            {
+              "value": "with_meal",
+              "label": "With meals"
+            }
+          ],
+          "correct_value": "after_meal"
+        },
+        "warning": {
+          "question": "What is one warning from the leaflet that you heard?",
+          "choices": [
+            {
+              "value": "alcohol",
+              "label": "Avoid alcohol"
+            },
+            {
+              "value": "allergy",
+              "label": "Allergic reaction warning"
+            },
+            {
+              "value": "drowsiness",
+              "label": "Makes you drowsy or sleepy"
+            },
+            {
+              "value": "pregnancy",
+              "label": "Do not use if pregnant"
+            }
+          ],
+          "correct_value": "allergy"
+        }
+      }
+    },
+    {
+      "item_id": "item_03",
+      "source_base_id": "b05",
+      "drug": "omeprazole",
+      "generic_name": "omeprazole",
+      "prescription": "Omeprazole 30 mg take 1 capsule by mouth three times a day before meals",
+      "label_sentence": "omeprazole thirty milligrams.",
+      "dose_sentence": "Take one capsule by mouth three times a day before meals.",
+      "parsed": {
+        "drug": "omeprazole",
+        "generic_name": "omeprazole",
+        "supported": true,
+        "match_method": "exact",
+        "match_score": 1.0,
+        "strength": 30.0,
+        "strength_unit": "mg",
+        "dose_amount": 1.0,
+        "dose_amount_max": null,
+        "dose_unit": "capsule",
+        "form": "capsule",
+        "route": "oral",
+        "frequency": 3,
+        "period": 1.0,
+        "period_unit": "day",
+        "timing": "before_meal",
+        "as_needed": false,
+        "duration": null,
+        "duration_unit": null,
+        "confidence": 0.9,
+        "issues": [],
+        "speakable": true,
+        "dose_sentence": "Take one capsule by mouth three times a day before meals."
+      },
+      "warning": {
+        "chunk_id": "omeprazole/most_important/0",
+        "section": "most_important",
+        "heading": "What is the most important information I should know about Omeprazole Delayed-Release Capsules?",
+        "sentence": "Omeprazole Delayed-Release Capsules can cause serious side effects, including: A type of kidney problem (acute tubulointerstitial nephritis).",
+        "extra_sentence": "",
+        "concept": "kidney_problems",
+        "keywords": [
+          "kidney"
+        ]
+      },
+      "style_explanations": {
+        "reading": "Omeprazole Delayed-Release Capsules can cause serious side effects, including: A type of kidney problem (acute tubulointerstitial nephritis).",
+        "listening": "Omeprazole Delayed-Release Capsules can cause serious side effects, including: A type of kidney problem (acute tubulointerstitial nephritis)."
+      },
+      "scripts": {
+        "reading": "omeprazole thirty milligrams. Take one capsule by mouth three times a day before meals. Omeprazole Delayed-Release Capsules can cause serious side effects, including: A type of kidney problem acute tubulointerstitial nephritis.",
+        "listening": "omeprazole thirty milligrams. Take one capsule by mouth three times a day before meals. Omeprazole Delayed-Release Capsules can cause serious side effects, including: A type of kidney problem acute tubulointerstitial nephritis. Take one capsule by mouth three times a day before meals."
+      },
+      "style_metrics": {
+        "reading": {
+          "words_per_answer": 31.0,
+          "words_per_sentence": 10.3,
+          "answers_with_brackets": 0.0
+        },
+        "listening": {
+          "words_per_answer": 42.0,
+          "words_per_sentence": 10.5,
+          "answers_with_brackets": 0.0
+        }
+      },
+      "recall": {
+        "dose_groups": [
+          {
+            "concept": "strength_number",
+            "alternatives": [
+              [
+                "thirty"
+              ]
+            ]
+          },
+          {
+            "concept": "strength_unit",
+            "alternatives": [
+              [
+                "milligram"
+              ]
+            ]
+          },
+          {
+            "concept": "dose",
+            "alternatives": [
+              [
+                "one",
+                "capsule"
+              ]
+            ]
+          }
+        ],
+        "timing_groups": [
+          {
+            "concept": "timing_0",
+            "alternatives": [
+              [
+                "before"
+              ]
+            ]
+          },
+          {
+            "concept": "timing_1",
+            "alternatives": [
+              [
+                "meal"
+              ],
+              [
+                "food"
+              ],
+              [
+                "eating"
+              ],
+              [
+                "breakfast"
+              ]
+            ]
+          }
+        ],
+        "warning_groups": [
+          {
+            "concept": "kidney_problems",
+            "alternatives": [
+              [
+                "kidney"
+              ]
+            ]
+          }
+        ]
+      },
+      "questions": {
+        "dose": "What dose (strength and number of tablets or capsules) were you told to take each time?",
+        "timing": "When were you told to take it?",
+        "warning": "What is one warning from the leaflet that you heard?"
+      },
+      "stimuli": [
+        {
+          "stimulus_id": "item_03_flat_reading",
+          "item_id": "item_03",
+          "condition": "flat_reading",
+          "realization": "flat",
+          "style": "reading",
+          "audio_file": "audio/item_03_flat_reading.wav",
+          "duration_s": 14.28,
+          "transcript": "omeprazole thirty milligrams. Take one capsule by mouth three times a day before meals. Omeprazole Delayed-Release Capsules can cause serious side effects, including: A type of kidney problem acute tubulointerstitial nephritis.",
+          "verification_passed": true,
+          "verification_failing_slot": null,
+          "utmos": 3.433
+        },
+        {
+          "stimulus_id": "item_03_flat_listening",
+          "item_id": "item_03",
+          "condition": "flat_listening",
+          "realization": "flat",
+          "style": "listening",
+          "audio_file": "audio/item_03_flat_listening.wav",
+          "duration_s": 18.065,
+          "transcript": "omeprazole thirty milligrams. Take one capsule by mouth three times a day before meals. Omeprazole Delayed-Release Capsules can cause serious side effects, including: A type of kidney problem acute tubulointerstitial nephritis. Take one capsule by mouth three times a day before meals.",
+          "verification_passed": true,
+          "verification_failing_slot": null,
+          "utmos": 2.964
+        },
+        {
+          "stimulus_id": "item_03_planned_reading",
+          "item_id": "item_03",
+          "condition": "planned_reading",
+          "realization": "planned",
+          "style": "reading",
+          "audio_file": "audio/item_03_planned_reading.wav",
+          "duration_s": 16.341,
+          "transcript": "omeprazole thirty milligrams. Take one capsule by mouth three times a day before meals. Omeprazole Delayed-Release Capsules can cause serious side effects, including: A type of kidney problem acute tubulointerstitial nephritis.",
+          "verification_passed": true,
+          "verification_failing_slot": null,
+          "utmos": 2.677
+        },
+        {
+          "stimulus_id": "item_03_planned_listening",
+          "item_id": "item_03",
+          "condition": "planned_listening",
+          "realization": "planned",
+          "style": "listening",
+          "audio_file": "audio/item_03_planned_listening.wav",
+          "duration_s": 20.488,
+          "transcript": "omeprazole thirty milligrams. Take one capsule by mouth three times a day before meals. Omeprazole Delayed-Release Capsules can cause serious side effects, including: A type of kidney problem acute tubulointerstitial nephritis. Take one capsule by mouth three times a day before meals.",
+          "verification_passed": true,
+          "verification_failing_slot": null,
+          "utmos": 2.501
+        }
+      ],
+      "recall_choices": {
+        "dose": {
+          "question": "What dose (strength and number of tablets or capsules) were you told to take each time?",
+          "choices": [
+            {
+              "value": "dose_2",
+              "label": "90 mg, half a tablet"
+            },
+            {
+              "value": "dose_3",
+              "label": "40 mg, one capsule"
+            },
+            {
+              "value": "dose_0",
+              "label": "30 mg, one capsule"
+            },
+            {
+              "value": "dose_1",
+              "label": "15 mg, one capsule"
+            }
+          ],
+          "correct_value": "dose_0"
+        },
+        "timing": {
+          "question": "When were you told to take it?",
+          "choices": [
+            {
+              "value": "with_meal",
+              "label": "With meals"
+            },
+            {
+              "value": "after_meal",
+              "label": "After meals"
+            },
+            {
+              "value": "before_meal",
+              "label": "Before meals"
+            },
+            {
+              "value": "bedtime",
+              "label": "At bedtime"
+            }
+          ],
+          "correct_value": "before_meal"
+        },
+        "warning": {
+          "question": "What is one warning from the leaflet that you heard?",
+          "choices": [
+            {
+              "value": "alcohol",
+              "label": "Avoid alcohol"
+            },
+            {
+              "value": "kidney_problems",
+              "label": "Kidney problems"
+            },
+            {
+              "value": "drowsiness",
+              "label": "Makes you drowsy or sleepy"
+            },
+            {
+              "value": "pregnancy",
+              "label": "Do not use if pregnant"
+            }
+          ],
+          "correct_value": "kidney_problems"
+        }
+      }
+    },
+    {
+      "item_id": "item_04",
+      "source_base_id": "b06",
+      "drug": "fluoxetine",
+      "generic_name": "fluoxetine",
+      "prescription": "Fluoxetine 40 mg take 1 capsule by mouth once a day after meals",
+      "label_sentence": "fluoxetine forty milligrams.",
+      "dose_sentence": "Take one capsule by mouth once a day after meals.",
+      "parsed": {
+        "drug": "fluoxetine",
+        "generic_name": "fluoxetine",
+        "supported": true,
+        "match_method": "exact",
+        "match_score": 1.0,
+        "strength": 40.0,
+        "strength_unit": "mg",
+        "dose_amount": 1.0,
+        "dose_amount_max": null,
+        "dose_unit": "capsule",
+        "form": "capsule",
+        "route": "oral",
+        "frequency": 1,
+        "period": 1.0,
+        "period_unit": "day",
+        "timing": "after_meal",
+        "as_needed": false,
+        "duration": null,
+        "duration_unit": null,
+        "confidence": 0.9,
+        "issues": [],
+        "speakable": true,
+        "dose_sentence": "Take one capsule by mouth once a day after meals."
+      },
+      "warning": {
+        "chunk_id": "fluoxetine/most_important/0",
+        "section": "most_important",
+        "heading": "What is the most important information I should know about fluoxetine capsules?",
+        "sentence": "Depression or other serious mental illnesses are the most important causes of suicidal thoughts or actions.",
+        "extra_sentence": "",
+        "concept": "suicidal_thoughts",
+        "keywords": [
+          "suicidal",
+          "suicide"
+        ]
+      },
+      "style_explanations": {
+        "reading": "Depression or other serious mental illnesses are the most important causes of suicidal thoughts or actions.",
+        "listening": "Depression or other serious mental illnesses are the most important causes of suicidal thoughts or actions."
+      },
+      "scripts": {
+        "reading": "fluoxetine forty milligrams. Take one capsule by mouth once a day after meals. Depression or other serious mental illnesses are the most important causes of suicidal thoughts or actions.",
+        "listening": "fluoxetine forty milligrams. Take one capsule by mouth once a day after meals. Depression or other serious mental illnesses are the most important causes of suicidal thoughts or actions. Take one capsule by mouth once a day after meals."
+      },
+      "style_metrics": {
+        "reading": {
+          "words_per_answer": 29.0,
+          "words_per_sentence": 9.7,
+          "answers_with_brackets": 0.0
+        },
+        "listening": {
+          "words_per_answer": 39.0,
+          "words_per_sentence": 9.8,
+          "answers_with_brackets": 0.0
+        }
+      },
+      "recall": {
+        "dose_groups": [
+          {
+            "concept": "strength_number",
+            "alternatives": [
+              [
+                "forty"
+              ]
+            ]
+          },
+          {
+            "concept": "strength_unit",
+            "alternatives": [
+              [
+                "milligram"
+              ]
+            ]
+          },
+          {
+            "concept": "dose",
+            "alternatives": [
+              [
+                "one",
+                "capsule"
+              ]
+            ]
+          }
+        ],
+        "timing_groups": [
+          {
+            "concept": "timing_0",
+            "alternatives": [
+              [
+                "after"
+              ]
+            ]
+          },
+          {
+            "concept": "timing_1",
+            "alternatives": [
+              [
+                "meal"
+              ],
+              [
+                "food"
+              ],
+              [
+                "eating"
+              ]
+            ]
+          }
+        ],
+        "warning_groups": [
+          {
+            "concept": "suicidal_thoughts",
+            "alternatives": [
+              [
+                "suicidal"
+              ],
+              [
+                "suicide"
+              ]
+            ]
+          }
+        ]
+      },
+      "questions": {
+        "dose": "What dose (strength and number of tablets or capsules) were you told to take each time?",
+        "timing": "When were you told to take it?",
+        "warning": "What is one warning from the leaflet that you heard?"
+      },
+      "stimuli": [
+        {
+          "stimulus_id": "item_04_flat_reading",
+          "item_id": "item_04",
+          "condition": "flat_reading",
+          "realization": "flat",
+          "style": "reading",
+          "audio_file": "audio/item_04_flat_reading.wav",
+          "duration_s": 12.307,
+          "transcript": "fluoxetine forty milligrams. Take one capsule by mouth once a day after meals. Depression or other serious mental illnesses are the most important causes of suicidal thoughts or actions.",
+          "verification_passed": true,
+          "verification_failing_slot": null,
+          "utmos": 3.468
+        },
+        {
+          "stimulus_id": "item_04_flat_listening",
+          "item_id": "item_04",
+          "condition": "flat_listening",
+          "realization": "flat",
+          "style": "listening",
+          "audio_file": "audio/item_04_flat_listening.wav",
+          "duration_s": 15.546,
+          "transcript": "fluoxetine forty milligrams. Take one capsule by mouth once a day after meals. Depression or other serious mental illnesses are the most important causes of suicidal thoughts or actions. Take one capsule by mouth once a day after meals.",
+          "verification_passed": true,
+          "verification_failing_slot": null,
+          "utmos": 3.18
+        },
+        {
+          "stimulus_id": "item_04_planned_reading",
+          "item_id": "item_04",
+          "condition": "planned_reading",
+          "realization": "planned",
+          "style": "reading",
+          "audio_file": "audio/item_04_planned_reading.wav",
+          "duration_s": 13.985,
+          "transcript": "fluoxetine forty milligrams. Take one capsule by mouth once a day after meals. Depression or other serious mental illnesses are the most important causes of suicidal thoughts or actions.",
+          "verification_passed": true,
+          "verification_failing_slot": null,
+          "utmos": 2.753
+        },
+        {
+          "stimulus_id": "item_04_planned_listening",
+          "item_id": "item_04",
+          "condition": "planned_listening",
+          "realization": "planned",
+          "style": "listening",
+          "audio_file": "audio/item_04_planned_listening.wav",
+          "duration_s": 17.609,
+          "transcript": "fluoxetine forty milligrams. Take one capsule by mouth once a day after meals. Depression or other serious mental illnesses are the most important causes of suicidal thoughts or actions. Take one capsule by mouth once a day after meals.",
+          "verification_passed": true,
+          "verification_failing_slot": null,
+          "utmos": 2.461
+        }
+      ],
+      "recall_choices": {
+        "dose": {
+          "question": "What dose (strength and number of tablets or capsules) were you told to take each time?",
+          "choices": [
+            {
+              "value": "dose_0",
+              "label": "40 mg, one capsule"
+            },
+            {
+              "value": "dose_1",
+              "label": "15 mg, one capsule"
+            },
+            {
+              "value": "dose_3",
+              "label": "30 mg, one capsule"
+            },
+            {
+              "value": "dose_2",
+              "label": "90 mg, half a tablet"
+            }
+          ],
+          "correct_value": "dose_0"
+        },
+        "timing": {
+          "question": "When were you told to take it?",
+          "choices": [
+            {
+              "value": "before_meal",
+              "label": "Before meals"
+            },
+            {
+              "value": "with_meal",
+              "label": "With meals"
+            },
+            {
+              "value": "bedtime",
+              "label": "At bedtime"
+            },
+            {
+              "value": "after_meal",
+              "label": "After meals"
+            }
+          ],
+          "correct_value": "after_meal"
+        },
+        "warning": {
+          "question": "What is one warning from the leaflet that you heard?",
+          "choices": [
+            {
+              "value": "drowsiness",
+              "label": "Makes you drowsy or sleepy"
+            },
+            {
+              "value": "suicidal_thoughts",
+              "label": "Risk of suicidal thoughts or actions"
+            },
+            {
+              "value": "alcohol",
+              "label": "Avoid alcohol"
+            },
+            {
+              "value": "pregnancy",
+              "label": "Do not use if pregnant"
+            }
+          ],
+          "correct_value": "suicidal_thoughts"
+        }
+      }
+    }
+  ],
+  "trials": [
+    {
+      "trial_id": "trial_item_01_flat_reading",
+      "item_id": "item_01",
+      "stimulus_id": "item_01_flat_reading",
+      "condition": "flat_reading",
+      "attention_check": false
+    },
+    {
+      "trial_id": "trial_item_01_flat_listening",
+      "item_id": "item_01",
+      "stimulus_id": "item_01_flat_listening",
+      "condition": "flat_listening",
+      "attention_check": false
+    },
+    {
+      "trial_id": "trial_item_01_planned_reading",
+      "item_id": "item_01",
+      "stimulus_id": "item_01_planned_reading",
+      "condition": "planned_reading",
+      "attention_check": false
+    },
+    {
+      "trial_id": "trial_item_01_planned_listening",
+      "item_id": "item_01",
+      "stimulus_id": "item_01_planned_listening",
+      "condition": "planned_listening",
+      "attention_check": false
+    },
+    {
+      "trial_id": "trial_item_02_flat_reading",
+      "item_id": "item_02",
+      "stimulus_id": "item_02_flat_reading",
+      "condition": "flat_reading",
+      "attention_check": false
+    },
+    {
+      "trial_id": "trial_item_02_flat_listening",
+      "item_id": "item_02",
+      "stimulus_id": "item_02_flat_listening",
+      "condition": "flat_listening",
+      "attention_check": false
+    },
+    {
+      "trial_id": "trial_item_02_planned_reading",
+      "item_id": "item_02",
+      "stimulus_id": "item_02_planned_reading",
+      "condition": "planned_reading",
+      "attention_check": false
+    },
+    {
+      "trial_id": "trial_item_02_planned_listening",
+      "item_id": "item_02",
+      "stimulus_id": "item_02_planned_listening",
+      "condition": "planned_listening",
+      "attention_check": false
+    },
+    {
+      "trial_id": "trial_item_03_flat_reading",
+      "item_id": "item_03",
+      "stimulus_id": "item_03_flat_reading",
+      "condition": "flat_reading",
+      "attention_check": false
+    },
+    {
+      "trial_id": "trial_item_03_flat_listening",
+      "item_id": "item_03",
+      "stimulus_id": "item_03_flat_listening",
+      "condition": "flat_listening",
+      "attention_check": false
+    },
+    {
+      "trial_id": "trial_item_03_planned_reading",
+      "item_id": "item_03",
+      "stimulus_id": "item_03_planned_reading",
+      "condition": "planned_reading",
+      "attention_check": false
+    },
+    {
+      "trial_id": "trial_item_03_planned_listening",
+      "item_id": "item_03",
+      "stimulus_id": "item_03_planned_listening",
+      "condition": "planned_listening",
+      "attention_check": false
+    },
+    {
+      "trial_id": "trial_item_04_flat_reading",
+      "item_id": "item_04",
+      "stimulus_id": "item_04_flat_reading",
+      "condition": "flat_reading",
+      "attention_check": false
+    },
+    {
+      "trial_id": "trial_item_04_flat_listening",
+      "item_id": "item_04",
+      "stimulus_id": "item_04_flat_listening",
+      "condition": "flat_listening",
+      "attention_check": false
+    },
+    {
+      "trial_id": "trial_item_04_planned_reading",
+      "item_id": "item_04",
+      "stimulus_id": "item_04_planned_reading",
+      "condition": "planned_reading",
+      "attention_check": false
+    },
+    {
+      "trial_id": "trial_item_04_planned_listening",
+      "item_id": "item_04",
+      "stimulus_id": "item_04_planned_listening",
+      "condition": "planned_listening",
+      "attention_check": false
+    },
+    {
+      "trial_id": "attention_trial_item_01_flat_reading",
+      "item_id": "item_01",
+      "stimulus_id": "item_01_flat_reading",
+      "condition": "flat_reading",
+      "attention_check": true,
+      "duplicate_of": "trial_item_01_flat_reading"
+    }
+  ],
+  "pairs": [
+    {
+      "pair_id": "pref_real_item_01",
+      "item_id": "item_01",
+      "comparison": "realization",
+      "left": {
+        "stimulus_id": "item_01_flat_listening",
+        "condition": "flat_listening"
+      },
+      "right": {
+        "stimulus_id": "item_01_planned_listening",
+        "condition": "planned_listening"
+      },
+      "question": "Which recording sounds better overall?"
+    },
+    {
+      "pair_id": "pref_style_item_01",
+      "item_id": "item_01",
+      "comparison": "style",
+      "left": {
+        "stimulus_id": "item_01_planned_reading",
+        "condition": "planned_reading"
+      },
+      "right": {
+        "stimulus_id": "item_01_planned_listening",
+        "condition": "planned_listening"
+      },
+      "question": "Which recording sounds better overall?"
+    },
+    {
+      "pair_id": "pref_real_item_02",
+      "item_id": "item_02",
+      "comparison": "realization",
+      "left": {
+        "stimulus_id": "item_02_planned_listening",
+        "condition": "planned_listening"
+      },
+      "right": {
+        "stimulus_id": "item_02_flat_listening",
+        "condition": "flat_listening"
+      },
+      "question": "Which recording sounds better overall?"
+    },
+    {
+      "pair_id": "pref_style_item_02",
+      "item_id": "item_02",
+      "comparison": "style",
+      "left": {
+        "stimulus_id": "item_02_planned_listening",
+        "condition": "planned_listening"
+      },
+      "right": {
+        "stimulus_id": "item_02_planned_reading",
+        "condition": "planned_reading"
+      },
+      "question": "Which recording sounds better overall?"
+    }
+  ]
+}

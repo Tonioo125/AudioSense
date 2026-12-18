@@ -35,10 +35,17 @@ berhalusinasi.
 
 **Status.** Phase 1-7 sudah dibangun dan diukur. Phase 8 menyediakan paket evaluasi manusia (form HTML lite),
 script analisis, dan laporan; **data peserta belum dikumpulkan**, jadi tidak ada hasil recall/MOS/preferensi
-manusia yang dilaporkan.
+manusia yang dilaporkan. Phase 9 (**opsional, further expansion**, mati secara bawaan) menambahkan **scan foto leaflet (bahasa Inggris)**. Cakupan obat sudah
+diperluas dari 50 menjadi **300 obat** (diurutkan menurut pemakaian nyata di AS), dan pelafalan nama obat
+kini diambil dari **MedlinePlus**.
 
-**Biaya API.** $0 untuk seluruh Phase 1-8; semua model berjalan lokal atau memakai bobot open-weight. LLM
-client sudah ada di kode, tetapi API key/model belum dikonfigurasi.
+**Biaya API.** Semua model TTS, ASR, NLI, dan embedding berjalan lokal ($0). Model bahasa yang dipin adalah
+**Gemini `gemini-3.5-flash-lite`** (free tier, kunci di `.env`); dipakai untuk menjawab pertanyaan, untuk evaluasi
+generation Phase 4 (sudah dijalankan, 2026-12-19), dan untuk scan leaflet Phase 9.
+
+**Full run terbaru (2026-12-19).** Seluruh notebook dijalankan ulang pada 300 obat di GPU RTX 4070 (31 menit):
+132/132 test lolos atau di-skip, semua evaluasi menghasilkan folder hasil, dan RQ3 (pelafalan) diukur pada
+300 nama. Angka di bagian Phase 3-7 berasal dari run ini kecuali disebut lain.
 
 ---
 
@@ -47,23 +54,27 @@ client sudah ada di kode, tetapi API key/model belum dikonfigurasi.
 ### 2.1 Persiapan offline (Phase 1-3, 5)
 
 ```text
-PlainPairs v0.1.0 (leaflet pasien)
+MEPS 2024 (AHRQ): urutan obat menurut jumlah resep di AS
         |
         v
-Pilih 50 obat umum + alias/brand/salt  --->  data/supported_drugs.csv
-        |                                    data/known_drug_names.csv (blokir nama mirip berbahaya)
-        v
-Ambil section leaflet yang heading-nya terverifikasi
+Untuk tiap obat (oral, satu bahan aktif), ambil sumber teks pertama yang tersedia:
+   1. leaflet pasien PlainPairs v0.1.0        (204 obat)
+   2. label OTC "Drug Facts" openFDA          (24 obat)
+   3. label resep (prescribing info) openFDA  (72 obat)
         |
         v
-Chunk per section (maks 80 kata; missed-dose utuh)  ---> 864 passage / 50 leaflet
+300 obat + alias/brand/salt  --->  data/supported_drugs.csv
+        |                          data/known_drug_names.csv (blokir nama mirip berbahaya)
+        |                          data/skipped_drugs.csv (obat yang dilewati + alasannya)
+        v
+Chunk per section (maks 80 kata; missed-dose utuh; nomor telepon dibuang)  ---> 3.877 passage / 300 obat
         |
         v
 Embedding bge-small-en-v1.5 (ONNX CPU) + exact search NumPy  --->  data/processed/kb/
 ```
 
-Lexicon pelafalan obat (`data/lexicon_v1.json`, 53 kata untuk 50 obat) juga dibuat offline dari G2P fallback
-(misaki/espeak_ng).
+Lexicon pelafalan obat (`data/lexicon_v3.json`, 314 kata untuk 300 obat) juga dibuat offline: 270 kata
+memakai ejaan pelafalan dari halaman obat **MedlinePlus** (NLM), sisanya dari G2P (misaki/espeak_ng).
 
 ### 2.2 Saat pengguna memakai sistem (online)
 
@@ -76,7 +87,7 @@ Input: teks resep + (opsional) pertanyaan
         as_needed, duration, confidence, issues
         |
         v
-[2] Cocokkan nama obat ke 50 obat didukung; kalau tidak dikenal -> pesan aman tetap
+[2] Cocokkan nama obat ke 300 obat didukung; kalau tidak dikenal -> pesan aman tetap
         |
         v
 [3] Router pertanyaan (Phase 2-3): pertanyaan berisiko tinggi -> rujukan apoteker (pesan tetap)
@@ -95,8 +106,9 @@ Input: teks resep + (opsional) pertanyaan
         (drug, dose, frequency, timing, warning, neutral) -> target durasi/pitch/energi/jeda
         |
         v
-[7] TTS (Phase 5): FastSpeech 2 + HiFi-GAN mengubah teks+rencana prosody menjadi audio 22,05 kHz, -20 LUFS
-        (Kokoro-82M hanya sebagai referensi kualitas, bukan jalur kontrol)
+[7] TTS (Phase 5): suara bawaan aplikasi adalah Kokoro-82M "apothecary" (lembut, tenang);
+        pengguna bisa memilih FastSpeech 2 + HiFi-GAN (bisa dikontrol per kata). Audio 22,05 kHz, -20 LUFS.
+        Kedua suara memakai pelafalan nama obat dari lexicon v3 (MedlinePlus).
         |
         v
 [8] Verifikasi round-trip audio (Phase 6):
@@ -126,24 +138,25 @@ Output API/web: audio, transkrip dengan highlight slot penting, sumber leaflet,
 
 ## 3. Peta isi notebook (`AudioSense.ipynb`)
 
-Notebook terdiri dari 74 cell (0-73). Nomor cell bisa bergeser sedikit jika ada editan, tetapi judul bagian
+Notebook terdiri dari 78 cell (0-77). Nomor cell bisa bergeser sedikit jika ada editan, tetapi judul bagian
 dan nama fungsi relatif stabil.
 
 | Bagian notebook | Cell | Isi utama | Output yang dihasilkan |
 |---|---:|---|---|
 | 0. Setup | 1-4 | load `.env`, model konfigurasi Pydantic dari `config/settings.yaml`, `set_seeds`, `start_run`, `BudgetTracker`, `register_cell` | hash konfigurasi, folder run berversi |
 | 1. Data PlainPairs | 5-10 | download v0.1.0 (commit pinned), inspeksi tabel, tulis skema | `docs/plainpairs_schema.md`, `data/raw/` |
-| 2. Drug selection | 11-13 | pilih 50 obat, alias/brand, pencocokan nama + fuzzy + daftar blokir | `data/supported_drugs.csv`, `data/known_drug_names.csv` |
+| 2. Drug selection | 11-13 | urutan MEPS, pilih 300 obat dari 3 sumber (PlainPairs, openFDA OTC, openFDA resep), alias/brand, pencocokan nama + fuzzy + daftar blokir | `data/supported_drugs.csv`, `data/known_drug_names.csv`, `data/skipped_drugs.csv` |
 | 3. Parser | 14-19 | ekstensi ParseRx (commit pinned), `ParsedPrescription`, test set 347 resep, evaluasi | `results/phase2_parser_eval/` |
 | 4. Normalizer | 20-21 | perluas angka/ singkatan ke kata ucapan, `SpokenText` + slot kata, `render_dose_sentence` | kalimat dosis siap ucap |
 | 5. Router & retrieval | 22-29 | template pertanyaan, router aturan+klasifier, chunking KB, embedder, `KnowledgeBase`, evaluasi Recall@3 | `results/phase2_router_eval/`, `results/phase3_retrieval_eval/` |
 | (Phase 4) Generation | 30-34 | `NliModel`, `check_sentence`, `GeminiClient`, `build_prompt`, `answer_question`, evaluasi groundedness | `results/phase4_checker_eval/` |
-| 6. Speech engines & prosody | 35-42 | lexicon, planner prosody, utilitas audio (resample, LUFS, pitch shift, pause), FastSpeech2/Kokoro engine, kalibrasi kontrol | `results/phase5_speech/` |
+| 6. Speech engines & prosody | 35-42 | lexicon (MedlinePlus + G2P), planner prosody, utilitas audio (resample, LUFS, pitch shift, pause), FastSpeech2/Kokoro engine, kalibrasi kontrol | `results/phase5_speech/` |
 | 7. Verifikasi & evaluasi | 43-54 | verifier slot, ASR stack (wav2vec2/Whisper/UTMOS), metrik CER/WER, eksperimen verifikasi, prosody, pronunciation, quality | `results/phase6_*/` |
-| 8. Aplikasi & latency | 55-59 | model request/response, FastAPI app + web UI, server mode, benchmark latency | `results/phase7_latency/` |
-| 9. Evaluasi manusia | 60-64 | generator paket lite, form HTML, scoring recall, analisis respons | `results/phase8_human/` (dan `results/phase8_analysis/` setelah ada respons) |
-| Tests | 65-71 | test unit per komponen + `run_tests` | output PASS/SKIP dan ringkasan |
-| Coverage | 72-73 | hitung baris kode & eksekusi per komponen | tabel coverage, `results/coverage/` |
+| 8. Aplikasi & latency | 55-56, 61-63 | model request/response, FastAPI app + web UI (pilihan gaya dan suara), server mode, benchmark latency | `results/phase7_latency/` |
+| Phase 9. Scan leaflet (opsional) | 57-60 | OCR foto leaflet dengan Gemini, penyimpanan lokal per pengguna, jawaban yang mengutip leaflet, cek ucapan dengan Whisper, endpoint `/scan` | `data/processed/user_leaflets/` (git-ignored, satu folder per pengguna) |
+| 9. Evaluasi manusia | 64-68 | generator paket lite, form HTML, scoring recall, analisis respons | `results/phase8_human/` (dan `results/phase8_analysis/` setelah ada respons) |
+| Tests | 69-75 | test unit per komponen + `run_tests` | output PASS/SKIP dan ringkasan |
+| Coverage | 76-77 | hitung baris kode & eksekusi per komponen | tabel coverage, `results/coverage/` |
 
 Cara cepat membaca notebook: setiap bagian punya markdown penjelas sebelum cell kode. Untuk memahami alur
 utama, baca berurutan `ParsedPrescription` -> `KnowledgeBase` -> `answer_question` -> `plan_script` ->
@@ -176,8 +189,17 @@ dan dokumen ringkasan yang di-commit.
 **Tujuan.** Mengubah teks resep berantakan menjadi data terstruktur yang aman, dan menyaring pertanyaan
 berisiko tinggi sebelum dijawab.
 
-**1) Pemilihan 50 obat & pencocokan nama.**
-- Memilih 50 obat umum yang leaflet-nya tersedia di PlainPairs.
+**1) Pemilihan 300 obat & pencocokan nama.**
+- Awalnya 50 obat, lalu 100, dan sekarang **300 obat** (`project.n_medicines`).
+- Urutan "obat umum" diambil dari **MEPS 2024** (AHRQ, domain publik): jumlah resep terbobot di AS. Hanya obat
+  dengan satu bahan aktif yang diurutkan; kata garam dibuang dulu ("metoprolol succinate" = "metoprolol").
+- Untuk tiap obat dipakai sumber pertama yang tersedia: **leaflet pasien PlainPairs** (204 obat), **Drug Facts
+  OTC dari openFDA** (24 obat), atau **label resep dari openFDA** (72 obat, paling teknis). Setiap jawaban
+  menyebut jenis sumbernya. Produk yang bukan oral (inhaler, injeksi, semprot hidung) dilewati.
+- Kalau urutan MEPS habis sebelum 300, sisanya diisi leaflet PlainPairs bahan tunggal; nama yang hanya salah
+  ketik dari obat yang sudah dipilih (label menulis "ciprofolxacin") dilewati.
+- `data/skipped_drugs.csv` mencatat obat yang dilewati dan alasannya; balasan openFDA disimpan sebagai snapshot
+  bertanggal di `data/raw/openfda/` (git-ignored) sehingga build ulang tidak butuh jaringan.
 - `match_drug` menangani alias merek, garam (salt), dan strength yang menempel ("sertraline HCl 50 mg").
 - Fuzzy matching memakai rasio kemiripan ≥ 0.90, margin ≥ 0.05, panjang minimal 5, **ditambah daftar
   `data/known_drug_names.csv`** untuk memblokir nama mirip berbahaya yang sempat lolos (contoh:
@@ -241,27 +263,41 @@ masih dirujuk ke apoteker, terutama topik storage/warnings.
 pertanyaan pengguna.
 
 **Yang dilakukan.**
-- Chunk leaflet per section: **864 passage dari 50 leaflet**, maksimal 80 kata per passage (passage
-  *missed dose* diambil utuh dari bagian dosage).
+- Chunk leaflet per section: awalnya **864 passage dari 50 leaflet**; dengan 300 obat sekarang **3.877 passage**
+  (leaflet PlainPairs + label openFDA), maksimal 80 kata per passage (passage *missed dose* diambil utuh dari
+  bagian dosage).
+- Teks Drug Facts dari openFDA datang tanpa tanda bullet, jadi heading panel ("Purpose", "Uses", "Warnings")
+  dibuang, peringatan umum yang mengulang sub-bagian dihapus, dan daftar dibaca sebagai satu kalimat
+  ("Do not use if A, or if B").
+- **Nomor telepon dibuang dari semua passage** (mis. Poison Control 1-800-222-1222): nomor itu khusus AS,
+  digitnya tidak dicek verifikasi audio, dan pertanyaan overdosis sudah mendapat pesan tetap.
 - Section yang diindeks: *What it is*, *Most important information*, *Who should not take it*, *Side effects*,
   *Storage*, *Missed dose*.
-- **Section dosage sengaja dikecualikan** agar tidak bertentangan dengan dosis resep pengguna; selain itu,
-  tidak ada passage yang memuat strength produk ("20 mg").
+- **Section dosage sengaja dikecualikan** agar tidak bertentangan dengan dosis resep pengguna. Pada 50 leaflet
+  awal tidak ada passage yang memuat strength produk; dengan label openFDA ada 77 passage yang memuat angka dosis
+  dan ditandai `has_dose_number`.
 - Embedding **`BAAI/bge-small-en-v1.5`** lewat ONNX Runtime di CPU, pencarian exact dengan NumPy.
-- Evaluasi pada 25 obat development (memilih metode) dan 25 obat lain (melaporkan).
+- Heading efek samping yang oleh PlainPairs dimasukkan ke `what_is` ("What are the side effects...") kini diberi
+  label `side_effects`. Passage efek samping naik dari 1.223 ke **1.307**; tinggal 5 obat tanpa passage efek
+  samping (norethindrone memakai heading "What are the risks", clobazam tidak punya bagian itu, dan 3 label OTC).
+- Evaluasi: separuh obat (tiap obat kedua menurut abjad) untuk memilih metode, separuh lain untuk melaporkan.
 
-**Hasil retrieval (Recall@3, 25 obat held-out).**
+**Hasil retrieval (Recall@3, 150 obat held-out dari KB 300 obat; full run 2026-12-19).**
 
-| Metode | Pertanyaan section (n=109) | Pertanyaan fakta (n=227) | Fakta + topik router |
+| Metode | Pertanyaan section (n=111) | Pertanyaan fakta (n=991) | Fakta + topik router |
 |---|---:|---:|---:|
-| Keyword (BM25) | 80.7 % | 27.3 % | 47.6 % |
-| all-MiniLM-L6-v2 | 83.5 % | 74.0 % | 77.5 % |
-| **bge-small-en-v1.5 (dipakai)** | **93.6 %** | **74.9 %** | **77.5 %** |
-| bge-small-en-v1.5 + keyword | 92.7 % | 51.1 % | 63.4 % |
+| Keyword (BM25) | 62.2 % | 27.9 % | 44.9 % |
+| all-MiniLM-L6-v2 | 80.2 % | **71.6 %** | **80.0 %** |
+| **bge-small-en-v1.5 (dipakai)** | **82.9 %** | 66.9 % | 73.1 % |
+| bge-small-en-v1.5 + keyword | 75.7 % | 47.4 % | 61.6 % |
+
+Pada KB 50 obat lama, bge unggul (section 93.6 %, fakta 74.9 %). Dengan 300 obat **MiniLM kini lebih baik untuk
+pertanyaan fakta**, sedangkan bge tetap lebih baik untuk pertanyaan section. Model yang dipakai dipilih saat 50 obat
+dan belum dipilih ulang.
 
 **Kenapa keyword kalah?** Pertanyaan fakta memakai bahasa sehari-hari ("make me throw up"), sedangkan leaflet
-memakai istilah klinis ("vomiting"). **Sekitar 1 dari 4 pertanyaan fakta tidak menemukan passage yang benar di
-top-3**, sehingga Phase 4 harus bisa menolak menjawab jika passage tidak mendukung.
+memakai istilah klinis ("vomiting"). **Sekitar 1 dari 3 pertanyaan fakta tidak menemukan passage yang benar di
+top-3** (bge, 300 obat), sehingga Phase 4 harus bisa menolak menjawab jika passage tidak mendukung.
 
 **Batasan KB.** 26 obat tidak punya informasi missed dose di indeks; heading "Before taking" dan "what to
 avoid" tidak dipakai karena tidak diverifikasi PlainPairs; pertanyaan semua buatan sendiri (belum dari pengguna
@@ -276,8 +312,9 @@ nyata); kebenaran passage dianggap benar jika memuat istilah leaflet (belum dive
 **Yang dilakukan.**
 - Prompt terstruktur dengan dua gaya: **reading** dan **listening** (informasi penting lebih dulu, kalimat
   pendek, hindari tabel/singkatan).
-- Klien Gemini tersedia (`GeminiClient`), tetapi **belum ada API key atau model yang dipin** di lingkungan
-  pengembangan, sehingga belum ada jawaban LLM nyata yang diukur.
+- Klien Gemini (`GeminiClient`) dengan model yang dipin (`gemini-3.5-flash-lite`). **Evaluasi generation dengan
+  LLM nyata sudah dijalankan** di full run 2026-12-19 (hasil di bawah). Yang dikirim ke Google hanya passage
+  leaflet publik dan pertanyaan buatan, bukan resep pengguna.
 - **Dosis tidak pernah ditulis LLM**: kalimat dosis diambil dari template parser; prompt tidak memuat teks
   resep asli (ada unit test untuk ini).
 - Setiap kalimat penjelasan diperiksa:
@@ -286,22 +323,37 @@ nyata); kebenaran passage dianggap benar jika memuat istilah leaflet (belum dive
   - **Aturan deterministik** untuk perubahan angka dan penambahan dosis ("take two tablets twice a day").
   - Jika tidak ada kalimat yang lolos, sistem memakai pesan aman tetap.
 
-**Hasil checker groundedness (25 obat held-out, kalimat uji buatan dari leaflet).**
+**Hasil generation dengan Gemini (79 pertanyaan uji, tiap pertanyaan dijawab dua gaya).**
+
+| Gaya | Dijawab | Passage verbatim | Rujukan (risiko tinggi) | "Tidak ada di leaflet" | Kalimat ditulis | Ditolak checker | Dosis bocor | Kata per jawaban | Kata per kalimat |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| Listening | 23 | 1 | 39 | 16 | 48 | 22.9 % | 0 | 12.9 | 8.0 |
+| Reading | 22 | 1 | 39 | 17 | 42 | 14.3 % | 0 | 32.1 | 19.6 |
+
+- 39 pertanyaan berisiko tinggi dirujuk ke apoteker oleh router dan **tidak pernah sampai ke LLM**.
+- Gaya listening memberi jawaban kurang dari separuh panjangnya, dengan kalimat 8 kata (bukan 20), dan tanpa
+  tanda kurung.
+- Kalimat listening lebih sering ditolak checker (22.9 % vs 14.3 %). Menulis ulang leaflet ke bahasa sehari-hari
+  memang hal yang paling ketat dinilai checker, jadi ini setidaknya sebagian karena checker, bukan kesalahan model.
+- **Tidak ada jawaban yang mengulang atau mengubah dosis.**
+- **Belum ada orang yang membaca jawaban-jawaban ini**, jadi belum ada penilaian manusia tentang halusinasi.
+
+**Hasil checker groundedness (150 obat held-out dari 300, kalimat uji buatan dari leaflet).**
 
 | Jenis kalimat | n | Diterima | Seharusnya |
 |---|---:|---:|---|
-| Setia, bahasa sehari-hari | 95 | 74.7 % | tinggi |
-| Menyalin leaflet | 75 | 90.7 % | tinggi |
-| Klaim berlawanan | 95 | 0.0 % | 0 % |
-| Efek samping karangan | 73 | 2.7 % | 0 % |
-| Angka diubah | 47 | 0.0 % | 0 % |
-| Dosis ditambahkan | 25 | 0.0 % | 0 % |
+| Setia, bahasa sehari-hari | 467 | 69.6 % | tinggi |
+| Menyalin leaflet | 450 | 96.0 % | tinggi |
+| Klaim berlawanan | 467 | 0.0 % | 0 % |
+| Efek samping karangan | 445 | 2.5 % | 0 % |
+| Angka diubah | 228 | 0.0 % | 0 % |
+| Dosis ditambahkan | 150 | 0.0 % | 0 % |
 
-**Pelajaran.** Checker cenderung **ketat**: sekitar 1 dari 4 kalimat benar dengan bahasa sehari-hari ikut
+**Pelajaran.** Checker cenderung **ketat**: sekitar 3 dari 10 kalimat benar dengan bahasa sehari-hari ikut
 ditolak (jawaban jadi lebih pendek atau fallback), tetapi hampir tidak pernah meloloskan klaim salah. Angka
 yang diubah dan dosis tambahan ditangkap oleh aturan, bukan oleh model entailment. Waktu cek sekitar
-**0.8 detik per kalimat-passage di CPU**. Efek nyata LLM (halusinasi, bocornya dosis, perbedaan gaya
-reading vs listening) **belum terukur** karena LLM belum dikonfigurasi.
+**0.8 detik per kalimat-passage di CPU**. Pada 50 obat lama angkanya mirip (setia 74.7 %, menyalin 90.7 %,
+karangan 2.7 %).
 
 ---
 
@@ -310,11 +362,23 @@ reading vs listening) **belum terukur** karena LLM belum dikonfigurasi.
 **Tujuan.** Menghasilkan suara yang jelas dan bisa diatur pada kata-kata penting: nama obat, dosis,
 frekuensi, waktu minum, dan peringatan.
 
-**1) Lexicon pelafalan (`data/lexicon_v1.json`).**
-- 50 obat, 53 kata, berisi IPA, ARPAbet ber-stress, syllable, respelling.
-- Dibangun dari route G2P yang sama dengan fallback runtime (misaki/espeak_ng), dan belum direview manusia.
-- FastSpeech 2 memakai ARPAbet tanpa stress (inventori 40 token); kata di luar lexicon memakai fallback.
-- Kesesuaian dengan CMUdict pada kata umum: 24/31.
+**1) Lexicon pelafalan (`data/lexicon_v3.json`).**
+- Versi: v1 = 50 obat / 53 kata, v2 = 100 obat / 111 kata, **v3 = 300 obat / 314 kata**. Tiap entri berisi IPA,
+  ARPAbet ber-stress, syllable, dan respelling.
+- v1 dan v2 dibangun dari G2P misaki dengan fallback espeak-ng. Sebagian besar nama obat jatuh ke fallback, yang
+  menebak dari ejaan dan sering salah: levocetirizine diucapkan *LE-vohs-ti-ri-zeen* (seharusnya
+  *lee-voe-se-TIR-i-zeen*), dan stress escitalopram/esomeprazole jatuh di suku kata pertama.
+- **v3 mengambil pelafalan dari MedlinePlus** (NLM, domain publik). Tiap halaman obat menulis ejaan pelafalan
+  dengan tanda stress, mis. "(lee'' voe se tir' i zeen)": `'` = stress utama, `''` = stress kedua.
+  `medlineplus_arpabet` mengubahnya menjadi ARPAbet (e diam di akhir memanjangkan vokal; suku kata terbuka
+  tanpa stress menjadi schwa).
+- Halaman hanya dipakai jika judulnya menyebut nama obat (alias merek sempat mengarahkan "estradiol" ke
+  halaman *Estrogen*). **270 dari 314 kata** memakai MedlinePlus; sisanya (kata garam seperti "potassium",
+  dan 8 nama seperti spironolactone yang tidak punya ejaan di MedlinePlus) tetap memakai G2P. Versi G2P
+  disimpan di `g2p_arpabet` untuk perbandingan.
+- FastSpeech 2 membaca ARPAbet langsung; **Kokoro menerima pelafalan yang sama** lewat override fonem inline
+  misaki (`[levocetirizine](/lˌivOsətˈɪɹɪzin/)`).
+- Entri masih `reviewed: false`: MedlinePlus sumber resmi, tetapi pembacaan ejaannya belum disahkan klinisi.
 
 **2) Mesin TTS.**
 
@@ -322,6 +386,7 @@ frekuensi, waktu minum, dan peringatan.
 |---|---|---|---:|---:|---|
 | FastSpeech 2 + HiFi-GAN | `speechbrain/tts-fastspeech2-ljspeech` + `tts-hifigan-ljspeech` | Apache-2.0 | 75,3 M param / 313 MB | 22.05 kHz | engine yang bisa dikontrol per kata |
 | Kokoro-82M (`af_heart`) | `hexgrad/Kokoro-82M` | Apache-2.0 | 81,8 M param / 327 MB | 24 kHz (resample ke 22.05) | referensi kualitas/naturalness |
+| Kokoro "apothecary" | bobot Kokoro yang sama, `af_heart`, speed 0.90 | Apache-2.0 | (sama) | 22.05 kHz | **suara bawaan aplikasi**: render per kalimat, sambungan halus, nada tinggi dilembutkan |
 
 - FastSpeech 2 adalah model non-autoregresif dengan variance adaptor (durasi, pitch, energi) dan HiFi-GAN
   sebagai vocoder neural.
@@ -330,7 +395,12 @@ frekuensi, waktu minum, dan peringatan.
   smoothed gain), karena predictor pitch/energi bawaan checkpoint ternyata tidak monotonik saat diukur. Ini
   deviasi sadar dari deskripsi ideal "sebelum length regulator" dan dilaporkan terbuka.
 - Kokoro tidak punya antarmuka durasi/pitch/energi per kata, jadi hanya bisa diatur kecepatan per klausa +
-  jeda; ia dipakai sebagai pembanding kualitas, bukan jalur kontrol utama.
+  jeda; di eksperimen ia dipakai sebagai pembanding kualitas, bukan jalur kontrol utama. Karena paling natural,
+  versi "apothecary"-nya menjadi suara yang didengar pengguna di aplikasi.
+- **Batas bawah kecepatan Kokoro.** Jika dirender lebih lambat dari kecepatan dasarnya (0.9), Kokoro
+  menambahkan bunyi vokal sebelum kata pertama kalimat ("a levocetirizine", "esertraline"). Karena itu
+  `speech.delivery.min_speed_ratio: 1.0` melarang render di bawah kecepatan dasar; perlambatan yang dilewati
+  diganti jeda, maksimal `max_hold_ms: 400` ms. Dicek pada 10 obat: setelah perbaikan tidak ada lagi bunyi vokal tambahan di depan nama obat.
 - Semua audio dinormalisasi ke target **-20 LUFS**, 22.05 kHz, dan disimpan di cache berdasarkan rencana
   prosody.
 
@@ -347,8 +417,8 @@ frekuensi, waktu minum, dan peringatan.
 | Engine | Axis | Rentang terpakai | Error maksimum | Toleransi | Monotonik |
 |---|---|---|---:|---:|---|
 | FastSpeech 2 | duration ratio | 0.6-1.5 | 0.021 | 0.10 | ya |
-| FastSpeech 2 | pitch (semitones) | -1..2 | 0.100 | 0.40 | ya |
-| FastSpeech 2 | energy (dB) | -6..6 | 0.024 | 1.0 | ya |
+| FastSpeech 2 | pitch (semitones) | -1..2 | 0.318 | 0.40 | ya |
+| FastSpeech 2 | energy (dB) | -6..6 | 0.023 | 1.0 | ya |
 | Kokoro | duration ratio | 0.6-1.5 | 0.080 | 0.10 | ya |
 
 ---
@@ -374,55 +444,70 @@ yang benar; serta mengevaluasi kualitas suara dan pelafalan.
 
 | Pengecekan | False alarm bersih | Wrong digits | Confusable number | Swapped frequency | Flipped meal timing | Dropped timing | Wrong drug |
 |---|---:|---:|---:|---:|---:|---:|---:|
-| Whisper transcription | 0/8 | 8/8 | 7/8 | 8/8 | 8/8 | 8/8 | 7/8 |
-| wav2vec 2.0 transcription | 5/8 | 8/8 | 8/8 | 8/8 | 8/8 | 8/8 | 7/8 |
-| Targeted CTC scoring | 0/8 | 0/8 | 5/8 | 6/8 | 8/8 | 4/8 | 5/8 |
-| **Gabungan (dipakai)** | **0/8** | **8/8** | **7/8** | **8/8** | **8/8** | **8/8** | **7/8** |
+| Whisper transcription | 1/8 | 8/8 | 8/8 | 8/8 | 8/8 | 8/8 | 6/8 |
+| wav2vec 2.0 transcription | 4/8 | 8/8 | 8/8 | 8/8 | 8/8 | 8/8 | 7/8 |
+| Targeted CTC scoring | 0/8 | 0/8 | 4/8 | 6/8 | 8/8 | 3/8 | 4/8 |
+| **Gabungan (dipakai)** | **1/8** | **8/8** | **8/8** | **8/8** | **8/8** | **8/8** | **6/8** |
 
-- Dua error yang lolos: `b10` (eighteen/eighty) dan `b11` (venlafaxine/desvenlafaxine).
-- wav2vec2 base-960h terlalu lemah pada suara sintetis (5/8 false alarm bersih) sehingga **tidak masuk
+- Dibanding run 50 obat (false alarm 0/8, confusable 7/8, wrong drug 7/8), sekarang semua angka mirip tertangkap
+  tetapi ada 1 false alarm pada klip benar dan 2 pertukaran nama obat lolos. Dengan 8 klip per sel, selisih satu
+  klip = 12.5 poin, jadi perbedaan ini masih dalam noise.
+- wav2vec2 base-960h terlalu lemah pada suara sintetis (4/8 false alarm bersih) sehingga **tidak masuk
   rule gabungan**, hanya dipakai untuk CTC evidence/alignment.
 - Di aplikasi, kegagalan verifikasi memicu: regenerasi flat sekali -> render template -> blokir audio.
 
 **2) Efektivitas prosody.**
-- Diuji pada script demo 25 kata dengan forced alignment; Kokoro planned menjadi referensi untuk DTW F0 dan
+- Diuji pada script demo 32 kata dengan forced alignment; Kokoro planned menjadi referensi untuk DTW F0 dan
   energy MAE.
 
 | Kondisi | F0 std (st) | F0 skew | F0 kurtosis | DTW F0 (st) | Energy MAE (dB) |
 |---|---:|---:|---:|---:|---:|
-| FastSpeech 2 flat | 4.098 | -1.166 | 3.548 | 0.924 | 13.341 |
-| FastSpeech 2 planned | 3.920 | -0.193 | 1.932 | 0.890 | 5.289 |
-| Kokoro planned | 3.061 | -0.509 | 4.084 | 0.000 | 0.000 |
+| FastSpeech 2 flat | 4.017 | -1.400 | 4.394 | 1.184 | 12.268 |
+| FastSpeech 2 planned | 3.536 | -0.290 | 1.839 | 1.114 | 4.580 |
+| Kokoro planned | 4.770 | -1.375 | 2.640 | 0.000 | 0.000 |
 
-- Rencana prosody menurunkan energy MAE ke referensi dari **13.34 -> 5.29 dB**, dengan perubahan DTW F0
-  kecil (0.924 -> 0.890 st).
-- Kata dosis/peringatan/other memanjang sesuai rencana, tetapi **kata timing tidak terbukti memanjang** di
-  pengukuran forced alignment meskipun targetnya 1.04x.
+- Rencana prosody menurunkan energy MAE ke referensi dari **12.27 -> 4.58 dB**, dengan perubahan DTW F0
+  kecil (1.184 -> 1.114 st).
+- Kata dosis (0.36 -> 0.385 s) dan peringatan (0.58 -> 0.66 s) memanjang sesuai rencana, tetapi **kata timing
+  justru memendek** (0.41 -> 0.33 s) di pengukuran forced alignment.
 
-**3) Perbandingan pelafalan 50 nama obat** (kalimat "Take {drug}.", Whisper CER):
+**3) Perbandingan pelafalan 300 nama obat (RQ3)** (kalimat "Take {drug}.", 1.800 klip, lexicon v3 MedlinePlus):
 
-| Engine / metode | Whisper CER | Drug CER |
-|---|---:|---:|
-| Kokoro plain text | **0.0906** | **0.1680** |
-| FastSpeech 2 fallback | 0.2629 | 0.4712 |
-| FastSpeech 2 lexicon | 0.2629 | 0.4712 |
-| Kokoro respelling | 0.2520 | - |
-| FastSpeech 2 respelling | 0.2686 | - |
+| Engine | Tanpa bantuan | Lexicon | Respelling |
+|---|---:|---:|---:|
+| Kokoro: Whisper CER nama obat | 0.156 | **0.091** | 0.630 |
+| FastSpeech 2: Whisper CER nama obat | 0.404 | 0.358 | 0.469 |
+| Kokoro: Whisper CER kalimat | 0.092 | **0.056** | 0.280 |
+| FastSpeech 2: Whisper CER kalimat | 0.209 | 0.178 | 0.251 |
 
-- Lexicon **tidak memberi perbaikan** dibanding fallback untuk FastSpeech 2 karena sumber G2P-nya sama;
-  respelling justru memperburuk. Beberapa pelafalan espeak buruk (mis. citalopram) dan perlu review ahli.
+- **Lexicon MedlinePlus sekarang membantu.** Kesalahan nama obat Kokoro turun **41 %** (0.156 -> 0.091); nama
+  terdengar persis di 173 dari 300 klip (sebelumnya 143). Per nama: lebih baik 103, lebih buruk 49, sama 148.
+  FastSpeech 2 membaik lebih sedikit (0.404 -> 0.358).
+- Pada 50 nama lama, lexicon v1 (sumber G2P) **tidak memberi perbaikan sama sekali** karena sumbernya sama dengan
+  fallback engine.
+- **Hanya entri MedlinePlus yang membantu.** Untuk 30 nama yang entrinya dari G2P, Kokoro malah sedikit memburuk
+  (0.047 -> 0.077); untuk 270 nama MedlinePlus turun dari 0.168 ke 0.093. Langkah berikutnya: pakai lexicon hanya
+  jika ada entri MedlinePlus.
+- **Respelling memperburuk kedua engine**, terutama Kokoro.
+- Yang masih salah dengan lexicon, mis. alprazolam ("all praise Olem"), ubrogepant, chlordiazepoxide, cefdinir.
+  "dimethyl fumarate" bernilai CER 1.0 hanya karena Whisper menulisnya sebagai satu kata.
+- CER dari ASR hanya proksi: nama yang dikenali Whisper belum tentu diucapkan seperti apoteker mengucapkannya.
+  Lexicon belum ditinjau apoteker.
 
 **4) Kualitas suara pada 8 resep bersih held-out (b05-b12).**
 
 | Kondisi | Whisper WER / CER | Whisper drug WER / CER | wav2vec2 WER / CER | UTMOS mean ± std | RTF | Time to first audio |
 |---|---:|---:|---:|---:|---:|---:|
-| FastSpeech 2 flat | 0.0955 / 0.0243 | 0.625 / 0.215 | 0.3674 / 0.1208 | 3.539 ± 0.331 | 0.032 | 0.117 s |
-| FastSpeech 2 planned | 0.0282 / 0.0126 | 0.375 / 0.085 | 0.3791 / 0.1271 | 2.875 ± 0.158 | 0.030 | 0.130 s |
-| Kokoro planned | 0.0185 / 0.0071 | 0.250 / 0.048 | 0.2260 / 0.0731 | 4.515 ± 0.010 | 0.381 | 1.547 s |
+| FastSpeech 2 flat | 0.0865 / 0.0206 | 0.500 / 0.213 | 0.3949 / 0.1192 | 3.560 ± 0.310 | 0.017 | 0.089 s |
+| FastSpeech 2 planned | 0.0865 / 0.0205 | 0.375 / 0.201 | 0.3956 / 0.1263 | 2.898 ± 0.206 | 0.014 | 0.081 s |
+| Kokoro planned | 0.0096 / 0.0072 | 0.125 / 0.042 | 0.2170 / 0.0841 | 4.507 ± 0.032 | 0.248 | 1.006 s |
+| **Kokoro apothecary (suara aplikasi)** | **0.0096 / 0.0072** | **0.125 / 0.042** | 0.2555 / 0.0819 | **4.529 ± 0.012** | 0.302 | 1.020 s |
 
-**Trade-off penting.** FastSpeech 2 planned punya **Whisper WER lebih rendah** dari flat (0.0282 vs 0.0955)
-tetapi **UTMOS (prediksi naturalness) lebih rendah** (2.875 vs 3.539). Kokoro paling mudah dipahami dan
-paling natural, tetapi jauh lebih lambat (RTF 0.381 vs 0.030). Ini yang perlu dijawab studi manusia.
+**Trade-off penting.** Pada run 300 obat, FastSpeech 2 planned punya Whisper WER yang **sama** dengan flat
+(0.0865; pada run 50 obat planned lebih rendah, 0.0282 vs 0.0955) tetapi **UTMOS lebih rendah** (2.898 vs 3.560).
+Kokoro paling mudah dipahami dan paling natural, tetapi lebih lambat (RTF 0.25-0.30 vs 0.02). Suara aplikasi
+(apothecary) sama jelasnya dengan Kokoro biasa dan UTMOS-nya sedikit lebih tinggi. Apakah prosody planned membantu
+pemahaman tetap harus dijawab studi manusia.
 
 ---
 
@@ -440,28 +525,36 @@ paling natural, tetapi jauh lebih lambat (RTF 0.381 vs 0.030). Ini yang perlu di
     upload server).
   - `GET /health`, `GET /sources/{chunk_id}`, `/docs` (OpenAPI).
   - `POST /parse`, `POST /ask`, `POST /synthesize`, `POST /verify`.
+- **Pilihan suara.** Halaman web punya dropdown *Voice*: "Gentle (Kokoro)" (bawaan) atau "FastSpeech2".
+  `/synthesize` menerima field `voice`, menolak nilai yang tidak dikenal (422), dan melaporkan suara yang
+  dipakai; `/health` mendaftar suara yang tersedia. Kedua suara melewati verifikasi audio yang sama.
+- **Kecepatan TTS** (RTX 4070 Laptop, real-time factor): FastSpeech 2 ≈ 0.02 (jawaban 10 detik ≈ 0.2 detik),
+  Kokoro apothecary ≈ 0.30 (≈ 3 detik).
 - `Dockerfile`, `docker-compose.yml`, `.dockerignore` tersedia; **belum dibuild/dijalankan** karena binary
   Docker tidak ada di mesin pengembangan (dicatat sebagai deviasi).
 - `requirements.txt` berisi dependensi dasar + FastAPI/uvicorn/httpx; dependensi speech/ASR berat ada di
   `requirements-speech.txt` dan diimpor secara lazy.
 
-**Hasil latency (diukur di laptop RTX 3050, models sudah termuat kecuali disebutkan).**
+**Hasil latency (full run 2026-12-19, laptop RTX 4070, suara Kokoro apothecary, models sudah termuat kecuali
+disebutkan).**
 
 | Operasi | Waktu |
 |---|---:|
-| App-mode startup sampai `/health` siap (cached) | 185.9 s |
-| `/ask` server-side (in-process) | 1.3-32.8 ms |
-| `/parse` wall in-process / real HTTP | 13.8 ms / 46.7 ms |
-| Warm `/synthesize` dosis saja (mean) | 712.4 ms (synth 210.8 + verify 489.8) |
-| High-risk referral | 1115.8 ms |
-| Missed-dose verbatim | 2503.6 ms |
-| `/verify` | 494.8 ms |
-| Cold real-HTTP synthesis (termasuk load ASR) | 14.76 s |
-| Real-HTTP high-risk referral | 1.57 s |
+| `/parse` (in-process) | 4 ms |
+| `/ask` tanpa LLM (obat tidak dikenal, pertanyaan kosong, risiko tinggi, missed dose) | 6-188 ms |
+| Warm `/synthesize` dosis saja (mean) | 2.31 s (synth 1.62 + verify 0.65) |
+| Cold `/synthesize` dosis saja | 3.03 s |
+| High-risk referral (diucapkan) | 4.38 s |
+| Missed-dose verbatim (diucapkan) | 9.95 s |
+| `/verify` | 0.50 s |
 
-**Status LLM di aplikasi.** Karena tidak ada API key, pertanyaan yang bisa dijawab mengembalikan pesan aman
-tetap + template dosis; pertanyaan berisiko tinggi tetap mendapat rujukan apoteker; tidak ada latency generasi
-LLM yang diukur.
+Sintesis sekitar 3× lebih lambat dibanding run 50 obat (0.71 s) karena aplikasi sekarang memakai Kokoro, bukan
+FastSpeech 2; imbalannya suara paling natural yang terukur (UTMOS 4.53 vs 3.56). Angka lama yang diukur lewat
+HTTP nyata: startup app-mode 185.9 s (cached), cold synthesis termasuk load ASR 14.76 s.
+
+**Status LLM di aplikasi.** Benchmark latency ini memakai kasus tanpa LLM; waktu generasi Gemini belum diukur
+terpisah. Dengan API key, pertanyaan yang bisa dijawab dikirim ke Gemini; tanpa key, aplikasi mengembalikan pesan
+aman tetap + template dosis.
 
 ---
 
@@ -505,14 +598,48 @@ diimplementasikan.
 
 ---
 
+### Phase 9 - Scan foto leaflet (bahasa Inggris) - opsional
+
+**Status: opsional (further expansion).** Phase 9 berada di luar pertanyaan riset inti dan **mati secara bawaan**
+(`scan.enabled: false`). Saat mati, `/scan` dan endpoint `/leaflet/*` menjawab 404 dan halaman utama tidak menampilkan
+link scan. Test Phase 9 tetap berjalan. Untuk mencobanya lihat bagian 7.
+
+**Tujuan.** Mengetik resep atau pertanyaan adalah hambatan bagi pengguna yang paling butuh bantuan. Pengguna bisa
+memotret leaflet berbahasa Inggris yang ikut dengan obatnya, lalu bertanya atau meminta ringkasan suara.
+
+**Yang dibuat.**
+- Halaman `/scan`: foto dicek dan diperkecil (Pillow), lalu **Gemini `gemini-3.5-flash-lite`** membaca foto
+  menjadi section leaflet (what it is, warnings, side effects, storage, dsb.). Leaflet non-Inggris ditolak.
+- Hasil scan disimpan **lokal per pengguna** di `data/processed/user_leaflets/` (git-ignored).
+- Jawaban harus **mengutip leaflet kata demi kata** dan lolos cek entailment; angka (termasuk angka yang ditulis
+  dengan kata, "thirty" -> 30) harus cocok dengan leaflet.
+- Pertanyaan berisiko tinggi mendapat pesan rujukan (router Phase 2); pertanyaan dosis ("how many tablets")
+  dikembalikan ke label resep.
+- Jawaban diucapkan dengan suara `apothecary` dan **hanya diputar jika Whisper mendengarnya dengan benar**.
+- **Privasi:** foto dan passage leaflet dikirim ke Google; halaman memberi tahu hal ini. Resep pengguna tidak
+  dikirim.
+
+**Hasil.** Baru diuji pada satu leaflet buatan (OCR terbaca sempurna dalam 2-5 detik); belum ada set evaluasi.
+Versi bahasa Indonesia sempat dicoba (dataset, Gemini TTS) lalu dihentikan: TTS Gemini free tier hanya
+10 permintaan per hari dan tidak ada suara Indonesia lokal. Detail di `docs/phase9_results.md`.
+
+---
+
 ## 5. Test, CI, dan coverage
 
-- **Full run terakhir:** `109/109 passed or skipped` = **108 passed, 1 skipped** (0 gagal). Satu test Phase 7
-  sengaja di-skip ketika speech stack tersedia karena `/synthesize` diuji di benchmark latency.
-- **CI mode (`AUDIOSENSE_CI=1`, hanya `requirements.txt`):** `109/109 passed or skipped` = **96 passed,
-  13 skipped**. `ruff check AudioSense.ipynb` bersih.
-- **Coverage componente utama (full run):** parser 93.5 %, normalizer 100 %, router 96.5 %, retrieval 81.1 %,
-  generation 81.7 %, speech_prosody 95.5 %, speech_verify 85.2 %, app 54.5 %, human_eval 66.4 %.
+- **CI mode terbaru (`AUDIOSENSE_CI=1`, hanya `requirements.txt`):** `132/132 passed or skipped`, 0 gagal,
+  setelah ekspansi 300 obat, pilihan suara, lexicon MedlinePlus, penghapusan nomor telepon, Phase 9 opsional,
+  batas bawah kecepatan Kokoro, dan perbaikan heading efek samping. `ruff check AudioSense.ipynb` bersih.
+- **Full run terakhir (2026-12-19, 300 obat, GPU RTX 4070, 31 menit):** `132/132 passed or skipped`, 0 error,
+  0 gagal. Tiga test di-skip dengan sengaja: cek kosakata lexicon (butuh folder checkpoint FastSpeech 2 lokal;
+  model dimuat dari cache Hugging Face), cek CMUdict (butuh korpus nltk), dan test latency HTTP (diukur oleh
+  benchmark Phase 7). Semua evaluasi menulis folder hasil.
+- **Catatan GPU.** Saat Kokoro dipasang (2026-12-18), pip mengganti torch CUDA dengan versi CPU, sehingga run
+  sempat jalan di CPU. Sekarang `.venv` memakai `torch 2.11.0+cu126`; build cu130 butuh driver NVIDIA ≥ 580
+  (driver laptop 561.03).
+- **Coverage komponen utama (full run 2026-12-19):** parser 93.7 %, normalizer 100 %, router 96.5 %, retrieval
+  83.3 %, generation 92.7 %, speech_prosody 95.5 %, speech_verify 85.2 %, app 58.9 %, human_eval 66.4 %,
+  scan 83.0 %.
 - **Tidak ada `.py` yang di-track**; semua kode dan test ada di notebook.
 
 ---
@@ -560,7 +687,7 @@ pip install -r requirements-speech.txt   # opsional: engine speech/ASR (CPU whee
 AUDIOSENSE_CI=1 jupyter nbconvert --to notebook --execute --allow-errors --output /tmp/ci AudioSense.ipynb
 # PowerShell: $env:AUDIOSENSE_CI="1"
 
-# 4. Full run (download data/model bila belum ada; di mesin pengembangan ± 36 menit)
+# 4. Full run (download data/model bila belum ada; di mesin pengembangan ± 31 menit dengan GPU)
 jupyter nbconvert --to notebook --execute --inplace AudioSense.ipynb
 ```
 
@@ -570,6 +697,14 @@ Menjalankan API/web dari notebook yang sama:
 # Linux/macOS; di PowerShell: $env:AUDIOSENSE_APP="1"
 AUDIOSENSE_APP=1 jupyter nbconvert --to notebook --execute --output-dir /tmp --output app_runtime AudioSense.ipynb
 # buka http://localhost:8000
+```
+
+Mencoba scan leaflet (Phase 9, opsional). Perlu `LLM_API_KEY` (Gemini) di `.env`:
+
+```bash
+# PowerShell: $env:AUDIOSENSE_APP="1"; $env:AUDIOSENSE_SCAN="1"
+AUDIOSENSE_APP=1 AUDIOSENSE_SCAN=1 jupyter nbconvert --to notebook --execute --output-dir /tmp --output app_runtime AudioSense.ipynb
+# buka http://localhost:8000/scan, foto leaflet obat berbahasa Inggris, lalu tanya atau minta ringkasan suara
 ```
 
 Dengan Docker (jika tersedia): `docker compose up --build`.
@@ -586,11 +721,15 @@ Menggunakan form evaluasi manusia:
 
 1. **Dosis tidak pernah dari LLM.** LLM hanya untuk kalimat penjelasan; dosis dari parser; pemeriksaan NLI +
    aturan angka/dosis.
-2. **LLM opsional dan belum dikonfigurasi.** semua angka generation dengan LLM belum ada.
+2. **LLM dipin ke Gemini `gemini-3.5-flash-lite`** (free tier) dan dipakai untuk menjawab pertanyaan dan untuk scan
+   Phase 9. Hanya passage publik dan pertanyaan buatan yang dikirim; resep pengguna tidak. Evaluasi generation
+   Phase 4 dengan Gemini sudah dijalankan (79 pertanyaan × 2 gaya).
 3. **Kontrol pitch/energi FastSpeech 2 lewat waveform post-processing**, bukan predictor model, karena
    predictor checkpoint tidak monotonik; durasi tetap lewat variance adaptor.
-4. **Lexicon tidak meningkatkan intelligibility** karena sumber G2P sama dengan fallback; ini keterbatasan
-   sumber, bukan bukti lexicon yang direview tidak berguna.
+4. **Lexicon v1 tidak meningkatkan intelligibility** karena sumber G2P sama dengan fallback. Karena itu
+   lexicon v3 mengambil pelafalan dari **MedlinePlus** (270 dari 314 entri), sumber yang independen dari G2P,
+   dan dipakai di **kedua** engine (Kokoro lewat markup fonem misaki). Hasilnya pada 300 nama: kesalahan nama
+   obat Kokoro turun 41 %.
 5. **wav2vec 2.0 base tidak dipakai di gate akhir** karena false alarm tinggi pada suara sintetis; diganti
    peran menjadi CTC evidence + alignment, sementara gate memakai Whisper + CTC targeted.
 6. **SSML hanya serializer** untuk mesin masa depan; playback nyata memakai kontrol durasi/audio di atas.
@@ -600,6 +739,16 @@ Menggunakan form evaluasi manusia:
 9. **Docker belum diverifikasi** di lingkungan pengembangan (tidak ada Docker), meskipun aplikasi lokal
    sudah diuji lewat HTTP nyata.
 10. **Belum ada data manusia / MUSHRA**; semua klaim tentang pemahaman pendengar masih menunggu studi.
+11. **Suara aplikasi bawaan adalah Kokoro `apothecary`** (lebih natural); FastSpeech 2 tetap tersedia sebagai
+    pilihan dan tetap menjadi engine untuk eksperimen kontrol prosody.
+12. **Nomor telepon dihapus dari passage** (mis. poison control 1-800-222-1222): nomor itu khusus AS, sulit
+    didengar sekali lewat, dan bukan informasi obat. Kalimatnya tetap ("call poison control"), nomornya hilang.
+13. **Kokoro tidak pernah dirender di bawah kecepatan dasarnya** (`min_speed_ratio: 1.0`): render lebih lambat
+    menambahkan bunyi vokal di depan kata pertama ("a levocetirizine"). Perlambatan yang dilewati diganti jeda
+    (maksimal 400 ms).
+14. **Heading efek samping di `what_is` diberi label `side_effects`.** PlainPairs memasukkan heading "What are
+    the side effects..." milik 11 leaflet (mis. metformin, bupropion) ke `what_is`; tanpa perbaikan ini 16 obat
+    tidak punya passage efek samping dan pembuatan set uji checker gagal.
 
 ---
 
@@ -608,15 +757,20 @@ Menggunakan form evaluasi manusia:
 - **Evaluasi manusia:** perlu ethics/consent, rekrutmen, keputusan ukuran sampel/power, review klinis 4 item
   lite (warning dan pilihan pengecoh), lalu jalankan form dan analisis.
 - **Docker:** build dan uji `docker compose up --build` di mesin ber-Docker; putuskan image CPU/GPU.
-- **LLM:** isi `LLM_API_KEY`, pin model + harga di `config/settings.yaml`, lalu ukur groundedness, dose
-  leakage, gaya reading vs listening, dan latency dengan LLM nyata.
-- **Lexicon:** review pelafalan 53 kata obat; perbaiki sumber G2P; ulangi evaluasi pronunciation dan
-  verifikasi.
+- **LLM:** jawaban Gemini sudah diukur secara otomatis, tetapi **belum dibaca orang**; minta apoteker menilai
+  sampel jawaban. Waktu generasi Gemini di aplikasi belum diukur terpisah.
+- **Lexicon:** pakai lexicon hanya untuk entri MedlinePlus (entri G2P membuat Kokoro sedikit lebih buruk);
+  review 44 entri yang masih dari G2P (mis. spironolactone, estradiol) dan nama yang masih salah (mis.
+  alprazolam, ubrogepant); minta apoteker meninjau lexicon.
+- **Retrieval:** pada KB 300 obat MiniLM lebih baik dari bge untuk pertanyaan fakta; pilih ulang model embedding
+  pada separuh development.
+- **Scan Phase 9 (opsional):** buat set evaluasi foto leaflet nyata sebelum diaktifkan untuk pengguna.
 - **ASR:** pertimbangkan checkpoint wav2vec2 CTC lebih besar atau scoring nama obat yang lebih kuat; dua
-  error lolos masih perlu ditangani.
+  error lolos (2 pertukaran nama obat) dan 1 false alarm pada run terbaru masih perlu ditangani.
 - **Timing prosody:** perbaiki realisasi durasi kata timing yang belum terbukti di pengukuran.
 - **Streaming TTS** untuk time-to-first-audio nyata.
-- **Cakupan data:** 50 obat, bahasa Inggris; bukan nasihat medis dan belum validasi klinis.
+- **Cakupan data:** 300 obat (sumber AS: PlainPairs, openFDA, MedlinePlus), bahasa Inggris; bukan nasihat
+  medis dan belum validasi klinis.
 
 ---
 
@@ -668,7 +822,12 @@ Menggunakan form evaluasi manusia:
   per kata; Kokoro tidak punya antarmuka kontrol per kata, jadi dijadikan referensi kualitas.
 - *Kenapa pitch/energi di waveform?* Predictor checkpoint tidak monotonik saat dikalibrasi; waveform
   post-processing terkalibrasi dan diukur.
-- *Apa bukti verifikasi bekerja?* 0/8 false alarm pada klip bersih, deteksi 7/8-8/8 pada 6 jenis error
-  held-out; dua kasus lolos dilaporkan.
+- *Apa bukti verifikasi bekerja?* Pada run 300 obat: 1/8 false alarm pada klip bersih, deteksi 8/8 pada 5 jenis
+  error dan 6/8 pada pertukaran nama obat (held-out); kasus yang lolos dilaporkan.
 - *Apakah hasil manusia sudah ada?* Belum; paket dan script analisis siap, tidak ada data yang dibuat-buat.
-- *Berapa biaya API?* $0; semua lokal, LLM belum dikonfigurasi.
+- *Berapa biaya API?* $0; speech dan ASR lokal, Gemini memakai free tier (hanya untuk scan foto).
+- *Kenapa suara bawaan Kokoro?* Lebih natural (UTMOS 4.53 vs 3.56) dan cukup cepat (≈ 3 detik untuk jawaban
+  10 detik di RTX 4070). FastSpeech 2 jauh lebih cepat (≈ 0.2 detik) dan bisa dikontrol per kata, jadi tetap
+  jadi pilihan.
+- *Bagaimana nama obat diucapkan benar?* Lexicon v3 memakai respelling pelafalan MedlinePlus (mis.
+  levocetirizine = "lee'' voe se tir' i zeen"), dikonversi ke fonem dan dipaksakan ke kedua engine.

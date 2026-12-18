@@ -1,51 +1,301 @@
-generic_name,set_id,n_labels,n_manufacturers,aliases
-gabapentin,dd7adad2-e2f5-4b43-90a4-522bce0be5b3,389,85,gabarone;gralise;neurontin;relgaabi
-pregabalin,08ad87e3-e00c-46d1-98f8-df493cf1712e,224,50,lyrica;lyrica cr;pregabalin extended release
-sertraline,687ebdc4-6946-454e-8d46-3207488ccf32,161,48,finjozy;sertraline hcl;sertraline hydrochloride;zoloft
-fluoxetine,77d5c10a-0cfc-4b89-942c-0fb5c67ae409,156,57,fluoxetine hcl;fluoxetine hydrochloride;prozac
-venlafaxine,5f4e1c79-9540-a70a-e063-6294a90af18a,143,49,effexor xr;venlafaxine hcl;venlafaxine hcl er;venlafaxine hydrochloride;venlafaxine hydrochloride er;venlafaxine hydrochloride extended release
-topiramate,3f99b26b-79b9-4efb-aa2c-2868e1e126c8,136,43,eprontia;qudexy xr;topamax;trokendi xr
-divalproex,0669ac77-10df-48af-bc42-55e768b69e4f,130,42,depakote;depakote er;depakote sprinkles;divalproex sodium;divalproex sodium er
-omeprazole,ed9895ae-3d18-434c-8b56-47bccdc8fe6d,125,41,omeprazole dr;omeprazole magnesium;prilosec
-duloxetine,9221f3e5-17b8-ea74-e053-2a95a90ad1a8,124,45,drizalma sprinkle;duloxetine delayed release;duloxetine dr;duloxetine hcl;duloxetine hcl dr;duloxetine hydrochloride
-levetiracetam,46852061-e59a-4a8c-aba0-ce4c7887f366,123,59,elepsia xr 1000 mg;elepsia xr 1500 mg;keppra;keppra xr;levetiracetam er;levetiracetam extended release;levetiracetam levetiracetam;levetiracetam oral;levetiracetam solution;roweepra;spritam
-azithromycin,24c07398-84ad-48e2-9625-e9073c28fb73,120,39,azithromycin dihydrate;azithromycin monohydrate;zithromax
-rosuvastatin,5f848148-74a7-86c3-e063-6394a90af3a7,119,31,crestor;rosuvastatin calcium
-aripiprazole,85cc7d25-414b-4b6f-a03a-48af908a16a1,113,44,abilify;opipza
-escitalopram,d75e3b97-1ead-4e7b-9ae3-3626aede1efd,112,42,escitalopram oral;escitalopram oral solution;escitalopram oxalate;lexapro
-zolpidem,76ff87e4-3aa2-439d-8436-d9e6affb33c8,110,41,ambien;ambien cr;edluar;zolpidem tartrate
-trazodone,295e92a9-bcb0-4d53-ba62-e30020e9834b,105,33,raldesy tm;trazodone hcl;trazodone hydrochloride;trazodone hydrochloride oral
-sildenafil,7d13bf00-8daf-3087-a0b8-abb1fc572467,103,43,sildenafil citrate;viagra;vybrique
-pantoprazole,5f1f2694-3965-2cc7-e063-6294a90a87ed,100,49,pantoprazole sodium;pantoprazole sodium delayed release;pantoprazole sodium dr;protonix delayed release
-ciprofloxacin,74e2dd24-5c6e-4dde-a2ab-f2d2e61734d8,100,40,ciprofloxacin hcl;ciprofloxacin hydrochloride;ciprofloxacin tablets
-clonazepam,9a74ea97-1c00-4d96-a06f-81c183943dc6,95,30,klonopin
-lamotrigine,70cd448a-2921-4c69-bdf2-5a6ce883bd07,93,41,lamictal;lamictal odt;lamictal xr;lamotrigine er;lamotrigine extended release;lamotrigine kit;subvenite
-mirtazapine,58e9b4c6-531f-49c4-a640-6953e70892fe,90,34,remeron;remeronsoltab
-citalopram,75f6db65-e4ed-470a-9e56-12791f22ee9b,88,36,celexa;citalopram hydrobromide
-carbamazepine,48080efd-1781-4585-83f8-c43957ac63b3,86,39,carbamazepin;carbamazepine er;carbatrol;equetro;tegretol;tegretol xr
-tadalafil,6c680b37-d515-4fc2-83e6-411f1017e18c,84,39,adcirca;alyq;cialis;tadliq
-olanzapine,88edb3fc-fcb6-4483-859d-f830b077aca2,79,30,
-warfarin,61ab23a7-bc67-4777-854a-bf43c788a69a,78,19,jantoven;warfarin sodium
-lorazepam,1f79a5a1-0c40-45cf-8994-51f5ba3a5938,76,31,ativan;loreev xr
-simvastatin,c85d6d02-6cf6-4995-a590-cfca302ea0c9,75,20,zocor
-alprazolam,2f16ff78-1262-4bb8-9a25-822c13c4746f,65,30,alprazolam extended release;alprazolam xr;xanax;xanax xr
-oxcarbazepine,3f36f519-c30c-4929-afa0-9844dc531e3f,63,38,oxtellar xr;trileptal
-valacyclovir,26634bf1-c6d8-4d48-9a4e-845c47df07f8,63,32,valacyclovir hydrochloride;valtrex
-levofloxacin,814450ae-439e-4a5d-8c60-9b21b6f14be5,63,31,
-finasteride,e482a50d-db15-4407-85c9-160c88e8a657,59,27,propecia;proscar
-losartan and hydrochlorothiazide,b4f5dd93-5f44-4c8c-9e3b-89ab1fa5a7fd,57,23,hyzaar;losartan potassium and hydrochlorothiazide
-montelukast,6ffff72c-8784-477b-8722-5434a19881a0,56,35,montelukast sodium;singulair
-eszopiclone,bb972d36-4b2c-45ae-8504-3a16d352dd8b,55,26,lunesta
-diazepam,2f799120-0d08-47cd-8183-a98f0267c845,54,32,diazepam oral;valium
-ropinirole,e9ba4108-7095-4771-840e-bf1e08b5f4da,54,25,ropinirole hydrochloride
-clopidogrel,03bec9ad-cd22-44d3-9b82-2796157de1d1,53,32,clopidogrel bisulfate;plavix
-esomeprazole,fdea1f5f-b717-4d49-8d70-0b373c959bf0,53,32,esomeprazole dr;esomeprazole magnesium;esomeprazole magnesium delayed release capsules;esomeprazole magnesium dr;esomeprazole magnesium for delayed release oral suspension;nexium
-lansoprazole,47a8618c-e768-41bf-9116-634b564405d4,53,28,lansoprazole dr;prevacid;prevacid solutab
-methylphenidate,29f06562-6b6a-4ca6-b62e-d08a45fb3dd4,51,26,concerta;cotempla xr odt;jornay pm extended release;metadate cd;methylin;methylphenidate extended release;methylphenidate hcl;methylphenidate hydrochloride;methylphenidate hydrochloride cd;methylphenidate hydrochloride extended release;methylphenidate hydrochloride la;quillichew er;quillivant xr;ritalin
-fluconazole,8f90f169-6a72-4c33-a2af-0bc943602bc2,51,25,diflucan
-lacosamide,ba4e2e28-7dc3-47b3-9c2c-34e0b1f39fb8,49,39,lacosamide oral;lacosamide oral solution;motpoly xr
-temazepam,147a51d7-2f8d-43e8-b0ed-a79a2cdfc0a9,49,20,restoril
-desvenlafaxine,643bfe62-7885-4db4-9fff-5d8552b53d14,47,24,desvenlafaxine er;desvenlafaxine succinate;pristiq extended release
-oseltamivir,5f6fb925-cecb-506a-e063-6294a90abf74,46,26,oseltamivir phosphate;oseltamivir phosphate for oral suspension;tamiflu
-metoclopramide,3ce3245f-7021-5135-e063-6394a90a7d95,44,25,metoclopramide hydrochloride;reglan
-mycophenolate mofetil,75a76397-bb62-4014-8488-949a711b25f0,42,31,mycophenolate mofetil hydrochloride;myhibbin
+generic_name,set_id,n_labels,n_manufacturers,aliases,source,meps_rank,us_fills_millions
+atorvastatin,4e06b20d-cc5d-46eb-991b-5972248de3af,151,46,atorvastatin calcium;atorvastatin calcium film coated;lipitor,patient_leaflet,1,115.78
+metformin,0230a3c3-34cf-478b-88c3-4d96e5300018,170,54,glumetza;metformin er 500 mg;metformin er 750 mg;metformin hcl;metformin hydrochloride;metformin hydrochloride er;metformin hydrochloride extended release tablets;metformin hydrochloride oral solution,patient_leaflet,2,82.57
+levothyroxine,5d378add-f13d-40f2-99dc-0f2340ab44b7,4,3,levothyroxine sodium;levoxyl;tirosint;tirosint sol,patient_leaflet,3,82.38
+amlodipine,ac0dd8fb-ebe1-4d02-bd0d-4f979c6e3608,84,31,amlodipine besylate;amlodipine besylate 10 mg;amlodipine besylate 2 5 mg;amlodipine besylate 5 mg;norvasc,patient_leaflet,4,71.35
+lisinopril,4aa518e1-d989-1fde-e054-00144ff88e88,18,1,,prescribing_label,5,66.71
+losartan,16a6a582-eb4d-41bc-9d49-fc1d4117b29a,82,32,cozaar;losartan potassium;losartan potassium 100 mg;losartan potassium 25 mg;losartan potassium 50 mg;losartan potassium tablets 100 mg;losartan potassium tablets 25 mg;losartan potassium tablets 50 mg;losortan potassium,patient_leaflet,7,59.03
+metoprolol,e1c99d45-8f42-46b1-b770-14d0eb2b300a,20,1,metoprolol succinate;metoprolol tartrate,prescribing_label,8,58.25
+rosuvastatin,5f848148-74a7-86c3-e063-6394a90af3a7,121,31,crestor;rosuvastatin calcium,patient_leaflet,9,53.77
+omeprazole,ed9895ae-3d18-434c-8b56-47bccdc8fe6d,125,41,omeprazole dr;omeprazole magnesium;prilosec,patient_leaflet,10,49.78
+gabapentin,dd7adad2-e2f5-4b43-90a4-522bce0be5b3,389,85,gabarone;gralise;neurontin;relgaabi,patient_leaflet,11,46.94
+sertraline,687ebdc4-6946-454e-8d46-3207488ccf32,161,48,finjozy;sertraline hcl;sertraline hydrochloride;zoloft,patient_leaflet,12,44.63
+escitalopram,d75e3b97-1ead-4e7b-9ae3-3626aede1efd,112,42,escitalopram oral;escitalopram oral solution;escitalopram oxalate;lexapro,patient_leaflet,13,41.8
+pantoprazole,5f1f2694-3965-2cc7-e063-6294a90a87ed,100,49,pantoprazole sodium;pantoprazole sodium delayed release;pantoprazole sodium dr;protonix delayed release,patient_leaflet,15,34.94
+bupropion,4fbe64aa-f8f4-45fa-88ae-e844997703ae,233,75,aplenzin;bupropion hcl;bupropion hcl er;bupropion hcl er sr;bupropion hcl er xl;bupropion hydrobromide;bupropion hydrochloride;bupropion hydrochloride sr;bupropion hydrochloride xl;forfivo xl;wellbutrin sr;wellbutrin xl,patient_leaflet,16,34.91
+hydrochlorothiazide,f4b10352-a923-4713-9d33-8f3636941b2e,2,1,,prescribing_label,17,32.02
+fluoxetine,77d5c10a-0cfc-4b89-942c-0fb5c67ae409,162,57,fluoxetine hcl;fluoxetine hydrochloride;prozac,patient_leaflet,18,29.52
+trazodone,295e92a9-bcb0-4d53-ba62-e30020e9834b,105,33,raldesy tm;trazodone hcl;trazodone hydrochloride;trazodone hydrochloride oral,patient_leaflet,19,26.16
+montelukast,6ffff72c-8784-477b-8722-5434a19881a0,57,35,montelukast sodium;singulair,patient_leaflet,20,25.78
+amoxicillin,81fe142e-a163-4632-93fb-7cd8d80c50bd,10,1,,prescribing_label,21,24.97
+tamsulosin,13a5032d-0be1-4001-916e-459f0b1a051d,47,29,tamsulosin hydrochloride,patient_leaflet,22,22.62
+apixaban,41a133ef-e461-48ad-8221-b735bdd0ec25,11,8,eliquis;eliquis 30 day starter pack;eliquis sprinkle,patient_leaflet,23,21.86
+simvastatin,c85d6d02-6cf6-4995-a590-cfca302ea0c9,75,20,zocor,patient_leaflet,25,21.48
+empagliflozin,5777b8a8-ada6-4950-8548-43a1de11f075,8,1,jardiance,prescribing_label,26,20.8
+furosemide,624ce0e6-0d48-8f57-e063-6394a90a650a,20,1,,prescribing_label,27,20.05
+meloxicam,445d7cbf-bd3e-a54f-e063-6294a90a67a5,115,41,zybic,patient_leaflet,28,19.7
+methylphenidate,29f06562-6b6a-4ca6-b62e-d08a45fb3dd4,67,34,concerta;cotempla xr odt;jornay pm extended release;metadate cd;methylin;methylphenidate extended release;methylphenidate hcl;methylphenidate hydrochloride;methylphenidate hydrochloride cd;methylphenidate hydrochloride extended release;methylphenidate hydrochloride la;quillichew er;quillivant xr;ritalin,patient_leaflet,31,18.57
+duloxetine,9221f3e5-17b8-ea74-e053-2a95a90ad1a8,124,45,drizalma sprinkle;duloxetine delayed release;duloxetine dr;duloxetine hcl;duloxetine hcl dr;duloxetine hydrochloride,patient_leaflet,32,17.86
+prednisone,36631112-3abb-4003-886b-9fe6d9cbe2cc,20,1,prednisone tablets usp 5 mg,prescribing_label,33,17.83
+carvedilol,fa6b4014-e9d7-4074-95fc-4b48d91da83b,12,9,carvedilol phosphate;coreg;coreg cr,patient_leaflet,34,17.06
+famotidine,8b14743e-5910-435f-836e-ac56f55d5cf3,17,1,acid reducer;amazon basic care acid reducer;equate famotidine;goodmeds famotidine 20mg 500 count;heartburn relief,otc_drug_facts,35,17.04
+ibuprofen,dc91a427-8214-484b-af72-52075b2286a1,143,49,ibupak;ibuprofen oral,patient_leaflet,36,16.85
+buspirone,a9fc7091-b3ce-45fd-8d89-aeebdd81c327,17,1,buspirone hcl;buspirone hydrochloride,prescribing_label,37,16.72
+venlafaxine,5f4e1c79-9540-a70a-e063-6294a90af18a,143,49,effexor xr;venlafaxine hcl;venlafaxine hcl er;venlafaxine hydrochloride;venlafaxine hydrochloride er;venlafaxine hydrochloride extended release,patient_leaflet,38,16.27
+tramadol,6b0b95b2-ae4c-42e8-9f2e-bcdaffda62e2,12,1,conzip;tramadol hcl;tramadol hcl er;tramadol hydrochloride;tramadol hydrochloride extended release,prescribing_label,39,14.95
+potassium chloride,a9d68a40-75e3-4c5c-b5d7-1d6160527fa7,16,1,klor con m;potassium chloride extended release;potassium chloride for oral solution,prescribing_label,40,14.92
+allopurinol,09d34fab-250c-496a-93f5-c8d9f52a2276,20,1,,prescribing_label,41,14.86
+hydroxyzine,5a87f476-1a2a-4199-8c0f-8d536b4932ce,16,1,hydroxyzine hydrochloride,prescribing_label,42,14.86
+clopidogrel,03bec9ad-cd22-44d3-9b82-2796157de1d1,53,32,clopidogrel bisulfate;plavix,patient_leaflet,43,14.61
+ergocalciferol,e58cfb46-f8a7-4327-bbe8-da4d4be2bd1d,20,1,ergocalciferol capsules;vitamin d,prescribing_label,44,14.48
+cetirizine,44b22f6f-5731-4dfe-af33-4e4e54fc3af5,18,1,careone allergy relief;cetirizine hcl;cetirizine hydrochloride;cetirizine hydrochloride hives;cetirza;hives relief;indoor and outdoor allergy relief;pentrexcilina day time,otc_drug_facts,45,14.36
+ondansetron,18063a64-a4c0-4bad-911b-00df5c7bb65d,18,1,ondansetron hydrochloride,prescribing_label,46,13.79
+cyclobenzaprine,550d3e5a-c95f-4094-a500-1a02ea35a18d,15,11,amrix;cyclobenzaprine hydrochloride,patient_leaflet,47,13.77
+spironolactone,0347c155-4164-46bb-a554-2d5b96489b6f,20,1,aldactone,prescribing_label,48,13.43
+oxycodone,5451bcaa-0aca-4581-bcea-2f9c2a33b260,5,1,oxaydo;oxycodone hcl;oxycodone hydrochloride;oxycodone hydrochloride oral solution;oxycontin;roxicodone;roxybond;xtampza er,prescribing_label,49,13.43
+glipizide,667dd68a-d3e7-4b50-bd0a-d17783a090d5,30,11,glucotrol xl,patient_leaflet,50,12.86
+aspirin,075e19f4-1a58-aedd-e063-6294a90af708,15,1,best choice effervescent pain reliever 36;cvs effervescent pain reliever;dollar general effervescent pain reliever;drug mart effervescent pain relief;equaline effervescent pain reliever;family wellness pain reliever;good sense effervescent pain relief;heb effervescent pain relief;market basket effervescent pain relief;meijer effervescent pain relief;publix fast relief effervescent original flavor;quality choice effervescent pain relief;signature select effervescent pain relief;topcare effervescent pain relief;winco foods effervescent pain relief,otc_drug_facts,51,12.82
+zolpidem,76ff87e4-3aa2-439d-8436-d9e6affb33c8,110,41,ambien;ambien cr;edluar;zolpidem tartrate,patient_leaflet,52,12.74
+lamotrigine,70cd448a-2921-4c69-bdf2-5a6ce883bd07,98,42,lamictal;lamictal odt;lamictal xr;lamotrigine er;lamotrigine extended release;lamotrigine kit;subvenite,patient_leaflet,53,12.62
+alprazolam,2f16ff78-1262-4bb8-9a25-822c13c4746f,65,30,alprazolam extended release;alprazolam xr;xanax;xanax xr,patient_leaflet,54,12.54
+citalopram,75f6db65-e4ed-470a-9e56-12791f22ee9b,88,36,celexa;citalopram hydrobromide,patient_leaflet,55,12.5
+pregabalin,08ad87e3-e00c-46d1-98f8-df493cf1712e,224,50,lyrica;lyrica cr;pregabalin extended release,patient_leaflet,56,12.19
+clonazepam,9a74ea97-1c00-4d96-a06f-81c183943dc6,95,30,klonopin,patient_leaflet,58,11.86
+azithromycin,24c07398-84ad-48e2-9625-e9073c28fb73,120,39,azithromycin dihydrate;azithromycin monohydrate;zithromax,patient_leaflet,59,11.4
+pravastatin,6ca01de3-a0f9-4cfb-b36a-723c7c42e2a4,19,1,pravastatin sodium,prescribing_label,60,11.27
+valsartan,5afd7c3d-c66b-479c-bfd0-6c04658b157d,36,23,diovan,patient_leaflet,61,10.97
+ezetimibe,109a22f4-a7cb-96c6-e063-6394a90ad7f6,25,16,zetia,patient_leaflet,63,10.69
+propranolol,b6f9dd2a-632b-87eb-70f0-b2064d7ed48a,1,1,hemangeol;propranolol hydrochloride,patient_leaflet,65,10.26
+lisdexamfetamine,e928c7e6-c889-4854-a9c1-e23fb860ba8e,28,18,arynta;lisdexamfetamine dimesylate;lisdexamfetamine dimesylate capsules;lisdexamfetamine dimesylate oral;vyvanse,patient_leaflet,68,9.94
+atenolol,61b4b109-50c2-ab28-e063-6294a90aa8b9,15,1,,prescribing_label,69,9.93
+doxycycline,7fb99e0c-10f6-2924-7940-84e52e7e2a36,10,10,acticlate cap;oracea,patient_leaflet,70,9.81
+estradiol,aa396e57-0a93-49cc-82e5-cd35c987bb0b,33,16,estradiol acetate,patient_leaflet,71,9.22
+lorazepam,1f79a5a1-0c40-45cf-8994-51f5ba3a5938,76,31,ativan;loreev xr,patient_leaflet,73,9.1
+celecoxib,5094d47e-f791-4190-9397-b7500143a74d,135,63,celebrex;celecoxib 200 mg;elyxyb celecoxib;vyscoxa,patient_leaflet,76,8.93
+finasteride,e482a50d-db15-4407-85c9-160c88e8a657,59,27,propecia;proscar,patient_leaflet,77,8.85
+quetiapine,936b4ea8-82bf-461d-bc73-4b3bf3f3e9a0,148,48,quetiapine extended release;quetiapine fumarate;quetiapine fumarate er;seroquel;seroquel xr,patient_leaflet,78,8.67
+clonidine,dffb5fdd-06c0-4275-9f89-9e12b3adf8a9,16,1,clonidine hydrochloride;onyda xr;qlonilik,prescribing_label,79,8.41
+aripiprazole,85cc7d25-414b-4b6f-a03a-48af908a16a1,113,44,abilify;opipza,patient_leaflet,80,8.25
+cephalexin,6be20569-df34-04d9-e053-2991aa0a94fd,20,1,,prescribing_label,81,8.22
+alendronate,09765234-01bc-40f7-b9bb-c167056f3909,21,17,alendronate sodium;alendronate sodium tablet;binosto;fosamax,patient_leaflet,82,8.21
+topiramate,3f99b26b-79b9-4efb-aa2c-2868e1e126c8,139,43,eprontia;qudexy xr;topamax;trokendi xr,patient_leaflet,83,8.08
+tizanidine,72f25135-1333-4e52-83f5-7df7d90e68bb,19,1,tizanidine hydrochloride,prescribing_label,84,8.04
+dapagliflozin,5dc0e9df-3b45-4469-93fe-3d2eddbfe2b7,27,22,farxiga,patient_leaflet,85,8.02
+amitriptyline,15c2afe3-3309-4abc-87d1-f3eab8d89b20,14,1,amitriptyline hcl;amitriptyline hydrochloride,prescribing_label,88,7.53
+folic acid,6211615a-5077-d53f-e063-6394a90ac685,9,1,quiofic,prescribing_label,90,7.5
+rivaroxaban,e98f6d83-5172-97a1-ee41-5d7d1d8ba2fd,15,15,xarelto,patient_leaflet,91,7.42
+fenofibrate,7eb328d0-4e6f-4b24-ae85-68c2b3657569,19,1,lipofen,prescribing_label,92,7.37
+paroxetine,65c81817-34d3-4c57-a4bf-fb10be98386d,86,43,brisdelle;paroxetine hydrochloride;paroxetine hydrochloride hemihydrate;paxil;paxil cr,patient_leaflet,95,7.17
+ferrous sulfate,5514d582-19b5-4f1e-b794-f790afb8211c,2,1,,otc_drug_facts,96,7.11
+loratadine,170061e9-e529-4ff0-e054-00144ff8d46c,19,1,children claritin allergy;childrens allergy relief;claritin;claritin allergy;claritin chewables 10mg grape dye free;claritin chewables bubblegum dye free;claritin chewables grape dye free;claritin reditabs,otc_drug_facts,97,6.96
+valacyclovir,26634bf1-c6d8-4d48-9a4e-845c47df07f8,63,32,valacyclovir hydrochloride;valtrex,patient_leaflet,98,6.96
+warfarin,61ab23a7-bc67-4777-854a-bf43c788a69a,78,19,jantoven;warfarin sodium,patient_leaflet,99,6.95
+methocarbamol,d8f10211-f96e-4cf3-9b49-986eb51b703d,19,1,methocarbamol tablets usp 500 mg;methocarbamol tablets usp 750 mg,prescribing_label,102,6.57
+acetaminophen,e55645ab-66f9-4160-8247-395bc5b02711,5,1,acetaminophen 500 mg;cetafen;pain and fever childrens;target dye free children,otc_drug_facts,103,6.46
+diltiazem,3a620125-898a-47ba-9000-4295c3a3ad72,17,1,diltiazem hydrochloride;diltiazem hydrochloride extended release;tiazac extended release,prescribing_label,104,6.25
+baclofen,5b13c40d-a109-f838-e063-6294a90aecf2,2,2,lyvispah,patient_leaflet,108,6.03
+diclofenac,26e44aa5-cfcd-f10b-e063-6394a90a4dcf,149,64,cambia;diclofenac potassium;diclofenac potassium 25 mg;diclofenac potassium film coated;diclofenac potassium tablets;diclofenac sodium;diclofenac sodium delayed release;diclofenac sodium dr;diclofenac sodium er;lofena;zipsor,patient_leaflet,109,5.91
+naproxen,6573681e-e9be-440f-a818-a533b744648e,151,54,naprelan;naproxen oral;naproxen oral suspension;naproxen sodium,patient_leaflet,110,5.87
+sumatriptan,7a5f3bb3-147c-49b4-bd62-fdb4af775f8a,41,19,sumatriptan succinate,patient_leaflet,111,5.83
+esomeprazole,fdea1f5f-b717-4d49-8d70-0b373c959bf0,53,32,esomeprazole dr;esomeprazole magnesium;esomeprazole magnesium delayed release capsules;esomeprazole magnesium dr;esomeprazole magnesium for delayed release oral suspension;nexium,patient_leaflet,112,5.68
+mirtazapine,58e9b4c6-531f-49c4-a640-6953e70892fe,90,34,remeron;remeronsoltab,patient_leaflet,113,5.61
+levetiracetam,46852061-e59a-4a8c-aba0-ce4c7887f366,123,59,elepsia xr 1000 mg;elepsia xr 1500 mg;keppra;keppra xr;levetiracetam er;levetiracetam extended release;levetiracetam levetiracetam;levetiracetam oral;levetiracetam solution;roweepra;spritam,patient_leaflet,114,5.51
+norethindrone,26130af6-221b-2349-81b6-0c0132d6e524,8,8,camila;emzahh;errin;gallifrey;heather;incassia;lyleq;meleya;nora be;norethindrone acetate;orquidea,patient_leaflet,115,5.48
+tadalafil,6c680b37-d515-4fc2-83e6-411f1017e18c,84,39,adcirca;alyq;cialis;tadliq,patient_leaflet,116,5.48
+nifedipine,86c1bdae-c749-4ec3-90f6-7ebe8e76c461,20,1,procardia xl,prescribing_label,117,5.47
+progesterone,5f1eef28-bca3-e6e7-e063-6294a90a193e,33,18,prometrium,patient_leaflet,118,5.47
+hydralazine,7dc89d53-ade0-40de-b7e3-d14f7151958d,20,1,hydralazine hydrochloride,prescribing_label,121,5.39
+sitagliptin,b2da9d77-154b-48f7-8793-3f4a24dfafc6,9,7,brynovin;januvia;sitagliptin hydrochloride oral;sitagliptin phosphate;zituvio,patient_leaflet,124,5.15
+glimepiride,9b74fbac-9e04-4927-9981-1e3dace89c6d,20,1,,prescribing_label,125,5.11
+chlorthalidone,648f005f-1eae-4718-bc3a-2587d706fae2,12,1,thalitone,prescribing_label,127,4.93
+pioglitazone,04577c39-a9c0-4c66-a775-4c79e2c3dea5,18,13,actos;pioglitazone hydrochloride,patient_leaflet,131,4.85
+irbesartan,bc07bbf5-b1c6-4854-b6af-e06520c20728,15,1,avapro,prescribing_label,133,4.75
+hydroxychloroquine,96f613f3-bc73-45e9-8327-cabb54a40c0f,20,1,hydroxychloroquine sulfate;plaquenil,prescribing_label,135,4.71
+nitrofurantoin,37606c6f-0d85-4314-94ae-f7732c7bc8d5,6,1,,prescribing_label,136,4.68
+benzonatate,55c4ae18-3e37-4caf-9fdb-9d307970b5f9,20,1,benzonatate 100 mg;benzonatate 200 mg,prescribing_label,137,4.62
+isosorbide mononitrate,c950760f-0e32-483f-96f2-eecaf057c0ec,19,1,,prescribing_label,138,4.6
+methylprednisolone,3885151c-963e-4d22-b5b4-58968503ad8c,18,1,medrol,prescribing_label,141,4.52
+levocetirizine,0216f644-767c-ae88-f48f-cd29ac1547ed,19,1,good sense levocetirizine;goodmeds levocetirizine dihydrochloride 5mg 365 count;levocetirizine dihydrochloride;xyzal allergy 24hr,otc_drug_facts,143,4.42
+atomoxetine,0ab8d905-e890-4e91-a730-3e5d12f5c23f,44,19,atomoxetine hydrochloride;atoncy;strattera,patient_leaflet,145,4.21
+dexmethylphenidate,abe6862b-3cf3-4aad-98ea-05a5fb54ebec,27,13,dexmethylphenidate hydrochloride;dexmethylphenidate hydrochloride extended release;focalin;focalin xr,patient_leaflet,148,4.03
+methotrexate,89c05ea3-3be1-46dd-b112-29c436fd7289,1,1,jylamvo;methotrexate sodium;trexall,patient_leaflet,149,4.01
+donepezil,de96349a-5fee-4de9-921c-e453d44b3203,26,19,aricept;donepezil hydrochloride,patient_leaflet,150,3.94
+desvenlafaxine,643bfe62-7885-4db4-9fff-5d8552b53d14,47,24,desvenlafaxine er;desvenlafaxine succinate;pristiq extended release,patient_leaflet,152,3.88
+ropinirole,e9ba4108-7095-4771-840e-bf1e08b5f4da,55,26,ropinirole hydrochloride,patient_leaflet,153,3.84
+phentermine,de76ed27-ac43-4923-b73f-461d33941f6b,20,1,lomaira;phentermine hydrochloride,prescribing_label,157,3.77
+verapamil,18f6d349-8c5c-4443-ac65-16bf6619ecdc,18,1,verapamil hydrochloride,prescribing_label,159,3.69
+olanzapine,88edb3fc-fcb6-4483-859d-f830b077aca2,79,30,,patient_leaflet,161,3.64
+prazosin,3d853be1-6a87-4684-9787-b36c0b87715a,20,1,prazosin hydrochloride,prescribing_label,163,3.55
+sildenafil,7d13bf00-8daf-3087-a0b8-abb1fc572467,103,43,sildenafil citrate;viagra;vybrique,patient_leaflet,164,3.55
+mesalamine,324e8a4b-510a-4c3c-9d2f-1d86624aae6a,17,1,lialda;pentasa,prescribing_label,167,3.39
+memantine,f6ce7cca-d245-44f2-986c-2a8d85dbb5fb,27,20,memantine hydrochloride,patient_leaflet,168,3.38
+diazepam,2f799120-0d08-47cd-8183-a98f0267c845,54,32,diazepam oral;valium,patient_leaflet,169,3.35
+lithium,be1346df-4a39-45e8-874b-e2a496847fd5,26,16,lithium carbonate;lithium carbonate lithium carbonate;lithium citrate,patient_leaflet,171,3.3
+nortriptyline,ba4edb34-82ac-4c98-8abd-fd6176838c78,19,1,nortriptyline hcl;nortriptyline hydrochloride;pamelor,prescribing_label,172,3.3
+cefdinir,9ba5cb2d-6272-27de-e053-2995a90a58c8,20,1,,prescribing_label,174,3.28
+meclizine,61ad3056-4a95-18b8-e063-6294a90a4f43,20,1,dramamine less drowsy;less drowsy motion sickness relief;meclizine hydrochloride;motion sickness;motion sickness relief;nausea relief;pepto motion sickness;pepto nausea motion sickness,otc_drug_facts,175,3.25
+magnesium oxide,0bb322a5-fb92-14de-e063-6294a90a4c1b,18,1,magnesium oxide 400mg,otc_drug_facts,178,3.16
+fluconazole,8f90f169-6a72-4c33-a2af-0bc943602bc2,54,26,diflucan,patient_leaflet,179,3.16
+rimegepant,9ef08e09-1098-35cc-e053-2a95a90a3e1d,2,2,nurtec odt;rimegepant sulfate,patient_leaflet,180,3.16
+lovastatin,ac86821f-d741-4ab1-bd03-ce8797dd4f34,19,1,,prescribing_label,181,3.11
+docusate,513ebaeb-3f17-e844-e063-6294a90af81c,12,1,docusate sodium;docusate sodium 100 mg;docusate sodium 50 mg;docusate sodium extra strength 250 mg;mirasoft stool softener;phillips stool softener bulk docusate;stool softener;stool softener laxative;walgreens stool softener fruit punch,otc_drug_facts,183,3.06
+temazepam,147a51d7-2f8d-43e8-b0ed-a79a2cdfc0a9,49,20,restoril,patient_leaflet,184,3.02
+benazepril,1a7b373a-9b74-4b9d-93fb-081614222e30,7,1,benazepril hydrochloride,prescribing_label,186,3.01
+divalproex,0669ac77-10df-48af-bc42-55e768b69e4f,130,42,depakote;depakote er;depakote sprinkles;divalproex sodium;divalproex sodium er,patient_leaflet,190,2.84
+nebivolol,c9d8edb5-5312-ad38-e053-2995a90a7154,2,2,bystolic;nebivolol hydrochloride,patient_leaflet,193,2.81
+acyclovir,8fdabab2-bc93-48ab-9c13-d22ec90fdcfc,19,1,,prescribing_label,195,2.7
+morphine,07593aa4-f2c4-4d6e-b186-ab2a4ecaa38a,18,1,morphine sulfate;morphine sulfate er;morphine sulfate extended release;ms contin;opium,prescribing_label,196,2.68
+doxazosin,bf2f7b41-f14d-4fcd-8db3-f507ca6ff78b,54,24,cardura;cardura xl;doxazosin mesylate,patient_leaflet,197,2.66
+ciprofloxacin,74e2dd24-5c6e-4dde-a2ab-f2d2e61734d8,100,40,ciprofloxacin hcl;ciprofloxacin hydrochloride;ciprofloxacin tablets,patient_leaflet,198,2.63
+budesonide,c52c5382-1400-44b9-95be-a30e1cf706da,10,10,eohilia;tarpeyo;uceris,patient_leaflet,199,2.6
+enalapril,b1df1832-dce4-443f-87fc-e4177d069035,19,1,enalapril maleate;enalapril maleate oral solution,prescribing_label,201,2.55
+anastrozole,b023a9f2-1a99-4b40-a953-edac7e3a79bf,32,19,anastrozole tablets;arimidex,patient_leaflet,202,2.51
+torsemide,a3d68763-95e0-4ad6-89c2-c4b1c0b43948,17,1,,prescribing_label,206,2.42
+flecainide,74c1eb2a-a37f-4f33-86bf-51e0d1d0c2bc,17,1,flecainide acetate,prescribing_label,212,2.34
+liothyronine,76fa4eb6-fefa-4e97-9543-f81e465743e6,8,1,cytomel;liomny;liothyronine sodium,prescribing_label,213,2.33
+telmisartan,56a72ddf-c2a2-45ce-91b1-1fcfbff52c10,32,21,,patient_leaflet,216,2.29
+risperidone,358f3bc8-c84d-4236-9a7b-61ac0b1a3713,20,1,risperdal;risperdal m tab,prescribing_label,218,2.27
+colchicine,5c1ceff7-8f00-48cc-8ea4-678106455ff1,38,27,colchicine tablets 0 5 mg;colcrys;gloperba;lodoco,patient_leaflet,220,2.25
+lansoprazole,47a8618c-e768-41bf-9116-634b564405d4,53,28,lansoprazole dr;prevacid;prevacid solutab,patient_leaflet,221,2.23
+oxcarbazepine,3f36f519-c30c-4929-afa0-9844dc531e3f,63,38,oxtellar xr;trileptal,patient_leaflet,222,2.22
+promethazine,6224dea8-dbda-562e-e063-6294a90a74cd,15,1,phenergan;promethazine hcl;promethazine hydrochloride,prescribing_label,223,2.22
+dicyclomine,94f36e5d-5fc4-480f-8284-72a2ce676f60,20,1,dicyclomine hydrochloride,prescribing_label,224,2.21
+metronidazole,e20c14eb-5361-4a93-ab46-a7bd9aeb9b98,2,2,likmez;metronidazole oral,patient_leaflet,225,2.2
+minoxidil,5bc9f21d-c959-89ee-e063-6294a90a0a62,12,1,,prescribing_label,226,2.17
+metoclopramide,3ce3245f-7021-5135-e063-6394a90a7d95,45,26,metoclopramide hydrochloride;reglan,patient_leaflet,228,2.13
+clindamycin,9fe44bdd-eb59-4b55-e053-2995a90a3183,17,1,clindamycin hydrochloride;clindamycin phosphate,prescribing_label,229,2.08
+rizatriptan,4de33a24-db69-444a-b04d-c69ccba57ab2,30,19,maxalt;maxalt mlt;rizafilm;rizatriptan benzoate,patient_leaflet,230,2.08
+oseltamivir,5f6fb925-cecb-506a-e063-6294a90abf74,46,26,oseltamivir phosphate;oseltamivir phosphate for oral suspension;tamiflu,patient_leaflet,231,2.08
+terazosin,a16abe41-98e7-4e60-8c1b-911c6a29f0a2,19,1,terazosin hydrochloride,prescribing_label,232,2.05
+dexlansoprazole,55c550b4-eb8b-4e69-9c09-fa5125a52e65,13,9,dexilant;dexlansoprazole delayed release,patient_leaflet,233,2.02
+multivitamin,c0b2bb9c-0dfa-4db8-b78f-bef9ee003a09,14,1,aflora;boostervite;folartex;folaten;folcyteine;folivex;folixia;folyra;lumavex;niafex;nutralyn;pnv prenatol;vitalux,prescribing_label,235,1.98
+calcium carbonate,3941b84e-3b4b-46eb-851b-979bac1ae997,19,1,alka seltzer cool action extra strength reliefchews mint;alka seltzer cool action heartburn relief mint;alka seltzer extra strength heartburn reliefchews;alka seltzer heartburn reliefchews strawberry and orange;alka seltzer ultra strength heartburn reliefchews;alka seltzer ultra strength heartburn reliefchews strawberry and orange;assorted fruit antacid flavor chews;caring mill ultra strength antacid soft chew;cherry antacid relief chew;cherry antacid soft chews;cvs cherry berry lime antacid hbg;cvs pink lemonade antacid chews;equate ultra strength antacid tropical fruit;equate wild berry antacid chews;mixed berry antacid and anti gas chews;nutralox;rite aid wild berry antacid chews;ultra strength antacid,otc_drug_facts,237,1.97
+bisoprolol,6517d564-ea55-4084-a8ab-34fea548c24e,4,1,bisoprolol fumarate,prescribing_label,239,1.94
+solifenacin,fbd6e753-1ed2-418a-8667-c674b215eabb,15,12,solifenacin succinate,patient_leaflet,240,1.91
+carbamazepine,48080efd-1781-4585-83f8-c43957ac63b3,88,40,carbamazepin;carbamazepine er;carbatrol;equetro;tegretol;tegretol xr,patient_leaflet,241,1.89
+dextroamphetamine,5c493bef-0c3e-49f5-b55a-f1446094f5da,23,13,dexedrine spansule;dextroamphetamine sulfate;dextroamphetamine sulfate extended release;procentra,patient_leaflet,243,1.85
+levofloxacin,814450ae-439e-4a5d-8c60-9b21b6f14be5,63,31,,patient_leaflet,246,1.8
+tacrolimus,450c3e32-6d91-4508-b064-49b293e86cec,34,26,astagraf xl;envarsus xr;tacrolimus extended release capsules,patient_leaflet,247,1.78
+ramipril,3806abdc-6aec-4252-bd79-e2c115b849aa,18,1,,prescribing_label,249,1.77
+loperamide,5a728c6d-26ec-3316-e063-6394a90ade08,19,1,anti diarrheal;loperamide hcl;loperamide hydrochloride,otc_drug_facts,250,1.77
+mirabegron,5f102149-ad27-4956-e063-6294a90ac6ad,13,8,mirabgeorn;myrbetriq,patient_leaflet,251,1.76
+medroxyprogesterone,c2a3e692-3477-4c8d-8f2a-7cea3c64cf8b,22,14,medroxyprogesterone acetate;provera,patient_leaflet,252,1.76
+dexamethasone,5d9b22ca-c619-4ee3-98eb-74544d0d5cb3,18,1,dexamethasone sodium phosphate,prescribing_label,253,1.74
+sucralfate,7d1907c9-d292-4cf9-bb63-ebad771bddab,16,1,,prescribing_label,255,1.63
+ubrogepant,36106b14-d410-4faf-a361-2871de8198c3,1,1,ubrelvy,patient_leaflet,256,1.62
+pramipexole,29b639e3-25a5-4c2f-b4ea-a119db79fe0c,33,19,pramipexole dihydrochloride;pramipexole dihydrochloride extended release,patient_leaflet,257,1.62
+calcitriol,9546398b-5ed5-46c9-a2b6-777d4c772d21,18,1,,prescribing_label,259,1.58
+ticagrelor,c4c1ca82-99bd-451a-ad77-7fe28c4ae3e8,28,25,brilinta,patient_leaflet,262,1.56
+fexofenadine,013ef192-5184-b720-e063-6394a90a98c4,18,1,allegra allergy;equate;fexofenadine hcl;fexofenadine hydrochloride;gencare allergy relief;gencare hives relief;non drowsy allergy relief,otc_drug_facts,263,1.56
+pancrelipase,58bdb8de-582d-44e6-9b72-8d5a42fdf501,2,1,creon;pertzye;viokace,prescribing_label,266,1.51
+bumetanide,8914d8bf-61b7-4cd2-a8ef-7e1c5df37828,20,1,,prescribing_label,269,1.46
+labetalol,ac439c08-1e47-4306-8308-b31d7a1a443c,19,1,labetalol hydrochloride,prescribing_label,270,1.43
+alfuzosin,ebc0c416-9eca-4ef4-9daf-e7d059ef239d,11,7,alfuzosin hcl;alfuzosin hydrochloride;uroxatral,patient_leaflet,271,1.41
+ketorolac,862dd7b7-8ed5-42bf-870e-a45b86740226,51,31,ketorolac tromethamine,patient_leaflet,275,1.37
+terbinafine,747fdc13-7c3a-4672-b50c-31c51037bda2,41,22,terbinafine hydrochloride;terbinafine hydrochloride tablet;terbinafine tablets 250 mg,patient_leaflet,277,1.37
+isotretinoin,9f1c8971-c6dc-4708-848b-5cee50b6c32a,19,11,absorica;absorica ld;accutane;amnesteem;claravis;zenatane,patient_leaflet,279,1.37
+letrozole,63e54b62-a30d-4a56-9215-75e7a0b0bf02,4,1,,prescribing_label,285,1.3
+cyproheptadine,1acfd050-6c07-a269-e063-6394a90a77e8,20,1,cyproheptadine hydrochloride;cyproheptadine hydrochloride solution,prescribing_label,288,1.22
+amiodarone,4c149392-a4f0-4e2d-a13f-2b94810005de,27,18,amiodarone hydrochloride;pacerone,patient_leaflet,290,1.2
+nabumetone,75c51686-9c5e-4c13-acf4-2d04502eedda,48,25,nabumetone 1000 mg;nabumetone 500 mg;nabumetone 750 mg;relafen ds,patient_leaflet,299,1.04
+penicillin v,861ccfaa-8b7a-0def-e053-2991aa0a1a39,20,1,penicillin v potassium,prescribing_label,306,0.99
+diphenhydramine,17e33cee-f1bd-4d4a-afd6-7e989a679d77,11,1,benadryl allergy;diphenhydramine hcl;diphenhydramine oral liquid;dr simi nighttime sleep aid;dye free childrens allergy relief;sleep aid,otc_drug_facts,314,0.91
+guanfacine,3ec4fed6-cafc-49a0-9540-8d70ac435769,29,13,guanfacine extended release;intuniv,patient_leaflet,322,0.83
+mycophenolate mofetil,75a76397-bb62-4014-8488-949a711b25f0,42,31,mycophenolate mofetil hydrochloride;myhibbin,patient_leaflet,331,0.74
+indomethacin,3e87e34a-6556-4b0f-e054-00144ff8d46c,41,20,indomethacin er,patient_leaflet,332,0.72
+phenazopyridine,a4d34c20-62af-4a3c-ad2c-046ba08d1ef6,19,1,azo urinary pain relief maximum strength;cystex max uti pain relief;foster and thrive maximum strength urinary pain relief;foster and thrive neighbor pharmacy urinary pain relief;gencare urinary pain relief maximum strength;good remedies maximum strength urinary pain relief caplet;maximum strength urinary pain relief;monistat maintain;nuvicare urinary pain relief maximum strength;phenazopyridine hydrochloride;preferred maximum strength urinary pain relief;quality choice maximum strength urinary pain relief;quality choice urinary pain relief;uqora maximum uti pain relief;urinary pain relief;uristat ultra;uti pain relief;vexia maximum strength urinary pain relief;wallgreens maximum strength urinary pain relief,otc_drug_facts,341,0.64
+sodium bicarbonate,643fe204-4a7b-00e4-e053-2a91aa0aef06,3,1,arm and hammer baking soda;sodium bicarbonate 10 gr;sodium bicarbonate antacid,otc_drug_facts,348,0.58
+sodium chloride,f3f09817-8a38-4aa1-956b-69d9cf695074,5,1,normal salt;sodium chloride 1 gram;sodium chloride normal salt,otc_drug_facts,351,0.53
+senna,2b03d07c-ea4f-4663-bcc3-20ebdf83b7aa,6,1,onelax senna;senna laxative;senna syrup,otc_drug_facts,354,0.52
+nystatin,591b010a-1197-4f55-b110-08139cb88f15,18,1,nystatin oral suspension,prescribing_label,357,0.48
+etodolac,3e8fd436-245f-40f0-a245-2d0c6a2638db,73,28,etodolac er,patient_leaflet,363,0.44
+bisacodyl,edc31d33-0b6e-458c-9d69-859bbb58b0df,20,1,bisacodyl stimulant laxative;gentle laxative;gentle laxative stimulant laxative;hyvee stimulant laxative;laxative;laxative gentle;proctozone b;publix stimulant laxative;publix women laxative;stimulant laxative;stimulant laxative gentle;up and up gentle laxative;womens laxative,otc_drug_facts,366,0.43
+desloratadine,21174c0f-9204-4c75-b6e6-2f9ada5b535d,10,7,clarinex,patient_leaflet,369,0.41
+guaifenesin,5074b172-311b-43e2-e063-6394a90aa70f,7,1,chest congestion relief;curist mucus relief maximum strength;hyvee chest congestion relief;mucus relief,otc_drug_facts,373,0.39
+niacin,6e604319-e164-4056-ab80-b78b98c519c7,10,9,,patient_leaflet,375,0.38
+pseudoephedrine,78faa497-6743-b85b-e053-2a91aa0ae822,4,1,sinus congestion;sinus decongestion;sudogest,otc_drug_facts,377,0.37
+sulindac,1fffe88d-50c8-45cf-ac7c-a62b665c89a8,10,7,,patient_leaflet,396,0.21
+polycarbophil,ee06868b-f741-8da2-e053-2a95a90a9772,20,1,amazon fiber caplets;best choice;calcium polycarbophil;equalactin laxative;fiber caplets;fiber lax;fiber laxative;fiber laxative caplets;fiber tabs;fibercon;meijer fiber caplets;publix;quality choice;up and up fiber therapy;walgreen fiber lax,otc_drug_facts,410,0.14
+phenylephrine,7c04ab14-af28-4598-90ef-56ac11902c7d,1,1,,otc_drug_facts,423,0.08
+carbinoxamine,14266e97-674b-b6a9-37a2-a955f0a01c4f,9,1,carbinoxamine maleate;carbinoxamine maleate extended release oral suspension;carbzah;karbinal er;ryvent,prescribing_label,441,0.04
+dexbrompheniramine,0d203b5c-8b10-428b-8703-17be6b4ce6eb,1,1,ala hist ir,otc_drug_facts,444,0.03
+piroxicam,41425352-2a59-43ef-bccc-f8cc69e72be4,17,9,,patient_leaflet,445,0.03
+ampicillin,4134cd79-c895-4e6e-b1d5-8e01c38bf2d1,3,1,,prescribing_label,448,0.03
+oxaprozin,450f5941-7f10-42fe-e063-6394a90a4803,10,8,coxanto,patient_leaflet,451,0.02
+potassium bicarbonate,f9d85c4f-aa46-40b2-ad76-89dbf6ec8e4d,3,1,effer k 10 meq cherry vanilla;effer k 10 meq unflavored;effer k 20 meq unflavored;effer k cherry berry;effer k lemon citrus;effer k orange;effer k unflavored;klor con ef,prescribing_label,456,0.01
+eszopiclone,bb972d36-4b2c-45ae-8504-3a16d352dd8b,55,26,lunesta,patient_leaflet,0,0.0
+lacosamide,ba4e2e28-7dc3-47b3-9c2c-34e0b1f39fb8,49,39,lacosamide oral;lacosamide oral solution;motpoly xr,patient_leaflet,0,0.0
+doxepin,1496dfc1-de50-471c-be87-1f1e2b70ab5a,36,26,doxepin hcl;doxepin hydrochloride;silenor,patient_leaflet,0,0.0
+phenytoin,46d5c0d1-a97b-46d9-8cf4-994780673337,36,21,dilantin;dilantin 125;dilantin infatabs;extended phenytoin sodium;phenytoin infatabs;phenytoin sodium,patient_leaflet,0,0.0
+ramelteon,5a3cf917-3569-4fc1-8b81-ffecfd2de005,31,19,rozerem,patient_leaflet,0,0.0
+modafinil,bfe1b1b7-52ec-41b3-94d6-ac56036eea80,31,17,provigil,patient_leaflet,0,0.0
+lurasidone,083a1a52-5a13-4e28-8ef2-127ac4ce5b2d,30,23,latuda;lurasidone hcl;lurasidone hydrochloride,patient_leaflet,0,0.0
+rabeprazole,63e0b7ca-6b2d-42a9-b9d4-4523b8a20425,30,19,aciphex;rabeprazole sodium;rabeprazole sodium dr,patient_leaflet,0,0.0
+tofacitinib,10403307-e2f9-44d1-bc72-552fdba299d1,29,25,tofacitinib citrate;tofacitinib solution;tofacitinib xr;xeljanz;xeljanz xr,patient_leaflet,0,0.0
+pirfenidone,bdc9e133-2657-4a5c-b955-49d92643302e,29,17,esbriet,patient_leaflet,0,0.0
+abiraterone,413c645e-074d-4276-b39a-d83521077602,26,21,abiraterone acetate;abirtega;yonsa;zytiga,patient_leaflet,0,0.0
+primidone,439096a4-c5d5-4ad8-be9c-238973a3e290,26,21,mysoline,patient_leaflet,0,0.0
+ranolazine,d74f3dea-7357-4e9a-be9a-2f498a44108a,24,21,,patient_leaflet,0,0.0
+valproic acid,1edd220d-d151-4177-9a29-9fee36489fb7,24,19,valproic,patient_leaflet,0,0.0
+varenicline,f2e57493-d099-4055-8e92-67611c8d20f4,23,18,varenicline tartrate,patient_leaflet,0,0.0
+fluvoxamine,9972efbb-46cd-45b7-b71c-35032311b70c,23,16,fluvoxamine maleate;fluvoxamine maleate extended release,patient_leaflet,0,0.0
+icosapent ethyl,b5b0b1ae-29ab-43a5-9e6d-24374d961399,23,16,icosapent;vascepa,patient_leaflet,0,0.0
+amphetamine,20735c2e-6304-425f-a4e4-584f6f90d6a0,23,12,adzenys xr odt;amphetamine extended release;amphetamine sulfate;amphetamine sulfate tablets;dyanavel xr;evekeo,patient_leaflet,0,0.0
+moxifloxacin,5a6d3ff1-e853-a3d8-e063-6394a90a18f5,22,14,moxifloxacin hydrochloride,patient_leaflet,0,0.0
+trospium chloride,cdbb462c-c7a8-4b04-8abe-4de9b88591a0,21,14,trospium chloride er,patient_leaflet,0,0.0
+dutasteride,6ebce680-5f82-f28e-da92-809928dc0f8f,21,13,,patient_leaflet,0,0.0
+sirolimus,09f24e7a-0bea-4e02-b557-c60eb842d41a,20,14,,patient_leaflet,0,0.0
+vigabatrin,93ba3894-fd97-4432-9f2d-e7050371e91f,20,13,sabril;vigabatrin for oral solution;vigadrone;vigafyde,patient_leaflet,0,0.0
+vardenafil,6d2859a7-6def-455f-856b-9db86b1fd355,20,10,vardenafil hydrochloride,patient_leaflet,0,0.0
+lenalidomide,84d9dec7-9250-4dbd-9a0d-23e75f111892,19,18,revlimid,patient_leaflet,0,0.0
+chlordiazepoxide,3cbd7cee-c4d7-4c95-93d8-09428169b937,19,15,chlordiazepoxide hydrochloride,patient_leaflet,0,0.0
+mycophenolic acid,93763b39-ba21-449b-bdc5-254ba57154e4,18,15,myfortic,patient_leaflet,0,0.0
+omega acid ethyl esters,9e041905-40a7-4d5b-af1c-6c544e0748b9,18,14,omega 3 acid ethyl ester;omega 3 acid ethyl esters,patient_leaflet,0,0.0
+deferasirox,59f1d3fb-5bdb-4261-8557-9a4bde8b3c1c,18,13,deferasirox oral;deferasirox oral granules;exjade;jadenu,patient_leaflet,0,0.0
+zonisamide,64bd9d6f-8cc0-4151-a78d-9f1437b36875,18,12,zonegran;zonisade,patient_leaflet,0,0.0
+fingolimod,a545c6fc-7006-52c2-f476-34e9801ac04f,17,17,fingolimod hcl;fingolimod hydrochloride;gilenya,patient_leaflet,0,0.0
+febuxostat,f2c338dc-5bab-49f4-a4ac-d8dea8afeea5,17,16,uloric,patient_leaflet,0,0.0
+lamivudine,34c02bcc-d6ff-99d4-8e6a-4a91908adca8,17,14,epivir;lamivudine oral,patient_leaflet,0,0.0
+raloxifene,f5c25553-1546-451d-8069-c0f484c47741,16,13,evista;raloxifene hydrochloride,patient_leaflet,0,0.0
+valganciclovir,2f742420-d5f1-4fda-b6a7-e11fdb651dbc,16,13,valganciclovir hydrochloride;valganciclovir hydrochloride for oral,patient_leaflet,0,0.0
+dasatinib,4764f37b-c9e6-4ede-bcc2-8a03b7c521df,15,15,sprycel,patient_leaflet,0,0.0
+clobazam,4b92ac57-25aa-4c00-b062-dee3944b271b,15,14,sympazan,patient_leaflet,0,0.0
+posaconazole,f8a26673-261c-4e8e-b1e1-9e23aaf7f285,15,13,posaconazole delayed release,patient_leaflet,0,0.0
+zaleplon,9c83b71e-8344-4c77-b7f6-a9c862f9e7dd,15,9,,patient_leaflet,0,0.0
+abacavir,5409c8ed-17c3-454f-bb88-d597ba8f84ec,14,12,abacavir sulfate;ziagen,patient_leaflet,0,0.0
+everolimus,43ef3c29-0e25-4fdd-aea1-06a20af9bbab,14,11,afinitor;afinitor disperz;everolimus tablets;torpenz;yulithira;zortress,patient_leaflet,0,0.0
+tamoxifen,1e6ff055-590c-41e6-9530-1fdf04cdbd02,14,11,soltamox;tamoxifen citrate,patient_leaflet,0,0.0
+tranexamic acid,40e3e10f-a787-42f2-a2c0-0ce2cb1ab916,14,11,,patient_leaflet,0,0.0
+minocycline,9013ca48-15f2-43cd-a51d-91cf65c72a7c,14,10,emrosi;minocycline hydrochloride;minocycline hydrochloride extended release,patient_leaflet,0,0.0
+macitentan,a654726e-f12f-4b03-8bfe-727f26761dce,13,13,opsumit,patient_leaflet,0,0.0
+roflumilast,cb3781ff-5350-4f9a-b247-0b04eb0f2b92,13,13,daliresp,patient_leaflet,0,0.0
+teriflunomide,bb9b9381-dc5a-4d90-a54e-5f08a03d3796,13,13,aubagio,patient_leaflet,0,0.0
+dimethyl fumarate,b856ac70-71cd-477b-95b1-0a6132c260e8,13,12,tecfidera,patient_leaflet,0,0.0
+dofetilide,26de5f8c-8cec-46f6-a468-69451758a278,13,12,tikosyn,patient_leaflet,0,0.0
+dabigatran etexilate,e7eff2fc-3fac-4ad5-985b-2b8cc28eb84a,13,11,dabigatran etexilate mesylate;pradaxa,patient_leaflet,0,0.0
+voriconazole,b8de04a0-238d-4e0b-b0d9-7f7878b149d4,13,11,,patient_leaflet,0,0.0
+capecitabine,56441153-a1e5-4fdc-96d6-f21baa6b5fbe,12,12,xeloda,patient_leaflet,0,0.0
+prucalopride,01dcea95-b391-79da-bbfe-412f39022e9a,12,12,motegrity;prucalopride succinate,patient_leaflet,0,0.0
+ambrisentan,4396bab5-2851-62ef-e063-6294a90af76e,12,11,letairis,patient_leaflet,0,0.0
+felbamate,0afffb17-e6ac-4bea-a90e-7ef3c8150290,12,7,felbatol,patient_leaflet,0,0.0
+entecavir,def332bf-2906-4a6c-b85d-dfb56bb94312,11,11,baraclude;entecavir anhydrous,patient_leaflet,0,0.0
+pomalidomide,b8c3b7f3-7e72-47af-be23-133e7bb3db59,11,11,pomalyst,patient_leaflet,0,0.0
+prasugrel,f51e64e0-f556-65d0-a876-fb709aaeefea,11,11,effient;prasugrel hydrochloride,patient_leaflet,0,0.0
+ketoconazole,1d598696-c6f3-4b7c-ad73-949d2089df35,11,10,,patient_leaflet,0,0.0
+zolmitriptan,e6628b7a-0b63-4e6f-a5e7-2fa195265235,11,10,zolmiptriptan;zolmitriptan od;zomig,patient_leaflet,0,0.0
+armodafinil,4128759d-ed7c-4130-b24c-a0541f2b9e7f,11,9,nuvigil,patient_leaflet,0,0.0
+clorazepate,7b59a3ab-3dff-4458-a63a-ef0d9e0d996d,11,8,clorazepate dipotassium,patient_leaflet,0,0.0
+eltrombopag,9af1e314-91ca-4ebc-ac12-f9fddc6d7902,11,8,alvaiz,patient_leaflet,0,0.0
+ethosuximide,19c924c2-f558-4c78-9277-2d7e0df2f505,11,8,zarontin,patient_leaflet,0,0.0
+fluvastatin,ccd6bbe1-e293-4e1c-9ec4-e6c217612e77,11,5,fluvastatin sodium;fluvastatin sodium er;lescol xl,patient_leaflet,0,0.0
+exemestane,69abd0ff-b200-4d1a-b14a-80e980a8e781,10,10,aromasin,patient_leaflet,0,0.0
+tetrabenazine,471ac1d8-e3ad-7729-87c5-c26ae92c32eb,10,10,xenazine,patient_leaflet,0,0.0
+brivaracetam,41e218af-048b-4e24-91d2-0b9b262d480c,10,9,,patient_leaflet,0,0.0
+clozapine,2592c9a8-fd74-4e0d-a895-b07b014cf355,10,9,clozaril;versacloz,patient_leaflet,0,0.0
+acitretin,6af396c2-af3e-436d-ba9a-583637495910,10,8,,patient_leaflet,0,0.0
+dalfampridine,354a97e8-35c8-418b-91b2-9e8e066cec65,9,9,ampyra,patient_leaflet,0,0.0
+vilazodone,a70fd858-cbef-7336-d7ce-c78499031644,9,9,viibryd;vilazodone hydrochloride,patient_leaflet,0,0.0
+triazolam,f8ca4773-e201-4cb9-8869-5ee07ba1d0bf,9,8,,patient_leaflet,0,0.0
+candesartan cilexetil,9da86c48-5911-4512-8c71-eca4a6418cf6,9,7,atacand,patient_leaflet,0,0.0
+rufinamide,1a0b80de-754d-4e60-b5a9-b6daa323bf58,9,7,banzel,patient_leaflet,0,0.0
+nevirapine,5f6c3eed-2a5d-46ed-9a7c-59715f338a15,9,6,,patient_leaflet,0,0.0
+temozolomide,9dff10ec-6a55-47b6-a458-b7c39e32dc55,9,4,,patient_leaflet,0,0.0
+eslicarbazepine,3a3b3e50-6590-0040-e063-6294a90a84c1,8,8,aptiom;eslicarbazepine acetate,patient_leaflet,0,0.0
+fesoterodine,5be745f0-8ae7-4c3c-9962-37d6263326f1,8,8,fesoterodine fumarate;toviaz,patient_leaflet,0,0.0
+pazopanib,115eb5bb-1403-fb3d-e063-6394a90ad320,8,8,pazopanib hydrochloride;votrient,patient_leaflet,0,0.0
+sunitinib malate,43a4d7f8-48ae-4a63-9108-2fa8e3ea9d9c,8,8,sutent,patient_leaflet,0,0.0
+darifenacin,e84f1ae3-b9a2-4a15-a299-c75373891cc1,8,7,darifenacin hydrobromide,patient_leaflet,0,0.0
+risedronate,dddcd321-4d2e-4643-bf3c-7b752b33ba39,8,7,actonel;atelvia;risedronate sodium,patient_leaflet,0,0.0
+tenofovir disoproxil,890ee914-cfed-4c52-b041-0723d0948484,8,7,tenofovir disoproxil fumarate;tenofovir disoproxil fumarate tablets;viread,patient_leaflet,0,0.0
+bicalutamide,26e30155-a50b-df14-e063-6394a90a9be4,8,6,casodex,patient_leaflet,0,0.0
+sapropterin,c4d92cce-e899-4f14-b19c-5e17f9922215,8,6,javygtor;kuvan;sapropterin dihydrochloride;zelvysia,patient_leaflet,0,0.0

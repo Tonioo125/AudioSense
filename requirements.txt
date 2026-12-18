@@ -20,3 +20,4 @@ tokenizers==0.23.3
 fastapi==0.168.1
 uvicorn==0.58.0
 httpx==0.29.0
+pillow==13.0.0          # Phase 9: checks and shrinks leaflet photos

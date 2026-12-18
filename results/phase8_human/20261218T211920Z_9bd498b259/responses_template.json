@@ -1,0 +1,10 @@
+{
+  "participant_id": "",
+  "started_at": "",
+  "completed_at": "",
+  "manifest_version": "1.1",
+  "trial_order": [],
+  "pair_order": [],
+  "trials": {},
+  "preferences": {}
+}
